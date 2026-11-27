@@ -4,80 +4,79 @@
 }
 
 .TooltipDecorator_base__theme-default_6d .TooltipDecorator_decorator_3d {
-    padding: 4rem 6rem 8rem;
-    border-image-source: url('R.images.gui.maps.icons.tooltip.tooltip_background');
-    border-image-slice: 24 fill;
-    border-image-width: 24rem;
-    position: relative;
-}
+        padding: 4rem 6rem 8rem;
+        border-image-source: url('R.images.gui.maps.icons.tooltip.tooltip_background');
+        border-image-slice: 24 fill;
+        border-image-width: 24rem;
+        position: relative;
+    }
 
 .CButton_base_40 {
     display: flex;
     justify-content: center;
     align-items: center;
     border-radius: 2rem;
-    box-shadow: 0 0 0 1rem rgba(0, 0, 0, 0.6);
+    box-shadow: 0 0 0 1rem rgba(0,0,0, .6);
     position: relative;
     cursor: pointer;
 }
 
-.CButton_base__main_42,
-.CButton_base__primary_7f,
-.CButton_base__primaryGreen_6f,
-.CButton_base__primaryRed_ec,
-.CButton_base__secondary_50 {
-    background-size: 100% 100%;
-}
+    .CButton_base__main_42,
+    .CButton_base__primary_7f,
+    .CButton_base__primaryGreen_6f,
+    .CButton_base__primaryRed_ec,
+    .CButton_base__secondary_50 {
+        background-size: 100% 100%;
+    }
 
-.CButton_base__main_42 {
-    background-image: url('R.images.gui.maps.icons.components.button.back_main');
-}
+    .CButton_base__main_42 {
+        background-image: url('R.images.gui.maps.icons.components.button.back_main');
+    }
 
-.CButton_base__primary_7f {
-    background-image: url('R.images.gui.maps.icons.components.button.back_primary');
-}
+    .CButton_base__primary_7f {
+        background-image: url('R.images.gui.maps.icons.components.button.back_primary');
+    }
 
-.CButton_base__primaryGreen_6f {
-    background-image: url('R.images.gui.maps.icons.components.button.back_primary_green');
-}
+    .CButton_base__primaryGreen_6f {
+        background-image: url('R.images.gui.maps.icons.components.button.back_primary_green');
+    }
 
-.CButton_base__primaryRed_ec {
-    background-image: url('R.images.gui.maps.icons.components.button.back_primary_red');
-}
+    .CButton_base__primaryRed_ec {
+        background-image: url('R.images.gui.maps.icons.components.button.back_primary_red');
+    }
 
-.CButton_base__secondary_50 {
-    background-image: url('R.images.gui.maps.icons.components.button.back_secondary');
-}
+    .CButton_base__secondary_50 {
+        background-image: url('R.images.gui.maps.icons.components.button.back_secondary');
+    }
 
-.CButton_base__ghost_ed {
-    border-radius: 3rem;
-    box-shadow:
-        0 0 0 1rem rgba(0, 0, 0, 0.3),
-        0 0 0 1rem rgba(255, 255, 255, 0.15) inset;
-    background-color: rgba(0, 0, 0, 0.15);
-}
+    .CButton_base__ghost_ed {
+        border-radius: 3rem;
+        box-shadow: 0 0 0 1rem rgba(0,0,0, .3),
+            0 0 0 1rem rgba(255,255,255, .15) inset;
+        background-color: rgba(0,0,0, .15);
+    }
 
-.CButton_base__extraSmall_27 {
-    min-height: 17rem;
-    padding: 0 16rem;
-}
+    .CButton_base__extraSmall_27 {
+        min-height: 17rem;
+        padding: 0 16rem;
+    }
 
-.CButton_base__small_df,
-.CButton_base__medium_74 {
-    padding: 0 20rem;
-}
+    .CButton_base__small_df,
+    .CButton_base__medium_74 {
+        padding: 0 20rem;
+    }
 
-.CButton_base__small_df {
-    min-height: 18rem;
-}
+    .CButton_base__small_df {
+        min-height: 18rem;
+    }
 
-.CButton_base__medium_74 {
-    min-height: 32rem;
-}
+    .CButton_base__medium_74 {
+        min-height: 32rem;
+    }
 
-.CButton_base__disabled_d9 {
-    cursor: default;
-}
+    .CButton_base__disabled_d9 {
+        cursor: default;
+    }
 /* Element .back and background-image in element .base need for fix bug in GF https://jira-archive.lesta.group/browse/WOTD-158525
 The bug is that under certain conditions, when using border-image, stripes appear. Strip is a single-pixel gap
 between 'border-image-width' and 'fill'.
@@ -93,20 +92,20 @@ This bug is reproduced in Google Chrome 81.0.4044.113
     left: 0;
 }
 .CButton_base__main_42 .CButton_back_e5 {
-    border-image-source: url('R.images.gui.maps.icons.components.button.back_main');
-}
+        border-image-source: url('R.images.gui.maps.icons.components.button.back_main');
+    }
 .CButton_base__primary_7f .CButton_back_e5 {
-    border-image-source: url('R.images.gui.maps.icons.components.button.back_primary');
-}
+        border-image-source: url('R.images.gui.maps.icons.components.button.back_primary');
+    }
 .CButton_base__primaryGreen_6f .CButton_back_e5 {
-    border-image-source: url('R.images.gui.maps.icons.components.button.back_primary_green');
-}
+        border-image-source: url('R.images.gui.maps.icons.components.button.back_primary_green');
+    }
 .CButton_base__primaryRed_ec .CButton_back_e5 {
-    border-image-source: url('R.images.gui.maps.icons.components.button.back_primary_red');
-}
+        border-image-source: url('R.images.gui.maps.icons.components.button.back_primary_red');
+    }
 .CButton_base__secondary_50 .CButton_back_e5 {
-    border-image-source: url('R.images.gui.maps.icons.components.button.back_secondary');
-}
+        border-image-source: url('R.images.gui.maps.icons.components.button.back_secondary');
+    }
 .CButton_texture_fe {
     background: url('R.images.gui.maps.icons.components.button.standard_texture_file');
     background-size: 155rem 31rem;
@@ -123,12 +122,12 @@ This bug is reproduced in Google Chrome 81.0.4044.113
     right: 0;
     bottom: 0;
     left: 0;
-    transition: box-shadow 0.16s ease-in-out;
+    transition: box-shadow .16s ease-in-out;
 }
 .CButton_base__focus_83 .CButton_state_11 {
-    border-radius: 2rem;
-    box-shadow: inset 0 0 2rem 1rem rgba(255, 85, 0, 0.2);
-}
+        border-radius: 2rem;
+        box-shadow: inset 0 0 2rem 1rem rgba(255,85,0, .2);
+    }
 .CButton_stateHighlightHover_ff,
 .CButton_stateHighlightActive_35,
 .CButton_stateDisabled_54 {
@@ -139,47 +138,40 @@ This bug is reproduced in Google Chrome 81.0.4044.113
     bottom: 0;
     left: 0;
 }
-.CButton_base__firstHover_d5 .CButton_stateHighlightHover_ff,
-.CButton_base__firstHover_d5 .CButton_stateHighlightActive_35,
-.CButton_base__firstHover_d5 .CButton_stateDisabled_54 {
-    transition: opacity 0.16s ease-in-out;
-}
+.CButton_base__firstHover_d5 .CButton_stateHighlightHover_ff, .CButton_base__firstHover_d5 .CButton_stateHighlightActive_35, .CButton_base__firstHover_d5 .CButton_stateDisabled_54 {
+        transition: opacity .16s ease-in-out;
+    }
 .CButton_stateHighlightHover_ff {
-    background-image: linear-gradient(
-        180deg,
-        rgba(252, 248, 235, 0.25) 0%,
-        rgba(252, 248, 235, 0.1) 50%,
-        rgba(255, 255, 255, 0) 100%
-    );
+    background-image: linear-gradient(180deg, rgba(252,248,235, .25) 0%, rgba(252,248,235, .1) 50%, rgba(255,255,255, 0) 100%);
 }
 .CButton_base_40:hover .CButton_stateHighlightHover_ff {
-    opacity: 1;
-}
+        opacity: 1;
+    }
 .CButton_base_40:active .CButton_stateHighlightHover_ff {
-    opacity: 0;
-}
+        opacity: 0;
+    }
 .CButton_base__disabled_d9:hover .CButton_stateHighlightHover_ff {
-    opacity: 0;
-}
+        opacity: 0;
+    }
 .CButton_base__ghost_ed .CButton_stateHighlightHover_ff {
-    box-shadow: 0 15rem 12rem 0 rgba(242, 242, 230, 0.11) inset;
-    background-color: rgba(8, 6, 0, 0.18);
-    background-image: none;
-}
+        box-shadow: 0 15rem 12rem 0 rgba(242,242,230, .11) inset;
+        background-color: rgba(8,6,0, .18);
+        background-image: none;
+    }
 .CButton_stateHighlightActive_35 {
-    background-image: linear-gradient(180deg, rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.15) 100%);
+    background-image: linear-gradient(180deg, rgba(0,0,0, .3) 0%, rgba(0,0,0, .15) 100%);
 }
 .CButton_base__highlightActive_b2 .CButton_stateHighlightActive_35 {
-    opacity: 1;
-}
+        opacity: 1;
+    }
 .CButton_stateDisabled_54 {
-    background-color: rgba(0, 0, 0, 0.25);
+    background-color: rgba(0,0,0, .25);
     background-image: url('R.images.gui.maps.icons.components.button.texture_disable');
     background-size: 15rem;
 }
 .CButton_base__disabled_d9 .CButton_stateDisabled_54 {
-    opacity: 1;
-}
+        opacity: 1;
+    }
 .CButton_content_cc {
     display: flex;
     align-items: center;
@@ -187,145 +179,145 @@ This bug is reproduced in Google Chrome 81.0.4044.113
     font-weight: 700;
     line-height: 1.2;
     text-shadow: 0 -1rem 1rem #000;
-    letter-spacing: 0.03em;
+    letter-spacing: .03em;
     transform: translateY(-1rem);
 }
-.CButton_content_cc[lang='ja'],
-.CButton_content_cc[lang='ko'],
-.CButton_content_cc[lang='zh_tw'],
-.CButton_content_cc[lang='zh_sg'],
-.CButton_content_cc[lang='zh_cn'],
-.CButton_content_cc[lang='th'] {
-    font-weight: 400;
-}
+.CButton_content_cc[lang=ja],
+    .CButton_content_cc[lang=ko],
+    .CButton_content_cc[lang=zh_tw],
+    .CButton_content_cc[lang=zh_sg],
+    .CButton_content_cc[lang=zh_cn],
+    .CButton_content_cc[lang=th] {
+        font-weight: 400;
+    }
 .CButton_base__main_42 .CButton_content_cc,
-.CButton_base__primaryRed_ec .CButton_content_cc {
-    text-shadow: 0 -1rem 1rem #600;
-}
+    .CButton_base__primaryRed_ec .CButton_content_cc {
+        text-shadow: 0 -1rem 1rem #600;
+    }
 .CButton_base__secondary_50 .CButton_content_cc {
-    color: rgba(254, 254, 236, 0.75);
-}
+        color: rgba(254,254,236, .75);
+    }
 .CButton_base__primaryGreen_6f .CButton_content_cc {
-    text-shadow: 0 -1rem 1rem #1c2502;
-}
+        text-shadow: 0 -1rem 1rem #1c2502;
+    }
 .CButton_base__extraSmall_27 .CButton_content_cc {
-    font-size: 12rem;
-}
+        font-size: 12rem;
+    }
 .CButton_base__small_df .CButton_content_cc {
-    font-size: 14rem;
-}
+        font-size: 14rem;
+    }
 .CButton_base__medium_74 .CButton_content_cc {
-    font-size: 15rem;
-}
+        font-size: 15rem;
+    }
 .CButton_base__disabled_d9 .CButton_content_cc {
-    opacity: 0.6;
-}
+        opacity: .6;
+    }
 
 .Box_mt__XS_0c {
-    margin-top: 4rem;
-}
-.Box_mt__SM_eb {
-    margin-top: 8rem;
-}
-.Box_mt__SMp_cf {
-    margin-top: 10rem;
-}
-.Box_mt__MD_25 {
-    margin-top: 16rem;
-}
-.Box_mt__MDp_49 {
-    margin-top: 20rem;
-}
-.Box_mt__LG_e8 {
-    margin-top: 32rem;
-}
-.Box_mt__XL_83 {
-    margin-top: 64rem;
-}
+            margin-top: 4rem;
+        }
+        .Box_mt__SM_eb {
+            margin-top: 8rem;
+        }
+        .Box_mt__SMp_cf {
+            margin-top: 10rem;
+        }
+        .Box_mt__MD_25 {
+            margin-top: 16rem;
+        }
+        .Box_mt__MDp_49 {
+            margin-top: 20rem;
+        }
+        .Box_mt__LG_e8 {
+            margin-top: 32rem;
+        }
+        .Box_mt__XL_83 {
+            margin-top: 64rem;
+        }
 
 .Box_mr__XS_7c {
-    margin-right: 4rem;
-}
+            margin-right: 4rem;
+        }
 
 .Box_mr__SM_08 {
-    margin-right: 8rem;
-}
+            margin-right: 8rem;
+        }
 
 .Box_mr__SMp_06 {
-    margin-right: 10rem;
-}
+            margin-right: 10rem;
+        }
 
 .Box_mr__MD_4a {
-    margin-right: 16rem;
-}
+            margin-right: 16rem;
+        }
 
 .Box_mr__MDp_b6 {
-    margin-right: 20rem;
-}
+            margin-right: 20rem;
+        }
 
 .Box_mr__LG_d0 {
-    margin-right: 32rem;
-}
+            margin-right: 32rem;
+        }
 
 .Box_mr__XL_db {
-    margin-right: 64rem;
-}
+            margin-right: 64rem;
+        }
 
 .Box_mb__XS_bb {
-    margin-bottom: 4rem;
-}
+            margin-bottom: 4rem;
+        }
 
 .Box_mb__SM_83 {
-    margin-bottom: 8rem;
-}
+            margin-bottom: 8rem;
+        }
 
 .Box_mb__SMp_04 {
-    margin-bottom: 10rem;
-}
+            margin-bottom: 10rem;
+        }
 
 .Box_mb__MD_ed {
-    margin-bottom: 16rem;
-}
+            margin-bottom: 16rem;
+        }
 
 .Box_mb__MDp_65 {
-    margin-bottom: 20rem;
-}
+            margin-bottom: 20rem;
+        }
 
 .Box_mb__LG_c8 {
-    margin-bottom: 32rem;
-}
+            margin-bottom: 32rem;
+        }
 
 .Box_mb__XL_f8 {
-    margin-bottom: 64rem;
-}
+            margin-bottom: 64rem;
+        }
 
 .Box_ml__XS_8a {
-    margin-left: 4rem;
-}
+            margin-left: 4rem;
+        }
 
 .Box_ml__SM_e6 {
-    margin-left: 8rem;
-}
+            margin-left: 8rem;
+        }
 
 .Box_ml__SMp_fb {
-    margin-left: 10rem;
-}
+            margin-left: 10rem;
+        }
 
 .Box_ml__MD_2b {
-    margin-left: 16rem;
-}
+            margin-left: 16rem;
+        }
 
 .Box_ml__MDp_c7 {
-    margin-left: 20rem;
-}
+            margin-left: 20rem;
+        }
 
 .Box_ml__LG_39 {
-    margin-left: 32rem;
-}
+            margin-left: 32rem;
+        }
 
 .Box_ml__XL_4a {
-    margin-left: 64rem;
-}
+            margin-left: 64rem;
+        }
 
 .FormatText_base_d0 {
     display: flex;
@@ -334,167 +326,167 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 
 /* eslint-disable-next-line expectedscss*/
 .Text_paragraph-P10_2c {
-    font-size: 10rem;
-    font-weight: 400;
-    line-height: 1.2;
+        font-size: 10rem;
+        font-weight: 400;
+        line-height: 1.2;
 }
 .Text_paragraph-P12_22 {
-    font-size: 12rem;
-    font-weight: 400;
-    line-height: 1.3;
+        font-size: 12rem;
+        font-weight: 400;
+        line-height: 1.3;
 }
 .Text_paragraph-P14_a7 {
-    font-size: 14rem;
-    font-weight: 400;
-    line-height: 1.3;
+        font-size: 14rem;
+        font-weight: 400;
+        line-height: 1.3;
 }
 .Text_paragraph-P16_90 {
-    font-size: 16rem;
-    font-weight: 400;
-    line-height: 1.25;
+        font-size: 16rem;
+        font-weight: 400;
+        line-height: 1.25;
 }
 .Text_paragraph-P18_50 {
-    font-size: 18rem;
-    font-weight: 400;
-    line-height: 1.25;
+        font-size: 18rem;
+        font-weight: 400;
+        line-height: 1.25;
 }
 .Text_paragraph-P24_33 {
-    font-size: 24rem;
-    font-weight: 400;
-    line-height: 32rem;
+        font-size: 24rem;
+        font-weight: 400;
+        line-height: 32rem;
 }
 .Text_heading-H14_8b {
-    font-size: 14rem;
-    font-weight: 700;
-    line-height: 1.15;
+        font-size: 14rem;
+        font-weight: 700;
+        line-height: 1.15;
 }
 .Text_heading-H15_9e {
-    font-size: 15rem;
-    font-weight: 700;
-    line-height: 1.15;
+        font-size: 15rem;
+        font-weight: 700;
+        line-height: 1.15;
 }
 .Text_heading-H18_b7 {
-    font-size: 18rem;
-    font-weight: 700;
-    line-height: 1.1;
+        font-size: 18rem;
+        font-weight: 700;
+        line-height: 1.1;
 }
 .Text_heading-H20R_f6 {
-    font-size: 20rem;
-    font-weight: 400;
-    line-height: 1.2;
+        font-size: 20rem;
+        font-weight: 400;
+        line-height: 1.2;
 }
 .Text_heading-H22_27 {
-    font-size: 22rem;
-    font-weight: 700;
-    line-height: 1.2;
+        font-size: 22rem;
+        font-weight: 700;
+        line-height: 1.2;
 }
 .Text_heading-H24R_be {
-    font-size: 24rem;
-    font-weight: 400;
-    line-height: 1.2;
+        font-size: 24rem;
+        font-weight: 400;
+        line-height: 1.2;
 }
 .Text_heading-H24_0c {
-    font-size: 24rem;
-    font-weight: 700;
-    line-height: 1.2;
+        font-size: 24rem;
+        font-weight: 700;
+        line-height: 1.2;
 }
 .Text_heading-H28_78 {
-    font-size: 28rem;
-    font-weight: 700;
-    line-height: 1.1;
+        font-size: 28rem;
+        font-weight: 700;
+        line-height: 1.1;
 }
 .Text_heading-H36_32 {
-    font-size: 36rem;
-    font-weight: 700;
-    line-height: 1.1;
+        font-size: 36rem;
+        font-weight: 700;
+        line-height: 1.1;
 }
 .Text_heading-H56_c3 {
-    font-size: 56rem;
-    font-weight: 700;
-    line-height: 1.1;
+        font-size: 56rem;
+        font-weight: 700;
+        line-height: 1.1;
 }
 .Text_heading-H73_8f {
-    font-size: 73rem;
-    font-weight: 700;
-    line-height: 1.1;
+        font-size: 73rem;
+        font-weight: 700;
+        line-height: 1.1;
 }
 .Text_heading-H144_a9 {
-    font-size: 144rem;
-    font-weight: 700;
-    line-height: 1;
+        font-size: 144rem;
+        font-weight: 700;
+        line-height: 1;
 }
 .Text_BLACK_REAL_30 {
-    color: #000000;
-}
+        color: #000000;
+    }
 .Text_WHITE_REAL_bc {
-    color: #ffffff;
-}
+        color: #FFFFFF;
+    }
 .Text_WHITE_62 {
-    color: #f2f2f7;
-}
+        color: #F2F2F7;
+    }
 .Text_WHITE_ORANGE_54 {
-    color: #fefeec;
-}
+        color: #FEFEEC;
+    }
 .Text_WHITE_SPANISH_df {
-    color: #e9e2bf;
-}
+        color: #E9E2BF;
+    }
 .Text_PAR_15 {
-    color: #8c8c7e;
-}
+        color: #8C8C7E;
+    }
 .Text_PAR_SECONDARY_5d {
-    color: #595950;
-}
+        color: #595950;
+    }
 .Text_PAR_TERTIARY_c9 {
-    color: #37362e;
-}
+        color: #37362E;
+    }
 .Text_INFO_RED_30 {
-    color: #ff0000;
-}
+        color: #FF0000;
+    }
 .Text_RED_66 {
-    color: #ff2717;
-}
+        color: #FF2717;
+    }
 .Text_RED_DARK_d8 {
-    color: #b70000;
-}
+        color: #B70000;
+    }
 .Text_YELLOW_ed {
-    color: #feab34;
-}
+        color: #FEAB34;
+    }
 .Text_ORANGE_be {
-    color: #ee7000;
-}
+        color: #EE7000;
+    }
 .Text_CREAM_57 {
-    color: #ffdd99;
-}
+        color: #FFDD99;
+    }
 .Text_BROWN_18 {
-    color: #cbac77;
-}
+        color: #CBAC77;
+    }
 .Text_GREEN_BRIGHT_3f {
-    color: #80d43a;
-}
+        color: #80D43A;
+    }
 .Text_GREEN_e3 {
-    color: #7ab300;
-}
+        color: #7AB300;
+    }
 .Text_GREEN_DARK_f1 {
-    color: #497212;
-}
+        color: #497212;
+    }
 .Text_BLUE_BOOSTER_21 {
-    color: #ccffff;
-}
+        color: #CCFFFF;
+    }
 .Text_BLUE_TEAMKILLER_ab {
-    color: #09e2ff;
-}
+        color: #09E2FF;
+    }
 .Text_CRED_f7 {
-    color: #ced9d9;
-}
+        color: #CED9D9;
+    }
 .Text_GOLD_28 {
-    color: #ffc363;
-}
+        color: #FFC363;
+    }
 .Text_BOND_be {
-    color: #c9c9b6;
-}
+        color: #C9C9B6;
+    }
 .Text_PROM_65 {
-    color: #a29b70;
-}
+        color: #A29B70;
+    }
 
 .TextButton_base_b6 {
     display: flex;
@@ -505,9 +497,9 @@ This bug is reproduced in Google Chrome 81.0.4044.113
     cursor: pointer;
 }
 
-.TextButton_base__right_39 {
-    flex-direction: row-reverse;
-}
+    .TextButton_base__right_39 {
+        flex-direction: row-reverse;
+    }
 .TextButton_icon_17 {
     width: 32rem;
     height: 32rem;
@@ -515,22 +507,22 @@ This bug is reproduced in Google Chrome 81.0.4044.113
     position: relative;
 }
 .TextButton_icon__back_43,
+    .TextButton_icon__forward_59 {
+        margin: -1rem -5rem;
+        background-image: url('R.images.gui.maps.icons.components.text_button.back');
+        transform: translateY(1rem);
+    }
 .TextButton_icon__forward_59 {
-    margin: -1rem -5rem;
-    background-image: url('R.images.gui.maps.icons.components.text_button.back');
-    transform: translateY(1rem);
-}
-.TextButton_icon__forward_59 {
-    transform: rotate(180deg) translateY(1rem);
-}
+        transform: rotate(180deg) translateY(1rem);
+    }
 .TextButton_icon__close_53 {
-    margin: -1rem 0;
-    background-image: url('R.images.gui.maps.icons.components.text_button.close');
-}
+        margin: -1rem 0;
+        background-image: url('R.images.gui.maps.icons.components.text_button.close');
+    }
 .TextButton_icon__info_33 {
-    margin: -1rem -5rem;
-    background-image: url('R.images.gui.maps.icons.components.text_button.info');
-}
+        margin: -1rem -5rem;
+        background-image: url('R.images.gui.maps.icons.components.text_button.info');
+    }
 .TextButton_glow_a4 {
     width: 100%;
     height: 100%;
@@ -538,82 +530,72 @@ This bug is reproduced in Google Chrome 81.0.4044.113
     opacity: 0;
     position: absolute;
     top: 0;
-    transition: opacity 0.16s;
+    transition: opacity .16s;
 }
 .TextButton_icon__back_43 .TextButton_glow_a4,
-.TextButton_icon__forward_59 .TextButton_glow_a4 {
-    background-image: url('R.images.gui.maps.icons.components.text_button.back_hover');
-}
+    .TextButton_icon__forward_59 .TextButton_glow_a4 {
+        background-image: url('R.images.gui.maps.icons.components.text_button.back_hover');
+    }
 .TextButton_icon__close_53 .TextButton_glow_a4 {
-    background-image: url('R.images.gui.maps.icons.components.text_button.close_hover');
-}
+        background-image: url('R.images.gui.maps.icons.components.text_button.close_hover');
+    }
 .TextButton_icon__info_33 .TextButton_glow_a4 {
-    background-image: url('R.images.gui.maps.icons.components.text_button.info_hover');
-}
+        background-image: url('R.images.gui.maps.icons.components.text_button.info_hover');
+    }
 .TextButton_base_b6:hover .TextButton_glow_a4 {
-    opacity: 1;
-}
+        opacity: 1;
+    }
 .TextButton_base_b6:active .TextButton_glow_a4 {
-    opacity: 0;
-}
+        opacity: 0;
+    }
 .TextButton_caption_82 {
     position: relative;
-    transition:
-        color 0.16s,
-        text-shadow 0.16s;
+    transition: color .16s, text-shadow .16s;
 }
 .TextButton_caption__back_b9,
-.TextButton_caption__forward_4e,
-.TextButton_caption__close_36 {
-    color: #ffdd99;
-    text-shadow:
-        0 0 10rem rgba(255, 42, 0, 1),
-        0 0 10rem rgba(255, 42, 0, 0.4),
-        0 0 10rem rgba(255, 42, 0, 0.4),
-        0 0 2rem rgba(255, 42, 0, 0.4),
-        0 0 1rem rgba(255, 42, 0, 0.4),
-        0 0 2rem rgba(255, 42, 0, 0.4),
-        0 0 1rem rgba(255, 42, 0, 0.4);
-}
-.TextButton_base_b6:hover .TextButton_caption__back_b9,
-.TextButton_base_b6:hover .TextButton_caption__forward_4e,
-.TextButton_base_b6:hover .TextButton_caption__close_36 {
-    color: #fffa9f;
-}
-.TextButton_base_b6:active .TextButton_caption__back_b9,
-.TextButton_base_b6:active .TextButton_caption__forward_4e,
-.TextButton_base_b6:active .TextButton_caption__close_36 {
-    color: #ffdd99;
-}
+    .TextButton_caption__forward_4e,
+    .TextButton_caption__close_36 {
+        color: #FFDD99;
+        text-shadow: 0 0 10rem rgba(255,42,0, 1),
+            0 0 10rem rgba(255,42,0, .4),
+            0 0 10rem rgba(255,42,0, .4),
+            0 0 2rem rgba(255,42,0, .4),
+            0 0 1rem rgba(255,42,0, .4),
+            0 0 2rem rgba(255,42,0, .4),
+            0 0 1rem rgba(255,42,0, .4);
+    }
+.TextButton_base_b6:hover .TextButton_caption__back_b9, .TextButton_base_b6:hover .TextButton_caption__forward_4e, .TextButton_base_b6:hover .TextButton_caption__close_36 {
+            color: #fffa9f;
+        }
+.TextButton_base_b6:active .TextButton_caption__back_b9, .TextButton_base_b6:active .TextButton_caption__forward_4e, .TextButton_base_b6:active .TextButton_caption__close_36 {
+            color: #FFDD99;
+        }
 .TextButton_caption__info_23 {
-    padding: 0 5rem;
-    color: #ccffff;
-    text-shadow:
-        0 0 12rem rgba(31, 68, 255, 0.8),
-        0 0 8rem #00eaff;
-}
+        padding: 0 5rem;
+        color: #CCFFFF;
+        text-shadow: 0 0 12rem rgba(31,68,255, .8),
+            0 0 8rem #00eaff;
+    }
 .TextButton_base_b6:hover .TextButton_caption__info_23 {
-    color: #e3ffff;
-    text-shadow:
-        0 0 12rem rgba(31, 68, 255, 0.8),
-        0 0 12rem rgba(0, 234, 255, 1),
-        0 0 8rem #00eaff;
-}
+            color: #e3ffff;
+            text-shadow: 0 0 12rem rgba(31,68,255, .8),
+                0 0 12rem rgba(0,234,255, 1),
+                0 0 8rem #00eaff;
+        }
 .TextButton_base_b6:active .TextButton_caption__info_23 {
-    color: #ccffff;
-    text-shadow:
-        0 0 12rem rgba(31, 68, 255, 0.6),
-        0 0 8rem #00eaff;
-}
+            color: #CCFFFF;
+            text-shadow: 0 0 12rem rgba(31,68,255, .6),
+                0 0 8rem #00eaff;
+        }
 .TextButton_goto_e7 {
     color: #7c7c6c;
 }
 .TextButton_base__left_ff .TextButton_goto_e7 {
-    margin-left: 8rem;
-}
+        margin-left: 8rem;
+    }
 .TextButton_base__right_39 .TextButton_goto_e7 {
-    margin-right: 8rem;
-}
+        margin-right: 8rem;
+    }
 .TextButton_shine_e2 {
     width: 90rem;
     height: 40rem;
@@ -621,22 +603,22 @@ This bug is reproduced in Google Chrome 81.0.4044.113
     opacity: 0;
     position: absolute;
     top: -4rem;
-    transition: opacity 0.16s;
+    transition: opacity .16s;
     pointer-events: none;
 }
 .TextButton_base__left_ff .TextButton_shine_e2 {
-    left: -4rem;
-}
+        left: -4rem;
+    }
 .TextButton_base__right_39 .TextButton_shine_e2 {
-    right: -4rem;
-    transform: rotate(180deg);
-}
+        right: -4rem;
+        transform: rotate(180deg);
+    }
 .TextButton_base_b6:hover .TextButton_shine_e2 {
-    opacity: 1;
-}
+        opacity: 1;
+    }
 .TextButton_base_b6:active .TextButton_shine_e2 {
-    opacity: 0;
-}
+        opacity: 0;
+    }
 
 @keyframes AtmosphereRewardScreen_bump_d4 {
     0% {
@@ -652,7 +634,7 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 
     80% {
         filter: brightness(1.3);
-        transform: scale(0.95);
+        transform: scale(.95);
     }
 
     100% {
@@ -689,7 +671,7 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 @keyframes AtmosphereRewardScreen_showSubTitle_80 {
     0% {
         opacity: 0;
-        transform: scale(0.9) translateY(50%);
+        transform: scale(.9) translateY(50%);
     }
 
     100% {
@@ -714,7 +696,7 @@ This bug is reproduced in Google Chrome 81.0.4044.113
     }
 
     100% {
-        opacity: 0.5;
+        opacity: .5;
     }
 }
 
@@ -780,21 +762,21 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 }
 
 .mediaMedium .AtmosphereRewardScreen_header_f8 {
-    height: 117rem;
-    margin-top: 40rem;
+        height: 117rem;
+        margin-top: 40rem;
 }
 
 .mediaLarge .AtmosphereRewardScreen_header_f8 {
-    margin-top: 88rem;
+        margin-top: 88rem;
 }
 
 .mediaExtraLarge .AtmosphereRewardScreen_header_f8 {
-    height: 125rem;
-    margin-top: 104rem;
+        height: 125rem;
+        margin-top: 104rem;
 }
 
 .AtmosphereRewardScreen_title_a7 {
-    color: #fefeec;
+    color: #FEFEEC;
     font-size: 36rem;
     font-weight: 700;
     line-height: 1.1;
@@ -803,15 +785,15 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 }
 
 .mediaMedium .AtmosphereRewardScreen_title_a7 {
-    color: #fefeec;
-    font-size: 56rem;
-    font-weight: 700;
-    line-height: 1.1;
-    margin-bottom: 10rem;
+        color: #FEFEEC;
+        font-size: 56rem;
+        font-weight: 700;
+        line-height: 1.1;
+        margin-bottom: 10rem;
 }
 
 .AtmosphereRewardScreen_subtitle_63 {
-    color: #fefeec;
+    color: #FFDD99;
     font-size: 16rem;
     font-weight: 400;
     line-height: 1.25;
@@ -820,11 +802,11 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 }
 
 .mediaMedium .AtmosphereRewardScreen_subtitle_63 {
-    color: #fefeec;
-    font-size: 20rem;
-    font-weight: 400;
-    line-height: 1.2;
-    height: 29rem;
+        color: #FFDD99;
+        font-size: 20rem;
+        font-weight: 400;
+        line-height: 1.2;
+        height: 29rem;
 }
 
 .AtmosphereRewardScreen_tapeContent_ba {
@@ -852,21 +834,21 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 }
 
 .mediaMedium .AtmosphereRewardScreen_ribbon_20 {
-    width: 1540rem;
-    height: 308rem;
-    margin-top: 5rem;
-    background-image: url('R.images.new_year.gui.maps.icons.newYear.atmosphereLevelUpView.ribbonMedium');
+        width: 1540rem;
+        height: 308rem;
+        margin-top: 5rem;
+        background-image: url('R.images.new_year.gui.maps.icons.newYear.atmosphereLevelUpView.ribbonMedium');
 }
 
 .mediaLarge .AtmosphereRewardScreen_ribbon_20 {
-    width: 1800rem;
-    height: 360rem;
-    margin-top: 8rem;
-    background-image: url('R.images.new_year.gui.maps.icons.newYear.atmosphereLevelUpView.ribbonLarge');
+        width: 1800rem;
+        height: 360rem;
+        margin-top: 8rem;
+        background-image: url('R.images.new_year.gui.maps.icons.newYear.atmosphereLevelUpView.ribbonLarge');
 }
 
 .mediaExtraLarge .AtmosphereRewardScreen_ribbon_20 {
-    margin-top: 86rem;
+        margin-top: 86rem;
 }
 
 .AtmosphereRewardScreen_sunShineCanvas_0d {
@@ -883,10 +865,10 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 }
 
 .mediaMedium .AtmosphereRewardScreen_sunShineCanvas_0d {
-    width: 1080rem;
-    height: 1080rem;
-    margin-left: -540rem;
-    margin-top: -620rem;
+        width: 1080rem;
+        height: 1080rem;
+        margin-left: -540rem;
+        margin-top: -620rem;
 }
 
 .AtmosphereRewardScreen_sunRays_eb {
@@ -901,16 +883,14 @@ This bug is reproduced in Google Chrome 81.0.4044.113
     top: 50%;
     left: 50%;
     z-index: -3;
-    animation:
-        AtmosphereRewardScreen_rotation_26 120s linear infinite,
-        AtmosphereRewardScreen_fadeInSunRays_41 100ms ease 600ms forwards;
+    animation: AtmosphereRewardScreen_rotation_26 120s linear infinite, AtmosphereRewardScreen_fadeInSunRays_41 100ms ease 600ms forwards;
 }
 
 .mediaMedium .AtmosphereRewardScreen_sunRays_eb {
-    width: 1300rem;
-    height: 1300rem;
-    margin-left: -650rem;
-    margin-top: -750rem;
+        width: 1300rem;
+        height: 1300rem;
+        margin-left: -650rem;
+        margin-top: -750rem;
 }
 
 .AtmosphereRewardScreen_hugeRewards_9b {
@@ -927,21 +907,21 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 }
 
 .mediaMedium .AtmosphereRewardScreen_hugeRewards_9b {
-    margin-top: -60rem;
+        margin-top: -60rem;
 }
 
 .mediaLarge .AtmosphereRewardScreen_hugeRewards_9b {
-    margin-top: -70rem;
+        margin-top: -70rem;
 }
 
 .mediaExtraLarge .AtmosphereRewardScreen_hugeRewards_9b {
-    margin-top: -32rem;
+        margin-top: -32rem;
 }
 
 .AtmosphereRewardScreen_hugeRewards_9b > div {
-    margin-left: 20rem;
-    margin-right: 20rem;
-}
+        margin-left: 20rem;
+        margin-right: 20rem;
+    }
 
 .AtmosphereRewardScreen_rewards_b1 {
     display: flex;
@@ -952,32 +932,32 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 }
 
 .AtmosphereRewardScreen_rewards__up_cb {
-    bottom: 222rem;
-}
+        bottom: 222rem;
+    }
 
 .mediaMedium .AtmosphereRewardScreen_rewards_b1 {
-    bottom: 172rem;
+        bottom: 172rem;
 }
 
 .mediaMedium .AtmosphereRewardScreen_rewards__up_cb {
-    bottom: 228rem;
-}
+            bottom: 228rem;
+        }
 
 .mediaLarge .AtmosphereRewardScreen_rewards_b1 {
-    bottom: 248rem;
+        bottom: 248rem;
 }
 
 .mediaLarge .AtmosphereRewardScreen_rewards__up_cb {
-    bottom: 296rem;
-}
+            bottom: 296rem;
+        }
 
 .mediaExtraLarge .AtmosphereRewardScreen_rewards_b1 {
-    bottom: 306rem;
+        bottom: 306rem;
 }
 
 .mediaExtraLarge .AtmosphereRewardScreen_rewards__up_cb {
-    bottom: 354rem;
-}
+            bottom: 354rem;
+        }
 
 .AtmosphereRewardScreen_confirm_43 {
     display: flex;
@@ -994,17 +974,17 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 }
 
 .mediaLarge .AtmosphereRewardScreen_confirm_43 {
-    bottom: 73rem;
+        bottom: 73rem;
 }
 
 .mediaExtraLarge .AtmosphereRewardScreen_confirm_43 {
-    bottom: 100rem;
+        bottom: 100rem;
 }
 
 .AtmosphereRewardScreen_confirm__visible_ea {
-    opacity: 1;
-    pointer-events: auto;
-}
+        opacity: 1;
+        pointer-events: auto;
+    }
 
 .AtmosphereRewardScreen_banner_38 {
     display: flex;
@@ -1013,7 +993,7 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 }
 
 .AtmosphereRewardScreen_bannerTitle_33 {
-    color: #e9e2bf;
+    color: #E9E2BF;
     font-size: 18rem;
     font-weight: 700;
     line-height: 1.1;
@@ -1021,16 +1001,16 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 }
 
 .mediaMedium .AtmosphereRewardScreen_bannerTitle_33 {
-    color: #e9e2bf;
-    font-size: 24rem;
-    font-weight: 700;
-    line-height: 1.2;
-    line-height: 100%;
-    white-space: nowrap;
+        color: #E9E2BF;
+        font-size: 24rem;
+        font-weight: 700;
+        line-height: 1.2;
+        line-height: 100%;
+        white-space: nowrap;
 }
 
 .AtmosphereRewardScreen_bannerText_10 {
-    color: #ffdd99;
+    color: #FFDD99;
     font-size: 14rem;
     font-weight: 400;
     line-height: 1.3;
@@ -1039,11 +1019,11 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 }
 
 .mediaMedium .AtmosphereRewardScreen_bannerText_10 {
-    width: 788rem;
-    color: #ffdd99;
-    font-size: 16rem;
-    font-weight: 400;
-    line-height: 1.25;
+        width: 788rem;
+        color: #FFDD99;
+        font-size: 16rem;
+        font-weight: 400;
+        line-height: 1.25;
 }
 
 .AtmosphereRewardScreen_buttons_e5 {
@@ -1058,8 +1038,8 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 }
 
 .AtmosphereRewardScreen_confirmButton_de + .AtmosphereRewardScreen_confirmButton_de {
-    margin-left: 23rem;
-}
+        margin-left: 23rem;
+    }
 
 .Reward_base_ea {
     display: flex;
@@ -1067,47 +1047,47 @@ This bug is reproduced in Google Chrome 81.0.4044.113
     position: relative;
 }
 
-.Reward_base__s48x48_46,
-.Reward_base__small_c0 {
-    width: 48rem;
-    height: 48rem;
-}
+    .Reward_base__s48x48_46,
+    .Reward_base__small_c0 {
+        width: 48rem;
+        height: 48rem;
+    }
 
-.Reward_base__s80x80_ce,
-.Reward_base__big_e5 {
-    width: 80rem;
-    height: 80rem;
-}
+    .Reward_base__s80x80_ce,
+    .Reward_base__big_e5 {
+        width: 80rem;
+        height: 80rem;
+    }
 
-.Reward_base__s128x100_c3 {
-    width: 128rem;
-    height: 100rem;
-}
+    .Reward_base__s128x100_c3 {
+        width: 128rem;
+        height: 100rem;
+    }
 
-.Reward_base__s180x135_7c {
-    width: 180rem;
-    height: 135rem;
-}
+    .Reward_base__s180x135_7c {
+        width: 180rem;
+        height: 135rem;
+    }
 
-.Reward_base__s232x174_67 {
-    width: 232rem;
-    height: 174rem;
-}
+    .Reward_base__s232x174_67 {
+        width: 232rem;
+        height: 174rem;
+    }
 
-.Reward_base__s296x222_78 {
-    width: 296rem;
-    height: 222rem;
-}
+    .Reward_base__s296x222_78 {
+        width: 296rem;
+        height: 222rem;
+    }
 
-.Reward_base__s400x300_07 {
-    width: 400rem;
-    height: 300rem;
-}
+    .Reward_base__s400x300_07 {
+        width: 400rem;
+        height: 300rem;
+    }
 
-.Reward_base__s600x450_f8 {
-    width: 600rem;
-    height: 450rem;
-}
+    .Reward_base__s600x450_f8 {
+        width: 600rem;
+        height: 450rem;
+    }
 
 .Reward_tooltipWrapper_b5 {
     height: 100%;
@@ -1134,43 +1114,43 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 }
 
 .Reward_base__s48x48_46 .Reward_overlay_68,
-.Reward_base__small_c0 .Reward_overlay_68 {
-    width: 96rem;
-    height: 96rem;
-    background-size: 100%;
-    overflow: visible;
-}
+    .Reward_base__small_c0 .Reward_overlay_68 {
+        width: 96rem;
+        height: 96rem;
+        background-size: 100%;
+        overflow: visible;
+    }
 
 .Reward_base__s80x80_ce .Reward_overlay_68,
-.Reward_base__big_e5 .Reward_overlay_68 {
-    width: 128rem;
-    height: 128rem;
-}
+    .Reward_base__big_e5 .Reward_overlay_68 {
+        width: 128rem;
+        height: 128rem;
+    }
 
 .Reward_base__s180x135_7c .Reward_overlay_68 {
-    width: 266rem;
-    height: 241rem;
-}
+        width: 266rem;
+        height: 241rem;
+    }
 
 .Reward_base__s232x174_67 .Reward_overlay_68 {
-    width: 344rem;
-    height: 312rem;
-}
+        width: 344rem;
+        height: 312rem;
+    }
 
 .Reward_base__s296x222_78 .Reward_overlay_68 {
-    width: 450rem;
-    height: 408rem;
-}
+        width: 450rem;
+        height: 408rem;
+    }
 
 .Reward_base__s400x300_07 .Reward_overlay_68 {
-    width: 618rem;
-    height: 590rem;
-}
+        width: 618rem;
+        height: 590rem;
+    }
 
 .Reward_base__s600x450_f8 .Reward_overlay_68 {
-    width: 670rem;
-    height: 575rem;
-}
+        width: 670rem;
+        height: 575rem;
+    }
 
 .Reward_highlight_36 {
     width: 100%;
@@ -1194,35 +1174,35 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 }
 
 .Reward_base__s48x48_46 .Reward_info_72,
-.Reward_base__small_c0 .Reward_info_72 {
-    margin: -10rem -10rem 0;
-}
+    .Reward_base__small_c0 .Reward_info_72 {
+        margin: -10rem -10rem 0;
+    }
 
 .Reward_info__multi_63 {
-    margin-right: 2rem;
-    text-align: right;
-}
+        margin-right: 2rem;
+        text-align: right;
+    }
 
 .Reward_base__s48x48_46 .Reward_info__multi_63,
-.Reward_base__small_c0 .Reward_info__multi_63 {
-    margin-right: 0;
-}
+        .Reward_base__small_c0 .Reward_info__multi_63 {
+            margin-right: 0;
+        }
 
 .Reward_info__credits_ef {
-    color: #e9e2bf;
-}
+        color: #E9E2BF;
+    }
 
 .Reward_info__gold_36 {
-    color: #ffc363;
-}
+        color: #FFC363;
+    }
 
 .Reward_info__crystal_36 {
-    color: #c9c9b6;
-}
+        color: #C9C9B6;
+    }
 
 .Reward_info__premiumTank_d3 {
-    color: #ffdd99;
-}
+        color: #FFDD99;
+    }
 
 .Reward_timer_d3 {
     background: no-repeat center / contain;
@@ -1231,22 +1211,22 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 }
 
 .Reward_base__s48x48_46 .Reward_timer_d3,
-.Reward_base__small_c0 .Reward_timer_d3 {
-    width: 23rem;
-    height: 23rem;
-    background-image: url('R.images.gui.maps.icons.quests.bonuses.small.timer');
-    top: -6rem;
-    right: -6rem;
-}
+    .Reward_base__small_c0 .Reward_timer_d3 {
+        width: 23rem;
+        height: 23rem;
+        background-image: url('R.images.gui.maps.icons.quests.bonuses.small.timer');
+        top: -6rem;
+        right: -6rem;
+    }
 
 .Reward_base__s80x80_ce .Reward_timer_d3,
-.Reward_base__big_e5 .Reward_timer_d3 {
-    width: 48rem;
-    height: 48rem;
-    background-image: url('R.images.gui.maps.icons.quests.bonuses.big.timer');
-    top: -14rem;
-    right: -14rem;
-}
+    .Reward_base__big_e5 .Reward_timer_d3 {
+        width: 48rem;
+        height: 48rem;
+        background-image: url('R.images.gui.maps.icons.quests.bonuses.big.timer');
+        top: -14rem;
+        right: -14rem;
+    }
 
 .AnimationRewards_base_f0 {
     display: flex;
@@ -1258,8 +1238,8 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 }
 
 .AnimationRewards_reward_68 + .AnimationRewards_reward_68 {
-    margin-left: 30rem;
-}
+        margin-left: 30rem;
+    }
 
 @keyframes AnimationRewards_blink_4e {
     0% {
@@ -1298,42 +1278,42 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 }
 
 .PopoverDecorator_arrow__bottom_c3,
-.PopoverDecorator_arrow__top_6e {
-    width: 301rem;
-    height: 90rem;
-    margin: 0 58rem;
-    background-image: url('R.images.gui.maps.icons.popovers.popover_arrow_top');
-    left: 50%;
-}
+    .PopoverDecorator_arrow__top_6e {
+        width: 301rem;
+        height: 90rem;
+        margin: 0 58rem;
+        background-image: url('R.images.gui.maps.icons.popovers.popover_arrow_top');
+        left: 50%;
+    }
 
 .PopoverDecorator_arrow__left_7a,
-.PopoverDecorator_arrow__right_b6 {
-    width: 84rem;
-    height: 181rem;
-    margin: 58rem 0;
-    background-image: url('R.images.gui.maps.icons.popovers.popover_arrow_left');
-    top: 50%;
-}
+    .PopoverDecorator_arrow__right_b6 {
+        width: 84rem;
+        height: 181rem;
+        margin: 58rem 0;
+        background-image: url('R.images.gui.maps.icons.popovers.popover_arrow_left');
+        top: 50%;
+    }
 
 .PopoverDecorator_arrow__left_7a {
-    right: 10rem;
-    transform: scaleX(-1) translateY(-90rem);
-}
+        right: 10rem;
+        transform: scaleX(-1) translateY(-90rem);
+    }
 
 .PopoverDecorator_arrow__right_b6 {
-    left: 10rem;
-    transform: translateY(-90rem);
-}
+        left: 10rem;
+        transform: translateY(-90rem);
+    }
 
 .PopoverDecorator_arrow__top_6e {
-    bottom: 8rem;
-    transform: scaleY(-1) translateX(-150rem);
-}
+        bottom: 8rem;
+        transform: scaleY(-1) translateX(-150rem);
+    }
 
 .PopoverDecorator_arrow__bottom_c3 {
-    top: 8rem;
-    transform: translateX(-150rem);
-}
+        top: 8rem;
+        transform: translateX(-150rem);
+    }
 
 .PopoverDecorator_closeBtn_32 {
     width: 18rem;
@@ -1347,13 +1327,13 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 }
 
 .PopoverDecorator_closeBtn_32:hover {
-    filter: brightness(160%);
-}
+        filter: brightness(160%);
+    }
 
 .PopoverDecorator_closeBtn_32:active {
-    background-image: url('R.images.gui.maps.icons.popovers.close_button_slim_press');
-    filter: brightness(100%);
-}
+        background-image: url('R.images.gui.maps.icons.popovers.close_button_slim_press');
+        filter: brightness(100%);
+    }
 
 .PopoverDecorator_content_f0 {
     position: relative;
@@ -1368,75 +1348,74 @@ This bug is reproduced in Google Chrome 81.0.4044.113
     position: relative;
 }
 
-.DiscountReward_base__main_17 {
-    height: 270rem;
+    .DiscountReward_base__main_17 {
+        height: 270rem;
+    }
+
+    .mediaMedium .DiscountReward_base_98 {
+        height: 270rem;
 }
 
-.mediaMedium .DiscountReward_base_98 {
-    height: 270rem;
+    .mediaMedium .DiscountReward_base__main_17 {
+            height: 356rem;
+        }
+
+    .mediaExtraLarge .DiscountReward_base_98 {
+        height: 356rem;
 }
 
-.mediaMedium .DiscountReward_base__main_17 {
-    height: 356rem;
-}
+    .mediaExtraLarge .DiscountReward_base__main_17 {
+            height: 494rem;
+        }
 
-.mediaExtraLarge .DiscountReward_base_98 {
-    height: 356rem;
-}
-
-.mediaExtraLarge .DiscountReward_base__main_17 {
-    height: 494rem;
-}
-
-.DiscountReward_base__applied_6d {
-    pointer-events: none;
-}
+    .DiscountReward_base__applied_6d {
+        pointer-events: none;
+    }
 
 .DiscountReward_vehicleLevel_77 {
-    color: #ffffff;
+    color: #FFFFFF;
     font-size: 18rem;
     font-weight: 400;
     line-height: 1.25;
-    text-shadow:
-        0 1rem 7rem #fff,
-        0 1rem 7rem rgba(255, 255, 255, 0.7);
+    text-shadow: 0 1rem 7rem #fff,
+        0 1rem 7rem rgba(255, 255, 255, .7);
     position: absolute;
     top: 25rem;
     left: 60rem;
 }
 
 .mediaMedium .DiscountReward_vehicleLevel_77 {
-    top: 30rem;
-    left: 80rem;
+        top: 30rem;
+        left: 80rem;
 }
 
 .mediaLarge .DiscountReward_vehicleLevel_77 {
-    top: 30rem;
-    left: 75rem;
+        top: 30rem;
+        left: 75rem;
 }
 
 .mediaExtraLarge .DiscountReward_vehicleLevel_77 {
-    font-size: 36rem;
-    top: 35rem;
-    left: 110rem;
+        font-size: 36rem;
+        top: 35rem;
+        left: 110rem;
 }
 
 .DiscountReward_vehicleLevel__main_ca {
-    font-size: 24rem;
-    top: 32rem;
-    left: 77rem;
-}
+        font-size: 24rem;
+        top: 32rem;
+        left: 77rem;
+    }
 
 .mediaMedium .DiscountReward_vehicleLevel__main_ca {
-    font-size: 36rem;
-    top: 32rem;
-    left: 100rem;
+            font-size: 36rem;
+            top: 32rem;
+            left: 100rem;
 }
 
 .mediaExtraLarge .DiscountReward_vehicleLevel__main_ca {
-    font-size: 48rem;
-    top: 58rem;
-    left: 160rem;
+            font-size: 48rem;
+            top: 58rem;
+            left: 160rem;
 }
 
 .DiscountReward_discount_95 {
@@ -1444,8 +1423,7 @@ This bug is reproduced in Google Chrome 81.0.4044.113
     font-size: 22rem;
     font-weight: 700;
     line-height: 1.2;
-    text-shadow:
-        0 0 4rem rgba(255, 127, 0, 0.25),
+    text-shadow: 0 0 4rem rgba(255, 127, 0, .25),
         0 0 7rem #ff2a00,
         0 0 7rem #e52;
     position: absolute;
@@ -1455,48 +1433,48 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 }
 
 .mediaMedium .DiscountReward_discount_95 {
-    color: #fd9;
-    font-size: 28rem;
-    font-weight: 700;
-    line-height: 1.1;
-    right: 28rem;
-    bottom: 103rem;
+        color: #fd9;
+        font-size: 28rem;
+        font-weight: 700;
+        line-height: 1.1;
+        right: 28rem;
+        bottom: 103rem;
 }
 
 .mediaExtraLarge .DiscountReward_discount_95 {
-    color: #fd9;
-    font-size: 36rem;
-    font-weight: 700;
-    line-height: 1.1;
-    right: 43rem;
-    bottom: 130rem;
+        color: #fd9;
+        font-size: 36rem;
+        font-weight: 700;
+        line-height: 1.1;
+        right: 43rem;
+        bottom: 130rem;
 }
 
 .DiscountReward_discount__main_da {
-    color: #fd9;
-    font-size: 28rem;
-    font-weight: 700;
-    line-height: 1.1;
-    right: 30rem;
-    bottom: 80rem;
-}
+        color: #fd9;
+        font-size: 28rem;
+        font-weight: 700;
+        line-height: 1.1;
+        right: 30rem;
+        bottom: 80rem;
+    }
 
 .mediaMedium .DiscountReward_discount__main_da {
-    color: #fd9;
-    font-size: 36rem;
-    font-weight: 700;
-    line-height: 1.1;
-    right: 47rem;
-    bottom: 102rem;
+            color: #fd9;
+            font-size: 36rem;
+            font-weight: 700;
+            line-height: 1.1;
+            right: 47rem;
+            bottom: 102rem;
 }
 
 .mediaExtraLarge .DiscountReward_discount__main_da {
-    color: #fd9;
-    font-size: 56rem;
-    font-weight: 700;
-    line-height: 1.1;
-    right: 65rem;
-    bottom: 150rem;
+            color: #fd9;
+            font-size: 56rem;
+            font-weight: 700;
+            line-height: 1.1;
+            right: 65rem;
+            bottom: 150rem;
 }
 
 .DiscountReward_applyButton_8f {
@@ -1507,20 +1485,20 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 }
 
 .mediaMedium .DiscountReward_applyButton__main_90 {
-    bottom: -5rem;
+            bottom: -5rem;
 }
 
 .mediaExtraLarge .DiscountReward_applyButton__main_90 {
-    bottom: -15rem;
+            bottom: -15rem;
 }
 
 .DiscountReward_base__applied_6d .DiscountReward_applyButton_8f {
-    visibility: hidden;
-}
+        visibility: hidden;
+    }
 
 .DiscountReward_applied_01 {
-    width: 60rem;
-    height: 40rem;
+    width: 206rem;
+    height: 86rem;
     background: url('R.images.new_year.gui.maps.icons.newYear.level_up.discount_applied') no-repeat center / contain;
     visibility: hidden;
     position: absolute;
@@ -1528,18 +1506,12 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 }
 
 .mediaMedium .DiscountReward_applied_01 {
-    bottom: -22rem;
-}
-
-.mediaExtraLarge .DiscountReward_applied_01 {
-    width: 108rem;
-    height: 48rem;
-    background-image: url('R.images.new_year.gui.maps.icons.newYear.level_up.discount_applied_large');
+        bottom: -22rem;
 }
 
 .DiscountReward_base__applied_6d .DiscountReward_applied_01 {
-    visibility: visible;
-}
+        visibility: visible;
+    }
 
 .VehicleInfo_base_1c {
     color: #e9e2bf;
@@ -1585,7 +1557,7 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 
     80% {
         filter: brightness(1.3);
-        transform: scale(0.95);
+        transform: scale(.95);
     }
 
     100% {
@@ -1622,7 +1594,7 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 @keyframes HugeReward_showSubTitle_fa {
     0% {
         opacity: 0;
-        transform: scale(0.9) translateY(50%);
+        transform: scale(.9) translateY(50%);
     }
 
     100% {
@@ -1647,7 +1619,7 @@ This bug is reproduced in Google Chrome 81.0.4044.113
     }
 
     100% {
-        opacity: 0.5;
+        opacity: .5;
     }
 }
 
@@ -1699,8 +1671,8 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 }
 
 .HugeReward_reward_33 + .HugeReward_reward_33 {
-    margin-left: 30rem;
-}
+        margin-left: 30rem;
+    }
 
 @keyframes HugeReward_blink_27 {
     0% {
@@ -1726,32 +1698,32 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 }
 
 .mediaMedium .HugeReward_hugeRewardImage_78 {
-    width: 296rem;
-    height: 222rem;
+        width: 296rem;
+        height: 222rem;
 }
 
 .mediaExtraLarge .HugeReward_hugeRewardImage_78 {
-    width: 400rem;
-    height: 300rem;
+        width: 400rem;
+        height: 300rem;
 }
 
 .HugeReward_base__main_56 .HugeReward_hugeRewardImage_78 {
-    width: 296rem;
-    height: 222rem;
-}
+        width: 296rem;
+        height: 222rem;
+    }
 
 .mediaMedium .HugeReward_base__main_56 .HugeReward_hugeRewardImage_78 {
-    width: 400rem;
-    height: 300rem;
+            width: 400rem;
+            height: 300rem;
 }
 
 .mediaExtraLarge .HugeReward_base__main_56 .HugeReward_hugeRewardImage_78 {
-    width: 600rem;
-    height: 450rem;
+            width: 600rem;
+            height: 450rem;
 }
 
 .HugeReward_hugeRewardText_07 {
-    color: #e9e2bf;
+    color: #E9E2BF;
     font-size: 18rem;
     font-weight: 700;
     line-height: 1.1;
@@ -1765,36 +1737,36 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 }
 
 .mediaMedium .HugeReward_hugeRewardText_07 {
-    color: #e9e2bf;
-    font-size: 24rem;
-    font-weight: 700;
-    line-height: 1.2;
+        color: #E9E2BF;
+        font-size: 24rem;
+        font-weight: 700;
+        line-height: 1.2;
 }
 
 .HugeReward_base__main_56 .HugeReward_hugeRewardText_07 {
-    color: #e9e2bf;
-    font-size: 18rem;
-    font-weight: 700;
-    line-height: 1.1;
-    animation-delay: 700ms;
-}
+        color: #E9E2BF;
+        font-size: 18rem;
+        font-weight: 700;
+        line-height: 1.1;
+        animation-delay: 700ms;
+    }
 
 .mediaMedium .HugeReward_base__main_56 .HugeReward_hugeRewardText_07 {
-    color: #e9e2bf;
-    font-size: 22rem;
-    font-weight: 700;
-    line-height: 1.2;
+            color: #E9E2BF;
+            font-size: 22rem;
+            font-weight: 700;
+            line-height: 1.2;
 }
 
 .mediaLarge .HugeReward_base__main_56 .HugeReward_hugeRewardText_07 {
-    color: #e9e2bf;
-    font-size: 24rem;
-    font-weight: 700;
-    line-height: 1.2;
+            color: #E9E2BF;
+            font-size: 24rem;
+            font-weight: 700;
+            line-height: 1.2;
 }
 
 .HugeReward_hugeRewardCount_07 {
-    color: #e9e2bf;
+    color: #E9E2BF;
     font-size: 22rem;
     font-weight: 700;
     line-height: 1.2;
@@ -1806,34 +1778,34 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 }
 
 .mediaMedium .HugeReward_hugeRewardCount_07 {
-    color: #e9e2bf;
-    font-size: 28rem;
-    font-weight: 700;
-    line-height: 1.1;
+        color: #E9E2BF;
+        font-size: 28rem;
+        font-weight: 700;
+        line-height: 1.1;
 }
 
 .mediaExtraLarge .HugeReward_hugeRewardCount_07 {
-    right: 20rem;
-    bottom: 20rem;
+        right: 20rem;
+        bottom: 20rem;
 }
 
 .HugeReward_base__main_56 .HugeReward_hugeRewardCount_07 {
-    color: #e9e2bf;
-    font-size: 28rem;
-    font-weight: 700;
-    line-height: 1.1;
-    right: 10rem;
-    bottom: 10rem;
-    animation-delay: 660ms;
-}
+        color: #E9E2BF;
+        font-size: 28rem;
+        font-weight: 700;
+        line-height: 1.1;
+        right: 10rem;
+        bottom: 10rem;
+        animation-delay: 660ms;
+    }
 
 .mediaMedium .HugeReward_base__main_56 .HugeReward_hugeRewardCount_07 {
-    color: #e9e2bf;
-    font-size: 36rem;
-    font-weight: 700;
-    line-height: 1.1;
-    right: 20rem;
-    bottom: 20rem;
+            color: #E9E2BF;
+            font-size: 36rem;
+            font-weight: 700;
+            line-height: 1.1;
+            right: 20rem;
+            bottom: 20rem;
 }
 
 .App_base_c4 {
@@ -1841,17 +1813,17 @@ This bug is reproduced in Google Chrome 81.0.4044.113
     padding: 20rem;
     background: linear-gradient(
         180deg,
-        rgba(51, 51, 41, 0.3) 0%,
+        rgba(51, 51, 41, .3) 0%,
         transparent 15.62%,
         transparent 88.02%,
-        rgba(51, 51, 41, 0.1) 100%
+        rgba(51, 51, 41, .1) 100%
     );
     display: flex;
     flex-direction: column;
 }
 
 .App_header_84 {
-    color: #ffdd99;
+    color: #FFDD99;
     font-size: 18rem;
     font-weight: 700;
     line-height: 1.1;
@@ -1859,7 +1831,7 @@ This bug is reproduced in Google Chrome 81.0.4044.113
 }
 
 .App_paragraph_2a {
-    color: #c9c9b6;
+    color: #C9C9B6;
     font-size: 14rem;
     font-weight: 400;
     line-height: 1.3;
@@ -1873,3 +1845,4 @@ This bug is reproduced in Google Chrome 81.0.4044.113
     background: url('R.images.gui.maps.icons.tooltip.tool_tip_separator') no-repeat center / contain;
     margin: 12rem 0;
 }
+
