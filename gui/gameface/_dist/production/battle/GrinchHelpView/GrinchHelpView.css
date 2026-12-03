@@ -1,4 +1,12 @@
-.GrinchHelpViewApp_base_b1 {
+/* stylelint-disable scss/dollar-variable-pattern */
+
+/* stylelint-disable selector-no-qualifying-type */
+
+.GrinchHelpViewApp_mt_4_db097 {
+    margin-top: 4rem;
+}
+
+.GrinchHelpViewApp_base_d285b {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -8,7 +16,7 @@
     background: rgba(13, 14, 6, 0.74);
 }
 
-.GrinchHelpViewApp_header_c4 {
+.GrinchHelpViewApp_header_f1aa2 {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -18,86 +26,106 @@
     position: relative;
 }
 
-.mediaMedium .GrinchHelpViewApp_header_c4 {
-    min-width: 250rem;
-    margin-bottom: 95rem;
+.mediaMedium .GrinchHelpViewApp_header_f1aa2 {
+        min-width: 250rem;
+        margin-bottom: 95rem;
 }
 
-.GrinchHelpViewApp_header_title_2a {
-    margin-top: -5rem;
-    color: #f9efc7;
-    font-size: 24rem;
-    font-weight: 400;
-    text-align: center;
-    z-index: 2;
+.GrinchHelpViewApp_header_title_ac30e {
+        margin-top: -5rem;
+        color: #f9efc7;
+        font-size: 24rem;
+        font-weight: 400;
+        text-align: center;
+        z-index: 2;
+    }
+
+.mediaMedium .GrinchHelpViewApp_header_title_ac30e {
+            margin-top: -10rem;
+            font-size: 42rem;
 }
 
-.mediaMedium .GrinchHelpViewApp_header_title_2a {
-    margin-top: -10rem;
-    font-size: 42rem;
+body[lang='ja'] .mediaMedium .GrinchHelpViewApp_header_title_ac30e,
+    body[lang='ko'] .mediaMedium .GrinchHelpViewApp_header_title_ac30e,
+    body[lang='zh_tw'] .mediaMedium .GrinchHelpViewApp_header_title_ac30e,
+    body[lang='zh_sg'] .mediaMedium .GrinchHelpViewApp_header_title_ac30e,
+    body[lang='zh_cn'] .mediaMedium .GrinchHelpViewApp_header_title_ac30e,
+    body[lang='vi'] .mediaMedium .GrinchHelpViewApp_header_title_ac30e,
+    body[lang='th'] .mediaMedium .GrinchHelpViewApp_header_title_ac30e {
+                margin-top: -4rem;
+    }
+
+body[lang='ja'] .GrinchHelpViewApp_header_title_ac30e,
+    body[lang='ko'] .GrinchHelpViewApp_header_title_ac30e,
+    body[lang='zh_tw'] .GrinchHelpViewApp_header_title_ac30e,
+    body[lang='zh_sg'] .GrinchHelpViewApp_header_title_ac30e,
+    body[lang='zh_cn'] .GrinchHelpViewApp_header_title_ac30e,
+    body[lang='vi'] .GrinchHelpViewApp_header_title_ac30e,
+    body[lang='th'] .GrinchHelpViewApp_header_title_ac30e {
+            margin-top: -2rem;
+    }
+
+.GrinchHelpViewApp_header_left_e7788 {
+        width: 170rem;
+        height: 130rem;
+        background: url('R.images.grinch.gui.maps.icons.announcements.banner.small.banner_left') center center / contain
+            no-repeat;
+        position: absolute;
+        top: -25rem;
+        left: -101rem;
+        z-index: 1;
+    }
+
+.mediaMedium .GrinchHelpViewApp_header_left_e7788 {
+            width: 236rem;
+            height: 234rem;
+            background: url('R.images.grinch.gui.maps.icons.announcements.banner.large.banner_left') center center /
+                contain no-repeat;
+            top: -42rem;
+            left: -140rem;
 }
 
-.GrinchHelpViewApp_header_left_1b {
-    width: 170rem;
-    height: 130rem;
-    background: url('R.images.grinch.gui.maps.icons.announcements.banner.small.banner_left') center center / contain
-        no-repeat;
-    position: absolute;
-    top: -25rem;
-    left: -101rem;
-    z-index: 1;
+.GrinchHelpViewApp_header_center_bdeca {
+        height: 130rem;
+        background: url('R.images.grinch.gui.maps.icons.announcements.banner.small.banner_center') center center / 90rem
+            130rem repeat-x;
+        position: absolute;
+        top: -25rem;
+        right: 69rem;
+        left: 69rem;
+        z-index: 1;
+    }
+
+.mediaMedium .GrinchHelpViewApp_header_center_bdeca {
+            height: 234rem;
+            background: url('R.images.grinch.gui.maps.icons.announcements.banner.large.banner_center') center center /
+                140rem 234rem repeat-x;
+            top: -42rem;
+            right: 96rem;
+            left: 96rem;
 }
 
-.mediaMedium .GrinchHelpViewApp_header_left_1b {
-    width: 236rem;
-    height: 234rem;
-    background: url('R.images.grinch.gui.maps.icons.announcements.banner.large.banner_left') center center / contain
-        no-repeat;
-    top: -42rem;
-    left: -140rem;
+.GrinchHelpViewApp_header_right_f6158 {
+        width: 170rem;
+        height: 130rem;
+        background: url('R.images.grinch.gui.maps.icons.announcements.banner.small.banner_right') center center /
+            contain no-repeat;
+        position: absolute;
+        top: -25rem;
+        right: -101rem;
+        z-index: 1;
+    }
+
+.mediaMedium .GrinchHelpViewApp_header_right_f6158 {
+            width: 236rem;
+            height: 234rem;
+            background: url('R.images.grinch.gui.maps.icons.announcements.banner.large.banner_right') center center /
+                contain no-repeat;
+            top: -42rem;
+            right: -140rem;
 }
 
-.GrinchHelpViewApp_header_center_9e {
-    height: 130rem;
-    background: url('R.images.grinch.gui.maps.icons.announcements.banner.small.banner_center') center center / 90rem
-        130rem repeat-x;
-    position: absolute;
-    top: -25rem;
-    right: 69rem;
-    left: 69rem;
-    z-index: 1;
-}
-
-.mediaMedium .GrinchHelpViewApp_header_center_9e {
-    height: 234rem;
-    background: url('R.images.grinch.gui.maps.icons.announcements.banner.large.banner_center') center center / 140rem
-        234rem repeat-x;
-    top: -42rem;
-    right: 96rem;
-    left: 96rem;
-}
-
-.GrinchHelpViewApp_header_right_de {
-    width: 170rem;
-    height: 130rem;
-    background: url('R.images.grinch.gui.maps.icons.announcements.banner.small.banner_right') center center / contain
-        no-repeat;
-    position: absolute;
-    top: -25rem;
-    right: -101rem;
-    z-index: 1;
-}
-
-.mediaMedium .GrinchHelpViewApp_header_right_de {
-    width: 236rem;
-    height: 234rem;
-    background: url('R.images.grinch.gui.maps.icons.announcements.banner.large.banner_right') center center / contain
-        no-repeat;
-    top: -42rem;
-    right: -140rem;
-}
-
-.GrinchHelpViewApp_content_ff {
+.GrinchHelpViewApp_content_e3376 {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
@@ -106,11 +134,11 @@
     width: 920rem;
 }
 
-.mediaMedium .GrinchHelpViewApp_content_ff {
-    width: 1135rem;
+.mediaMedium .GrinchHelpViewApp_content_e3376 {
+        width: 1135rem;
 }
 
-.GrinchHelpViewApp_contentBlock_0f {
+.GrinchHelpViewApp_contentBlock_e633a {
     display: flex;
     flex-direction: column;
     align-items: stretch;
@@ -119,29 +147,30 @@
     position: relative;
 }
 
-.mediaMedium .GrinchHelpViewApp_contentBlock_0f {
-    width: 260rem;
+.mediaMedium .GrinchHelpViewApp_contentBlock_e633a {
+        width: 260rem;
 }
 
-.GrinchHelpViewApp_contentBlock_image_65 {
-    width: 212rem;
-    height: 308rem;
-    margin-bottom: 24rem;
+.GrinchHelpViewApp_contentBlock_image_e40dc {
+        width: 212rem;
+        height: 308rem;
+        margin-bottom: 24rem;
+    }
+
+.mediaMedium .GrinchHelpViewApp_contentBlock_image_e40dc {
+            width: 260rem;
+            height: 400rem;
+            margin-bottom: 32rem;
 }
 
-.mediaMedium .GrinchHelpViewApp_contentBlock_image_65 {
-    width: 260rem;
-    height: 400rem;
-    margin-bottom: 32rem;
+.GrinchHelpViewApp_contentBlock_description_dd822 {
+        color: #f9efc7;
+        font-size: 16rem;
+        font-weight: 400;
+        text-align: center;
+    }
+
+.mediaMedium .GrinchHelpViewApp_contentBlock_description_dd822 {
+            font-size: 22rem;
 }
 
-.GrinchHelpViewApp_contentBlock_description_0d {
-    color: #f9efc7;
-    font-size: 16rem;
-    font-weight: 400;
-    text-align: center;
-}
-
-.mediaMedium .GrinchHelpViewApp_contentBlock_description_0d {
-    font-size: 22rem;
-}

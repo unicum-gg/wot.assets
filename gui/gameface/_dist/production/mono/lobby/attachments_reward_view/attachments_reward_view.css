@@ -13,10 +13,10 @@
   animation: RewardScreenApp_backgroundAlpha_7bb1de4a 0.3s linear forwards;
 }
 
-.RewardScreenApp_closeButton_fe3ea5fd {
+.RewardScreenApp_closeButton_65b978ce {
   position: absolute;
-  top: 30rem;
-  right: 30rem;
+  top: 35rem;
+  right: 26rem;
   z-index: 1;
 }
 
@@ -69,96 +69,98 @@
   height: 675rem;
 }
 
-.RewardScreenApp_content_d81fb243 {
+.RewardScreenApp_content_2ba4fc1c {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   position: absolute;
-  top: 54%;
+  top: 57%;
   left: 50%;
   transform: translate(-50%, -50%);
 }
-.mediaMedium .RewardScreenApp_content_d81fb243 {
-  top: 58%;
+.mediaMedium .RewardScreenApp_content_2ba4fc1c {
+  top: 59%;
 }
-.mediaLarge .RewardScreenApp_content_d81fb243 {
-  top: 56%;
+.mediaLarge .RewardScreenApp_content_2ba4fc1c {
+  top: 57%;
 }
 
-.RewardScreenApp_footer_dda579d0 {
-  margin-top: 115rem;
+.RewardScreenApp_footer_196e3e7a {
+  margin-top: 120rem;
   color: #f2e9db;
   text-align: center;
   letter-spacing: -0.1rem;
   mask: linear-gradient(90deg, #000 100%) 50%/0% 100%;
-  mask-repeat: no-repeat;
   animation: RewardScreenApp_textMask_7bb1de4a 0.4s 2.1s linear forwards;
 }
-.mediaMedium .RewardScreenApp_footer_dda579d0 {
-  margin-top: 134rem;
+.mediaMedium .RewardScreenApp_footer_196e3e7a {
+  margin-top: 140rem;
 }
-.mediaLarge .RewardScreenApp_footer_dda579d0 {
-  margin-top: 168rem;
+.mediaLarge .RewardScreenApp_footer_196e3e7a {
+  margin-top: 176rem;
 }
-.mediaExtraLarge .RewardScreenApp_footer_dda579d0 {
-  margin-top: 180rem;
+.RewardScreenApp_footer__rare_e6442e4 {
+  color: #80d2fd;
 }
 .RewardScreenApp_footer__epic_600ee0 {
   color: #f3ccfd;
 }
 
-.RewardScreenApp_title_d050a6f {
+.RewardScreenApp_title_a402c05c {
   display: flex;
-  font-size: 32rem;
+  margin-bottom: 2rem;
+  font-size: 28rem;
   font-weight: 700;
 }
-.mediaMedium .RewardScreenApp_title_d050a6f {
-  font-size: 40rem;
+.mediaMedium .RewardScreenApp_title_a402c05c {
+  margin-bottom: 2rem;
+  font-size: 32rem;
 }
-.mediaLarge .RewardScreenApp_title_d050a6f {
-  font-size: 40rem;
+.mediaLarge .RewardScreenApp_title_a402c05c {
+  font-size: 38rem;
 }
-.mediaExtraLarge .RewardScreenApp_title_d050a6f {
-  font-size: 56rem;
+.mediaExtraLarge .RewardScreenApp_title_a402c05c {
+  font-size: 52rem;
 }
 
-.RewardScreenApp_subTitle_4d20c058 {
-  margin-top: -5rem;
+.RewardScreenApp_subTitle_b59c6839 {
   color: #f2e9db;
-  font-size: 16rem;
+  font-size: 14rem;
   letter-spacing: 1rem;
 }
-.mediaLarge .RewardScreenApp_subTitle_4d20c058 {
-  margin-top: 2rem;
-  font-size: 22rem;
+.mediaLarge .RewardScreenApp_subTitle_b59c6839 {
+  font-size: 18rem;
 }
-.mediaExtraLarge .RewardScreenApp_subTitle_4d20c058 {
-  margin-top: -2rem;
-  font-size: 28rem;
+.mediaExtraLarge .RewardScreenApp_subTitle_b59c6839 {
+  font-size: 24rem;
 }
-.RewardScreenApp_footer__epic_600ee0 .RewardScreenApp_subTitle_4d20c058 {
+.RewardScreenApp_footer__rare_e6442e4 .RewardScreenApp_subTitle_b59c6839 {
+  color: #80d2fd;
+}
+.RewardScreenApp_footer__epic_600ee0 .RewardScreenApp_subTitle_b59c6839 {
   color: #f3ccfd;
 }
 
-.RewardScreenApp_buttons_b3468902 {
+.RewardScreenApp_buttons_fff5d070 {
   display: flex;
-  margin-top: 54rem;
+  margin-top: 20rem;
 }
-.mediaMedium .RewardScreenApp_buttons_b3468902 {
-  margin-top: 46rem;
-}
-.mediaExtraLarge .RewardScreenApp_buttons_b3468902 {
-  margin-top: 34rem;
+.mediaLarge .RewardScreenApp_buttons_fff5d070 {
+  margin-top: 28rem;
 }
 
-.mediaLarge .RewardScreenApp_button_57140b49 {
+.RewardScreenApp_button_53d627a8 {
+  min-width: 160rem;
+  min-height: 24rem;
+}
+.mediaLarge .RewardScreenApp_button_53d627a8 {
   min-height: 32rem;
 }
-.mediaExtraLarge .RewardScreenApp_button_57140b49 {
+.mediaExtraLarge .RewardScreenApp_button_53d627a8 {
   min-width: 180rem;
 }
-.RewardScreenApp_button_57140b49 + .RewardScreenApp_button_57140b49 {
+.RewardScreenApp_button_53d627a8 + .RewardScreenApp_button_53d627a8 {
   margin-left: 15rem;
 }
 
