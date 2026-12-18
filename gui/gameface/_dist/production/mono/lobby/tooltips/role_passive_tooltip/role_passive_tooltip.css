@@ -1,0 +1,79 @@
+/* stylelint-disable selector-no-qualifying-type */
+/* stylelint-disable selector-no-qualifying-type */
+/* stylelint-disable scss/dollar-variable-pattern */
+.RolePassiveTooltipApp_44050840 {
+  width: 400rem;
+  padding: 8rem 20rem 16rem;
+}
+
+.RolePassiveTooltipApp_header_9b4e9880 {
+  display: flex;
+}
+
+.RolePassiveTooltipApp_passive_bcbd37a4 {
+  width: 48rem;
+  height: 48rem;
+  background: no-repeat center/contain;
+}
+
+.RolePassiveTooltipApp_info_e2dc5758 {
+  margin-left: 10rem;
+}
+
+.RolePassiveTooltipApp_name_ecaadb9b {
+  font-size: 22rem;
+  font-weight: 700;
+  line-height: 1.3em;
+  color: rgba(var(--color-general-primary-rgb), 0.9);
+  font-weight: 600;
+}
+
+.RolePassiveTooltipApp_role_98e84a58 {
+  font-size: 18rem;
+  font-weight: 400;
+  line-height: 1.3em;
+  margin-top: -1rem;
+  color: var(--color-general-tertiary);
+}
+
+.RolePassiveTooltipApp_roleIcon_9c854163 {
+  width: 16rem;
+  height: 16rem;
+  margin: 0 4rem;
+  background: no-repeat center/contain;
+}
+
+.RolePassiveTooltipApp_roleName_68fa2977 {
+  font-size: 18rem;
+  font-weight: 400;
+  line-height: 1.3em;
+  color: rgba(var(--color-general-primary-rgb), 0.9);
+}
+
+.RolePassiveTooltipApp_divider_df577bab {
+  width: 400rem;
+  height: 9rem;
+  margin: 13rem 0 0 -20rem;
+  background: url("R.images.last_stand.gui.maps.icons.common.divider_dotty") no-repeat center/cover;
+}
+
+.RolePassiveTooltipApp_content_5a7e1eb4 {
+  margin-top: 3rem;
+}
+
+.RolePassiveTooltipApp_value_c8e2175d {
+  font-size: 18rem;
+  font-weight: 400;
+  line-height: 1.3em;
+  color: var(--color-general-tertiary);
+  font-weight: 600;
+}
+
+.RolePassiveTooltipApp_description_499884fa {
+  font-size: 18rem;
+  font-weight: 400;
+  line-height: 1.3em;
+  margin-top: 2rem;
+  color: var(--color-general-tertiary);
+  line-height: 22rem;
+}

@@ -1276,7 +1276,7 @@
 }
 /* should be percentage of screen width */
 /* should be percentage of screen width */
-.CurrentPositionPanel_5c9fd05c {
+.CurrentPositionPanel_3191962a {
   color: #cbac77;
   font-size: 16rem;
   font-weight: 400;
@@ -1289,6 +1289,13 @@
   border: 1rem solid rgba(255, 161, 0, 0.2);
   background-color: rgba(255, 161, 0, 0.1);
   position: relative;
+}
+.mediaMedium .CurrentPositionPanel_3191962a {
+  font-size: 18rem;
+  font-weight: 400;
+  line-height: 1.3em;
+}
+.CurrentPositionPanel_3191962a {
   /* TODO: add state to HasRecordsState and move out this css, and set it only when scroll position doesn't math with personalPositionDistance */
 }
 .CurrentPositionPanel_base__active_93cc4287 {
@@ -7782,25 +7789,25 @@
   color: #b9cccc;
 }
 
-.StatisticsIndicators_icon_cbe85555 {
+.StatisticsIndicators_icon_ba46535b {
   width: 22rem;
   height: 22rem;
   margin-right: 2rem;
   background: no-repeat center/cover;
 }
-.StatisticsIndicators_subIndicator__solo_c1b1351b .StatisticsIndicators_icon_cbe85555 {
-  background-image: url("R.images.comp7.gui.maps.icons.statistics.soloAndDuo_22x22");
+.StatisticsIndicators_subIndicator__solo_c1b1351b .StatisticsIndicators_icon_ba46535b {
+  background-image: url("R.images.comp7.gui.maps.icons.statistics.solo_22x22");
 }
-.StatisticsIndicators_subIndicator__platoon_c1b1351b .StatisticsIndicators_icon_cbe85555 {
-  background-image: url("R.images.comp7.gui.maps.icons.statistics.superPlatoon_22x22");
+.StatisticsIndicators_subIndicator__platoon_c1b1351b .StatisticsIndicators_icon_ba46535b {
+  background-image: url("R.images.comp7.gui.maps.icons.statistics.platoon_22x22");
 }
-.StatisticsIndicators_subIndicator__victory_c1b1351b .StatisticsIndicators_icon_cbe85555 {
+.StatisticsIndicators_subIndicator__victory_c1b1351b .StatisticsIndicators_icon_ba46535b {
   background-image: url("R.images.comp7.gui.maps.icons.statistics.victory");
 }
-.StatisticsIndicators_subIndicator__defeat_c1b1351b .StatisticsIndicators_icon_cbe85555 {
+.StatisticsIndicators_subIndicator__defeat_c1b1351b .StatisticsIndicators_icon_ba46535b {
   background-image: url("R.images.comp7.gui.maps.icons.statistics.defeat");
 }
-.StatisticsIndicators_subIndicator__draw_c1b1351b .StatisticsIndicators_icon_cbe85555 {
+.StatisticsIndicators_subIndicator__draw_c1b1351b .StatisticsIndicators_icon_ba46535b {
   background-image: url("R.images.comp7.gui.maps.icons.statistics.draw");
 }
 
@@ -8564,18 +8571,19 @@
   }
 }
 /* should be percentage of screen width */
-.ProgressionLayout_b39a022a {
+.ProgressionLayout_f362f780 {
   display: flex;
   justify-content: center;
   height: 564rem;
+  position: relative;
 }
-.mediaMedium .ProgressionLayout_b39a022a {
+.mediaMedium .ProgressionLayout_f362f780 {
   height: 690rem;
 }
-.mediaLarge .ProgressionLayout_b39a022a {
+.mediaLarge .ProgressionLayout_f362f780 {
   height: 790rem;
 }
-.mediaExtraLarge .ProgressionLayout_b39a022a {
+.mediaExtraLarge .ProgressionLayout_f362f780 {
   height: 1064rem;
 }
 
@@ -8651,7 +8659,31 @@
   height: 390rem;
 }
 
-.ProgressionLayout_button_1eb45096 {
+.ProgressionLayout_bottomButtonWrapper_829f8a0d {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  position: absolute;
+  bottom: -40rem;
+  left: 0;
+}
+.mediaMedium .ProgressionLayout_bottomButtonWrapper_829f8a0d {
+  bottom: -38rem;
+}
+.mediaLarge .ProgressionLayout_bottomButtonWrapper_829f8a0d {
+  bottom: -64rem;
+}
+.mediaExtraLarge .ProgressionLayout_bottomButtonWrapper_829f8a0d {
+  bottom: -83rem;
+}
+
+.ProgressionLayout_bottomButton_f835fdc3 {
+  min-width: 150rem;
+}
+
+.ProgressionLayout_errorButton_1eb45096 {
   margin-top: 40rem;
 }
 
@@ -15940,6 +15972,9 @@
   width: 345rem;
   height: 600rem;
 }
+.QuestCard_base__inactive_d0c2df6c {
+  opacity: 0.5;
+}
 
 .QuestCard_highlightContainer_d9798897 {
   width: 388rem;
@@ -16026,17 +16061,17 @@
   width: 240rem;
   height: 240rem;
 }
-.QuestCard_base__completed_9c76dd70 .QuestCard_icon_179f870b, .QuestCard_base__locked_9c76dd70 .QuestCard_icon_179f870b {
+.QuestCard_base__inactive_d0c2df6c .QuestCard_icon_179f870b, .QuestCard_base__completed_9c76dd70 .QuestCard_icon_179f870b, .QuestCard_base__locked_9c76dd70 .QuestCard_icon_179f870b {
   mask-image: linear-gradient(180deg, #fff 21%, rgba(255, 255, 255, 0.52) 44.5%, transparent 83%);
   transform: translateY(35rem);
 }
-.mediaMedium .QuestCard_base__completed_9c76dd70 .QuestCard_icon_179f870b, .mediaMedium .QuestCard_base__locked_9c76dd70 .QuestCard_icon_179f870b {
+.mediaMedium .QuestCard_base__inactive_d0c2df6c .QuestCard_icon_179f870b, .mediaMedium .QuestCard_base__completed_9c76dd70 .QuestCard_icon_179f870b, .mediaMedium .QuestCard_base__locked_9c76dd70 .QuestCard_icon_179f870b {
   transform: translateY(50rem);
 }
-.mediaLarge .QuestCard_base__completed_9c76dd70 .QuestCard_icon_179f870b, .mediaLarge .QuestCard_base__locked_9c76dd70 .QuestCard_icon_179f870b {
+.mediaLarge .QuestCard_base__inactive_d0c2df6c .QuestCard_icon_179f870b, .mediaLarge .QuestCard_base__completed_9c76dd70 .QuestCard_icon_179f870b, .mediaLarge .QuestCard_base__locked_9c76dd70 .QuestCard_icon_179f870b {
   transform: translateY(70rem);
 }
-.mediaExtraLarge .QuestCard_base__completed_9c76dd70 .QuestCard_icon_179f870b, .mediaExtraLarge .QuestCard_base__locked_9c76dd70 .QuestCard_icon_179f870b {
+.mediaExtraLarge .QuestCard_base__inactive_d0c2df6c .QuestCard_icon_179f870b, .mediaExtraLarge .QuestCard_base__completed_9c76dd70 .QuestCard_icon_179f870b, .mediaExtraLarge .QuestCard_base__locked_9c76dd70 .QuestCard_icon_179f870b {
   transform: translateY(50rem);
 }
 .QuestCard_base__completed_9c76dd70 .QuestCard_icon_179f870b {
@@ -17637,6 +17672,9 @@
 .mediaExtraLarge .TokenProgress_content_3fb4abff {
   margin-bottom: 60rem;
   padding-top: 53rem;
+}
+.TokenProgress_content__inactive_888b34d2 {
+  opacity: 0.5;
 }
 
 .TokenProgress_progress_3b86b1ea {

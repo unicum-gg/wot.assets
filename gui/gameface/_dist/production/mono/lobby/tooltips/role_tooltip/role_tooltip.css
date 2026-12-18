@@ -1,0 +1,54 @@
+/* stylelint-disable selector-no-qualifying-type */
+/* stylelint-disable selector-no-qualifying-type */
+/* stylelint-disable scss/dollar-variable-pattern */
+.RoleTooltip_6e25bb60 {
+  width: 368rem;
+  padding: 10rem 20rem;
+}
+
+.RoleTooltip_header_46be846d {
+  display: flex;
+}
+
+.RoleTooltip_roleIcon_a4e949e2 {
+  width: 24rem;
+  height: 24rem;
+  background: no-repeat center/contain;
+}
+
+.RoleTooltip_roleName_487aa6d6 {
+  font-size: 22rem;
+  font-weight: 700;
+  line-height: 1.3em;
+  margin: -1rem 0 0 5rem;
+  color: rgba(var(--color-general-primary-rgb), 0.9);
+  font-weight: 600;
+}
+
+.RoleTooltip_divider_9074b982 {
+  width: 368rem;
+  height: 9rem;
+  margin: 4rem 0 0 -20rem;
+  background: url("R.images.last_stand.gui.maps.icons.common.divider_dotty") no-repeat center/cover;
+}
+
+.RoleTooltip_content_1799fe3e {
+  margin-top: 10rem;
+}
+
+.RoleTooltip_title_ded37999 {
+  font-size: 18rem;
+  font-weight: 400;
+  line-height: 1.3em;
+  color: rgba(var(--color-general-primary-rgb), 0.9);
+}
+
+.RoleTooltip_description_896fc423 {
+  font-size: 18rem;
+  font-weight: 400;
+  line-height: 1.3em;
+  margin-top: 4rem;
+  padding-bottom: 6rem;
+  color: var(--color-general-tertiary);
+  line-height: 1.1;
+}

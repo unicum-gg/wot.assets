@@ -1,0 +1,181 @@
+/* stylelint-disable selector-no-qualifying-type */
+/* stylelint-disable selector-no-qualifying-type */
+/* stylelint-disable scss/dollar-variable-pattern */
+/* should be percentage of screen width */
+@keyframes App_fadeIn_0 {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes App_fadeInThreeQuarters_0 {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0.75;
+  }
+}
+@keyframes App_fadeInHalf_0 {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0.5;
+  }
+}
+@keyframes App_fadeOut_0 {
+  0% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes App_fadeInWithScale_0 {
+  0% {
+    opacity: 0;
+    transform: scale(1.2);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@keyframes App_slideUp_0 {
+  0% {
+    opacity: 0;
+    transform: translateY(50%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes App_scale_0 {
+  0% {
+    transform: scale(0);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+@keyframes App_raysAppearance_0 {
+  0% {
+    opacity: 0;
+    transform: translateY(20rem);
+  }
+  100% {
+    opacity: 0.2;
+    transform: translateY(0);
+  }
+}
+@keyframes App_rotate_0 {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes App_reverse-rotate_0 {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+@keyframes App_glowAppearance_0 {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes App_highlightAppearance_0 {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0.8;
+  }
+}
+@keyframes App_blink_0 {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.2;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes App_slideUpIn_0 {
+  from {
+    opacity: 0;
+    transform: translateY(50rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* should be percentage of screen width */
+.App_827287d7 {
+  display: flex;
+  flex-direction: column;
+  width: 302rem;
+  padding: 12rem 20rem 14rem;
+}
+
+.App_heading_d4112357 {
+  font-size: 16rem;
+  font-weight: 700;
+  line-height: 1.3em;
+  color: rgba(var(--color-general-primary-rgb), 0.9);
+  font-weight: 600;
+}
+
+.App_description_9ca023e8 {
+  font-size: 16rem;
+  font-weight: 400;
+  line-height: 1.3em;
+  margin-top: 5rem;
+  color: var(--color-general-secondary);
+  line-height: 16rem;
+}
+
+.App_schedule_f0b4f61b {
+  display: flex;
+  margin: 17rem 0 -4rem;
+}
+
+.App_icon_cd041bc7 {
+  width: 16rem;
+  height: 16rem;
+  margin: 2rem 9rem 0 -2rem;
+  background: url(R.images.gui.maps.icons.buttons.calendar) no-repeat center/contain;
+}
+
+.App_server_ec3021e1 {
+  display: flex;
+  margin: 10rem 0 0 48rem;
+}
+
+.App_periods_be6ce29b {
+  display: flex;
+  flex-direction: column;
+  margin-left: 20rem;
+}
+
+.App_period_45c9bc64 {
+  font-size: 16rem;
+  font-weight: 400;
+  line-height: 1.3em;
+  color: var(--color-general-secondary);
+}

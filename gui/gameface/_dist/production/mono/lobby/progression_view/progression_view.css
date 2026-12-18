@@ -536,88 +536,118 @@
   height: 1900rem;
 }
 
-.Rewards_dust_51cf4c77 {
+.Rewards_dust_d5f2cdae {
   position: absolute;
   top: 0;
   z-index: 1;
 }
-.Rewards_index--0_6f1fad32 .Rewards_dust_51cf4c77 {
+.Rewards_index--0_6f1fad32 .Rewards_dust_d5f2cdae {
   left: 210rem;
 }
-.mediaMedium .Rewards_index--0_6f1fad32 .Rewards_dust_51cf4c77 {
+.mediaMedium .Rewards_index--0_6f1fad32 .Rewards_dust_d5f2cdae {
   top: 103rem;
   left: 280rem;
 }
-.mediaLarge .Rewards_index--0_6f1fad32 .Rewards_dust_51cf4c77 {
+.mediaLarge .Rewards_index--0_6f1fad32 .Rewards_dust_d5f2cdae {
   top: 240rem;
   left: 445rem;
 }
-.mediaExtraLarge .Rewards_index--0_6f1fad32 .Rewards_dust_51cf4c77 {
+.mediaExtraLarge .Rewards_index--0_6f1fad32 .Rewards_dust_d5f2cdae {
   top: 556rem;
   left: 760rem;
 }
-.Rewards_index--1_507b16e2 .Rewards_dust_51cf4c77 {
+.Rewards_index--1_507b16e2 .Rewards_dust_d5f2cdae {
   right: 265rem;
 }
-.mediaMedium .Rewards_index--1_507b16e2 .Rewards_dust_51cf4c77 {
+.mediaMedium .Rewards_index--1_507b16e2 .Rewards_dust_d5f2cdae {
   top: 103rem;
   right: 412rem;
 }
-.mediaLarge .Rewards_index--1_507b16e2 .Rewards_dust_51cf4c77 {
+.mediaLarge .Rewards_index--1_507b16e2 .Rewards_dust_d5f2cdae {
   top: 240rem;
   right: 608rem;
 }
-.mediaExtraLarge .Rewards_index--1_507b16e2 .Rewards_dust_51cf4c77 {
+.mediaExtraLarge .Rewards_index--1_507b16e2 .Rewards_dust_d5f2cdae {
   top: 556rem;
   right: 915rem;
 }
+.Rewards_single_b95d5c8e .Rewards_dust_d5f2cdae {
+  left: 50%;
+  transform: translateX(-50%);
+}
+.mediaMedium .Rewards_single_b95d5c8e .Rewards_dust_d5f2cdae {
+  top: 103rem;
+}
+.mediaLarge .Rewards_single_b95d5c8e .Rewards_dust_d5f2cdae {
+  top: 240rem;
+}
+.mediaExtraLarge .Rewards_single_b95d5c8e .Rewards_dust_d5f2cdae {
+  top: 556rem;
+}
 
-.Rewards_dustParts_51cf4c77 {
+.Rewards_dustParts_d5f2cdae {
   position: absolute;
   top: 0;
   z-index: 1;
 }
-.Rewards_index--0_6f1fad32 .Rewards_dustParts_51cf4c77 {
+.Rewards_index--0_6f1fad32 .Rewards_dustParts_d5f2cdae {
   left: 210rem;
 }
-.mediaMedium .Rewards_index--0_6f1fad32 .Rewards_dustParts_51cf4c77 {
+.mediaMedium .Rewards_index--0_6f1fad32 .Rewards_dustParts_d5f2cdae {
   top: 103rem;
   left: 280rem;
 }
-.mediaLarge .Rewards_index--0_6f1fad32 .Rewards_dustParts_51cf4c77 {
+.mediaLarge .Rewards_index--0_6f1fad32 .Rewards_dustParts_d5f2cdae {
   top: 240rem;
   left: 445rem;
 }
-.mediaExtraLarge .Rewards_index--0_6f1fad32 .Rewards_dustParts_51cf4c77 {
+.mediaExtraLarge .Rewards_index--0_6f1fad32 .Rewards_dustParts_d5f2cdae {
   top: 556rem;
   left: 760rem;
 }
-.Rewards_index--1_507b16e2 .Rewards_dustParts_51cf4c77 {
+.Rewards_index--1_507b16e2 .Rewards_dustParts_d5f2cdae {
   right: 265rem;
 }
-.mediaMedium .Rewards_index--1_507b16e2 .Rewards_dustParts_51cf4c77 {
+.mediaMedium .Rewards_index--1_507b16e2 .Rewards_dustParts_d5f2cdae {
   top: 103rem;
   right: 412rem;
 }
-.mediaLarge .Rewards_index--1_507b16e2 .Rewards_dustParts_51cf4c77 {
+.mediaLarge .Rewards_index--1_507b16e2 .Rewards_dustParts_d5f2cdae {
   top: 240rem;
   right: 608rem;
 }
-.mediaExtraLarge .Rewards_index--1_507b16e2 .Rewards_dustParts_51cf4c77 {
+.mediaExtraLarge .Rewards_index--1_507b16e2 .Rewards_dustParts_d5f2cdae {
   top: 556rem;
   right: 915rem;
 }
+.Rewards_single_b95d5c8e .Rewards_dustParts_d5f2cdae {
+  left: 50%;
+  transform: translateX(-50%);
+}
+.mediaMedium .Rewards_single_b95d5c8e .Rewards_dustParts_d5f2cdae {
+  top: 103rem;
+}
+.mediaLarge .Rewards_single_b95d5c8e .Rewards_dustParts_d5f2cdae {
+  top: 240rem;
+}
+.mediaExtraLarge .Rewards_single_b95d5c8e .Rewards_dustParts_d5f2cdae {
+  top: 556rem;
+}
 
-.Rewards_vehicleInfoWrapper_f394a3e3 {
+.Rewards_vehicleInfoWrapper_99d0c12b {
   display: flex;
   flex-direction: column;
   align-items: center;
   width: 360rem;
+  margin-top: 40rem;
   position: absolute;
   top: 45%;
   z-index: 2;
 }
-.Rewards_vehicleInfoWrapper_f394a3e3::before {
+.mediaExtraLarge .Rewards_vehicleInfoWrapper_99d0c12b {
+  margin-top: 125rem;
+}
+.Rewards_vehicleInfoWrapper_99d0c12b::before {
   width: 600rem;
   height: 350rem;
   background: url("R.images.resource_well.gui.maps.icons.shadow_vehicle_info") no-repeat center/contain;
@@ -628,41 +658,54 @@
   transform: translateY(-50%);
   pointer-events: none;
 }
-.Rewards_vehicleInfoWrapper_f394a3e3.Rewards_index--0_6f1fad32 {
+.Rewards_vehicleInfoWrapper_99d0c12b.Rewards_index--0_6f1fad32 {
   left: 29%;
 }
-.mediaSmall .Rewards_vehicleInfoWrapper_f394a3e3.Rewards_index--0_6f1fad32 {
+.mediaSmall .Rewards_vehicleInfoWrapper_99d0c12b.Rewards_index--0_6f1fad32 {
   left: 29%;
 }
-.mediaMedium .Rewards_vehicleInfoWrapper_f394a3e3.Rewards_index--0_6f1fad32 {
+.mediaMedium .Rewards_vehicleInfoWrapper_99d0c12b.Rewards_index--0_6f1fad32 {
   top: 47%;
   left: 30%;
 }
-.mediaLarge .Rewards_vehicleInfoWrapper_f394a3e3.Rewards_index--0_6f1fad32 {
+.mediaLarge .Rewards_vehicleInfoWrapper_99d0c12b.Rewards_index--0_6f1fad32 {
   top: 48%;
   left: 31%;
 }
-.mediaExtraLarge .Rewards_vehicleInfoWrapper_f394a3e3.Rewards_index--0_6f1fad32 {
+.mediaExtraLarge .Rewards_vehicleInfoWrapper_99d0c12b.Rewards_index--0_6f1fad32 {
   top: 48%;
   left: 33%;
 }
-.Rewards_vehicleInfoWrapper_f394a3e3.Rewards_index--1_507b16e2 {
+.Rewards_vehicleInfoWrapper_99d0c12b.Rewards_index--1_507b16e2 {
   right: 29%;
 }
-.mediaSmall .Rewards_vehicleInfoWrapper_f394a3e3.Rewards_index--1_507b16e2 {
+.mediaSmall .Rewards_vehicleInfoWrapper_99d0c12b.Rewards_index--1_507b16e2 {
   right: 29%;
 }
-.mediaMedium .Rewards_vehicleInfoWrapper_f394a3e3.Rewards_index--1_507b16e2 {
+.mediaMedium .Rewards_vehicleInfoWrapper_99d0c12b.Rewards_index--1_507b16e2 {
   top: 47%;
   right: 30%;
 }
-.mediaLarge .Rewards_vehicleInfoWrapper_f394a3e3.Rewards_index--1_507b16e2 {
+.mediaLarge .Rewards_vehicleInfoWrapper_99d0c12b.Rewards_index--1_507b16e2 {
   top: 48%;
   right: 31%;
 }
-.mediaExtraLarge .Rewards_vehicleInfoWrapper_f394a3e3.Rewards_index--1_507b16e2 {
+.mediaExtraLarge .Rewards_vehicleInfoWrapper_99d0c12b.Rewards_index--1_507b16e2 {
   top: 48%;
   right: 33%;
+}
+.Rewards_vehicleInfoWrapper_99d0c12b.Rewards_single_b95d5c8e {
+  left: 50%;
+  transform: translateX(-50%);
+}
+.mediaMedium .Rewards_vehicleInfoWrapper_99d0c12b.Rewards_single_b95d5c8e {
+  top: 47%;
+}
+.mediaLarge .Rewards_vehicleInfoWrapper_99d0c12b.Rewards_single_b95d5c8e {
+  top: 48%;
+}
+.mediaExtraLarge .Rewards_vehicleInfoWrapper_99d0c12b.Rewards_single_b95d5c8e {
+  top: 48%;
 }
 
 .Rewards_preview_fc0a7b9f {

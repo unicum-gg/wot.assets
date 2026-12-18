@@ -140,32 +140,32 @@
   opacity: 0;
 }
 
-.PromoApp_gradient_5d52cdb6 {
+.PromoApp_gradient_f8ad0af8 {
   position: absolute;
   left: 50%;
   transform: translate(-50%);
   width: 700rem;
   height: 160rem;
-  background: radial-gradient(#003d48 60%, transparent 80%);
+  background: radial-gradient(#1e2c43 60%, transparent 80%);
   filter: blur(50px);
   opacity: 0.5;
   top: 20rem;
   transition: opacity 0.5s ease-in-out;
 }
-.mediaMedium .PromoApp_gradient_5d52cdb6 {
+.mediaMedium .PromoApp_gradient_f8ad0af8 {
   width: 900rem;
   height: 240rem;
   top: -20rem;
 }
-.mediaLarge .PromoApp_gradient_5d52cdb6 {
+.mediaLarge .PromoApp_gradient_f8ad0af8 {
   width: 1100rem;
   top: 0;
 }
-.mediaExtraLarge .PromoApp_gradient_5d52cdb6 {
+.mediaExtraLarge .PromoApp_gradient_f8ad0af8 {
   height: 250rem;
   top: 60rem;
 }
-.PromoApp_base__started_a4fe4c39 .PromoApp_gradient_5d52cdb6 {
+.PromoApp_base__started_a4fe4c39 .PromoApp_gradient_f8ad0af8 {
   opacity: 0;
 }
 

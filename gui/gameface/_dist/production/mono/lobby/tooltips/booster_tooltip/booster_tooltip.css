@@ -35,24 +35,24 @@
   color: var(--color-general-tertiary);
 }
 
-.BoosterTooltipApp_body_3753f8a5 {
+.BoosterTooltipApp_divider_c888ee7 {
+  width: 410rem;
+  height: 9rem;
+  margin: 7rem 0 -20rem -20rem;
+  background: url("R.images.last_stand.gui.maps.icons.common.divider_dotty") no-repeat center/cover;
+}
+
+.BoosterTooltipApp_body_72a86183 {
   display: flex;
+  margin-top: -2rem;
 }
 
-.BoosterTooltipApp_dot_996efa80 {
-  width: 5rem;
-  height: 5rem;
-  margin: 11rem 0 0 11rem;
-  border-radius: 3rem;
-  background-color: var(--color-general-tertiary);
-}
-
-.BoosterTooltipApp_bonus_2a8f9b41 {
+.BoosterTooltipApp_bonus_ff125036 {
   font-size: 18rem;
   font-weight: 400;
   line-height: 1.3em;
   flex: 1 1 0;
-  margin-left: 11rem;
+  margin-top: 2rem;
   color: var(--color-general-tertiary);
   font-weight: 400;
 }

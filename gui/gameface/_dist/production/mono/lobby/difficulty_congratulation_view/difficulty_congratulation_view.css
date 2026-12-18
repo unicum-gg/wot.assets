@@ -1,6 +1,76 @@
 /* stylelint-disable selector-no-qualifying-type */
 /* stylelint-disable selector-no-qualifying-type */
 /* stylelint-disable scss/dollar-variable-pattern */
+.IconBlock_73e97b76 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 250rem;
+}
+.mediaExtraLarge .IconBlock_73e97b76 {
+  width: 280rem;
+}
+
+.IconBlock_icon_35e4824d {
+  width: 200rem;
+  height: 200rem;
+  background: no-repeat 50%/contain;
+  position: relative;
+}
+.mediaMedium .IconBlock_icon_35e4824d {
+  width: 280rem;
+  height: 280rem;
+}
+
+.IconBlock_name_4478399d {
+  font-size: 32rem;
+  font-weight: 700;
+  line-height: 1.3em;
+  justify-content: center;
+  width: 100%;
+  margin-top: 32rem;
+  color: #fefeec;
+  font-size: 30rem;
+  font-weight: 500;
+  text-align: center;
+}
+.mediaExtraLarge .IconBlock_name_4478399d {
+  margin-top: 28rem;
+  font-size: 40rem;
+}
+
+.IconBlock_description_55607fe9 {
+  font-size: 22rem;
+  font-weight: 700;
+  line-height: 1.3em;
+  justify-content: center;
+  margin-top: 2rem;
+  color: rgba(var(--color-general-primary-rgb), 0.5);
+  font-weight: 400;
+  line-height: 115%;
+  text-align: center;
+}
+.mediaExtraLarge .IconBlock_description_55607fe9 {
+  margin-top: 8rem;
+  font-size: 26rem;
+}
+
+.IconBlock_label_d98dfaec {
+  font-size: 40rem;
+  font-weight: 700;
+  line-height: 1.3em;
+  color: #fefeec;
+  font-size: 42rem;
+  letter-spacing: 3rem;
+  position: absolute;
+  right: 16rem;
+  bottom: 5rem;
+}
+.mediaMedium .IconBlock_label_d98dfaec {
+  font-size: 60rem;
+}/* stylelint-disable selector-no-qualifying-type */
+/* stylelint-disable selector-no-qualifying-type */
+/* stylelint-disable scss/dollar-variable-pattern */
 .DifficultyCongratulationApp_c4540192 {
   display: flex;
   justify-content: center;
@@ -12,105 +82,83 @@
   position: relative;
 }
 
-.DifficultyCongratulationApp_center_833227ce {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  width: 1000rem;
-  margin-top: -184rem;
-  position: relative;
-}
-.mediaMedium .DifficultyCongratulationApp_center_833227ce {
-  margin-top: -180rem;
-}
-.mediaLarge .DifficultyCongratulationApp_center_833227ce {
-  width: 1200rem;
-  margin-top: -312rem;
-}
-.mediaExtraLarge .DifficultyCongratulationApp_center_833227ce {
-  margin-top: -238rem;
-}
-
-.DifficultyCongratulationApp_modifierIcon_1e80aaa9 {
-  margin-left: -40rem;
-}
-.mediaLarge .DifficultyCongratulationApp_modifierIcon_1e80aaa9 {
-  margin-left: -62rem;
-}
-
-.DifficultyCongratulationApp_title_345bbaf0 {
-  font-size: 22rem;
-  font-weight: 700;
-  line-height: 1.3em;
-  margin-top: 6rem;
-  color: rgba(var(--color-general-primary-rgb), 0.9);
-  font-weight: 400;
-  text-align: center;
-}
-.mediaMedium .DifficultyCongratulationApp_title_345bbaf0 {
-  font-size: 24rem;
-  font-weight: 500;
-}
-.mediaLarge .DifficultyCongratulationApp_title_345bbaf0 {
-  margin-top: 10rem;
-  font-size: 28rem;
-}
-.mediaExtraLarge .DifficultyCongratulationApp_title_345bbaf0 {
-  margin-top: 18rem;
-  font-size: 30rem;
-}
-
-.DifficultyCongratulationApp_header_c567657c {
+.DifficultyCongratulationApp_header_c4930a6d {
   font-size: 56rem;
   font-weight: 700;
   line-height: 1.3em;
   width: 100%;
-  margin-top: -6rem;
   color: rgba(var(--color-general-primary-rgb), 0.9);
-  font-size: 46rem;
+  font-size: 34rem;
   font-weight: 600;
   text-align: center;
-  position: relative;
+  position: absolute;
+  top: 40rem;
+  right: 0;
+  left: 0;
 }
-.mediaMedium .DifficultyCongratulationApp_header_c567657c {
-  margin-top: -9rem;
-  font-size: 56rem;
+.mediaMedium .DifficultyCongratulationApp_header_c4930a6d {
+  font-size: 40rem;
+  top: 78rem;
 }
-.mediaLarge .DifficultyCongratulationApp_header_c567657c {
-  font-size: 64rem;
+.mediaLarge .DifficultyCongratulationApp_header_c4930a6d {
+  font-size: 46rem;
+  top: 86rem;
 }
-.mediaExtraLarge .DifficultyCongratulationApp_header_c567657c {
-  margin-top: -13rem;
+.mediaExtraLarge .DifficultyCongratulationApp_header_c4930a6d {
+  margin-top: -10rem;
   font-size: 80rem;
 }
 
-.DifficultyCongratulationApp_descriptionContainer_b424b140 {
-  font-size: 24rem;
-  font-weight: 400;
+.DifficultyCongratulationApp_title_4fc2333 {
+  font-size: 20rem;
+  font-weight: 700;
   line-height: 1.3em;
-  width: 1000rem;
-  max-height: 58rem;
-  color: rgba(var(--color-general-primary-rgb), 0.5);
-  font-size: 22rem;
-  font-weight: 400;
+  margin-top: 6rem;
+  color: var(--color-status-done);
   text-align: center;
-  z-index: 1;
+  position: absolute;
+  top: 78rem;
+  right: 0;
+  left: 0;
 }
-.mediaMedium .DifficultyCongratulationApp_descriptionContainer_b424b140 {
-  max-height: 64rem;
+.mediaMedium .DifficultyCongratulationApp_title_4fc2333 {
+  margin-top: 49rem;
   font-size: 24rem;
+  font-weight: 700;
 }
-.mediaLarge .DifficultyCongratulationApp_descriptionContainer_b424b140 {
-  width: 1200rem;
-  max-height: 76rem;
-  margin-top: 2rem;
-  font-size: 28rem;
+.mediaLarge .DifficultyCongratulationApp_title_4fc2333 {
+  margin-top: 62rem;
+  font-size: 26rem;
 }
-.mediaExtraLarge .DifficultyCongratulationApp_descriptionContainer_b424b140 {
-  max-height: 80rem;
-  margin-top: -2rem;
-  font-size: 30rem;
+.mediaExtraLarge .DifficultyCongratulationApp_title_4fc2333 {
+  margin-top: 102rem;
+  font-size: 40rem;
+}
+
+.DifficultyCongratulationApp_center_bf8b4519 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 8rem;
+}
+.mediaMedium .DifficultyCongratulationApp_center_bf8b4519 {
+  margin-top: -27rem;
+}
+.mediaLarge .DifficultyCongratulationApp_center_bf8b4519 {
+  margin-top: -55rem;
+}
+.mediaExtraLarge .DifficultyCongratulationApp_center_bf8b4519 {
+  margin-top: -99rem;
+}
+
+.DifficultyCongratulationApp_iconBlock_c3a6734d {
+  margin: 0 20rem;
+}
+.mediaMedium .DifficultyCongratulationApp_iconBlock_c3a6734d {
+  margin: 0 40rem;
+}
+.mediaExtraLarge .DifficultyCongratulationApp_iconBlock_c3a6734d {
+  margin: 0 80rem;
 }
 
 .DifficultyCongratulationApp_button_a922cf0d {
@@ -129,44 +177,28 @@
   bottom: 110rem;
 }
 
-.DifficultyCongratulationApp_rewards_fd607614 {
-  margin-top: 46rem;
-}
-.mediaMedium .DifficultyCongratulationApp_rewards_fd607614 {
-  margin-top: 54rem;
-}
-.mediaLarge .DifficultyCongratulationApp_rewards_fd607614 {
-  margin-top: 44rem;
-}
-.mediaExtraLarge .DifficultyCongratulationApp_rewards_fd607614 {
-  margin-top: 70rem;
-}
-
-.DifficultyCongratulationApp_rewardLabel_f328651f {
-  font-size: 24rem;
-  font-weight: 700;
-  line-height: 1.3em;
-  color: rgba(var(--color-general-primary-rgb), 0.9);
-  font-weight: 400;
-  text-align: center;
-}
-.mediaExtraLarge .DifficultyCongratulationApp_rewardLabel_f328651f {
-  font-size: 28rem;
-}
-
-.DifficultyCongratulationApp_rewardList_cb286ad5 {
-  display: flex;
-  justify-content: center;
-  margin-top: 6rem;
-}
-
-.DifficultyCongratulationApp_reward_ccc9cf18 {
-  margin-right: 18rem;
-}
-
 .DifficultyCongratulationApp_closeBtn_ec8e894 {
   position: absolute;
   top: 30rem;
   right: 30rem;
   z-index: 1;
+}
+
+.DifficultyCongratulationApp_shine_e5124d89 {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%);
+  width: 1358rem;
+  height: 760rem;
+  background: url("R.images.last_stand.gui.maps.icons.difficultyCongratulation.shine_bg_white_small") no-repeat 50%/contain;
+  position: absolute;
+  top: -55rem;
+  z-index: 0;
+  pointer-events: none;
+}
+.mediaMedium .DifficultyCongratulationApp_shine_e5124d89 {
+  width: 1920rem;
+  height: 919rem;
+  background-image: url("R.images.last_stand.gui.maps.icons.difficultyCongratulation.shine_bg_white_big");
+  top: 0;
 }

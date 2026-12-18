@@ -100,6 +100,12 @@
   height: 128rem;
   background-image: url("R.images.resource_well.gui.maps.icons.award.muzzle_m");
 }
+.PersonalNumber_reward__attachment_6d473179 {
+  background-image: url("R.images.resource_well.gui.maps.icons.award.attachment_number_s");
+}
+.mediaLarge .PersonalNumber_reward__attachment_6d473179 {
+  background-image: url("R.images.resource_well.gui.maps.icons.award.attachment_number_m");
+}
 
 .PersonalNumber_number_843e5c4e {
   font-size: 28rem;

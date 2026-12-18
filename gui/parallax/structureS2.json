@@ -1,1 +1,1792 @@
-[{"keyName":"sky_1.005_0","spriteName":"sky_1_005","width":"85rem","height":"251rem","opacity":"1.0","transform":"translate(-42.5rem, -125.5rem) translate3d(5671.449rem, -1394.023rem, -8371.664rem) rotateX(41.438deg) rotateZ(17.0deg) rotateY(0.0deg) scale(6.667, 6.667)","transformOrigin":"42.5rem 125.5rem","mixBlendMode":"normal"},{"keyName":"sky_1.006_1","spriteName":"sky_1_006","width":"324rem","height":"122rem","opacity":"1.0","transform":"translate(-162.0rem, -61.0rem) translate3d(4802.723rem, -545.716rem, -7622.778rem) rotateX(41.438deg) rotateZ(0.0deg) rotateY(0.0deg) scale(5.0, 5.0)","transformOrigin":"162.0rem 61.0rem","mixBlendMode":"normal"},{"keyName":"sky_1.007_2","spriteName":"sky_1_007","width":"284rem","height":"166rem","opacity":"1.0","transform":"translate(-142.0rem, -83.0rem) translate3d(-4681.742rem, -2219.306rem, -9100.22rem) rotateX(41.438deg) rotateZ(0.0deg) rotateY(0.0deg) scale(5.0, 5.0)","transformOrigin":"142.0rem 83.0rem","mixBlendMode":"normal"},{"keyName":"sky_1.009_3","spriteName":"sky_1_009","width":"324rem","height":"166rem","opacity":"1.0","transform":"translate(-162.0rem, -83.0rem) translate3d(-3183.369rem, -2219.306rem, -9100.22rem) rotateX(41.438deg) rotateZ(0.0deg) rotateY(0.0deg) scale(5.0, 5.0)","transformOrigin":"162.0rem 83.0rem","mixBlendMode":"normal"},{"keyName":"sky_1.010_4","spriteName":"sky_1_010","width":"148rem","height":"232rem","opacity":"1.0","transform":"translate(-74.0rem, -116.0rem) translate3d(-1899.584rem, -1343.738rem, -8327.272rem) rotateX(41.438deg) rotateZ(0.0deg) rotateY(0.0deg) scale(6.667, 6.667)","transformOrigin":"74.0rem 116.0rem","mixBlendMode":"normal"},{"keyName":"sky_1.013_5","spriteName":"sky_1_013","width":"325rem","height":"126rem","opacity":"1.0","transform":"translate(-162.5rem, -63.0rem) translate3d(1604.456rem, -537.897rem, -7615.876rem) rotateX(41.438deg) rotateZ(0.0deg) rotateY(0.0deg) scale(5.0, 5.0)","transformOrigin":"162.5rem 63.0rem","mixBlendMode":"normal"},{"keyName":"sky_1.014_6","spriteName":"sky_1_014","width":"327rem","height":"313rem","opacity":"1.0","transform":"translate(-163.5rem, -156.5rem) translate3d(1608.288rem, -1343.737rem, -8327.271rem) rotateX(41.438deg) rotateZ(-0.0deg) rotateY(-0.0deg) scale(5.0, 5.0)","transformOrigin":"163.5rem 156.5rem","mixBlendMode":"normal"},{"keyName":"sky_1.015_7","spriteName":"sky_1_015","width":"327rem","height":"313rem","opacity":"1.0","transform":"translate(-163.5rem, -156.5rem) translate3d(3205.508rem, -1343.737rem, -8327.271rem) rotateX(41.438deg) rotateZ(-0.0deg) rotateY(-0.0deg) scale(5.0, 5.0)","transformOrigin":"163.5rem 156.5rem","mixBlendMode":"normal"},{"keyName":"sky_1.018_8","spriteName":"sky_1_018","width":"324rem","height":"166rem","opacity":"1.0","transform":"translate(-162.0rem, -83.0rem) translate3d(11.065rem, -2219.307rem, -9100.221rem) rotateX(41.438deg) rotateZ(0.0deg) rotateY(0.0deg) scale(5.0, 5.0)","transformOrigin":"162.0rem 83.0rem","mixBlendMode":"normal"},{"keyName":"sky_1.019_9","spriteName":"sky_1_019","width":"324rem","height":"166rem","opacity":"1.0","transform":"translate(-162.0rem, -83.0rem) translate3d(-1586.154rem, -2219.307rem, -9100.221rem) rotateX(41.438deg) rotateZ(0.0deg) rotateY(0.0deg) scale(5.0, 5.0)","transformOrigin":"162.0rem 83.0rem","mixBlendMode":"normal"},{"keyName":"sky_1.020_10","spriteName":"sky_1_020","width":"127rem","height":"86rem","opacity":"1.0","transform":"translate(-63.5rem, -43.0rem) translate3d(-4607.606rem, -1598.768rem, -8552.412rem) rotateX(41.438deg) rotateZ(0.0deg) rotateY(0.0deg) scale(10.0, 10.0)","transformOrigin":"63.5rem 43.0rem","mixBlendMode":"normal"},{"keyName":"sky_1.021_11","spriteName":"sky_1_021","width":"324rem","height":"310rem","opacity":"1.0","transform":"translate(-162.0rem, -155.0rem) translate3d(-3183.369rem, -1343.734rem, -8327.268rem) rotateX(41.438deg) rotateZ(-0.0deg) rotateY(-0.0deg) scale(5.0, 5.0)","transformOrigin":"162.0rem 155.0rem","mixBlendMode":"normal"},{"keyName":"sky_1.022_12","spriteName":"sky_1_022","width":"289rem","height":"310rem","opacity":"1.0","transform":"translate(-144.5rem, -155.0rem) translate3d(98.058rem, -1343.735rem, -8327.268rem) rotateX(41.438deg) rotateZ(0.0deg) rotateY(0.0deg) scale(5.0, 5.0)","transformOrigin":"144.5rem 155.0rem","mixBlendMode":"normal"},{"keyName":"sky_1.026_13","spriteName":"sky_1_026","width":"327rem","height":"313rem","opacity":"1.0","transform":"translate(-163.5rem, -156.5rem) translate3d(4802.724rem, -1343.737rem, -8327.271rem) rotateX(41.438deg) rotateZ(-0.0deg) rotateY(-0.0deg) scale(5.0, 5.0)","transformOrigin":"163.5rem 156.5rem","mixBlendMode":"normal"},{"keyName":"sky_1.028_14","spriteName":"sky_1_028","width":"324rem","height":"134rem","opacity":"1.0","transform":"translate(-162.0rem, -67.0rem) translate3d(3205.508rem, -522.517rem, -7602.299rem) rotateX(41.438deg) rotateZ(-0.0deg) rotateY(0.0deg) scale(5.0, 5.0)","transformOrigin":"162.0rem 67.0rem","mixBlendMode":"normal"},{"keyName":"atlas_15","spriteName":"atlas","width":"241rem","height":"285rem","opacity":"1.0","transform":"translate(-120.5rem, -142.5rem) translate3d(2526.834rem, -1437.851rem, -7394.265rem) rotateX(0.0deg) rotateZ(0.0deg) rotateY(0.0deg) scale(1.25, 1.25)","transformOrigin":"120.5rem 142.5rem","mixBlendMode":"normal"},{"keyName":"sky_atlas_glow_16","spriteName":"sky_atlas_glow","width":"82rem","height":"82rem","opacity":"1.0","transform":"translate(-41.0rem, -41.0rem) translate3d(2494.587rem, -1395.446rem, -7255.772rem) rotateX(-0.0deg) rotateZ(-0.0deg) rotateY(0.0deg) scale(2.5, 2.5)","transformOrigin":"41.0rem 41.0rem","mixBlendMode":"normal"},{"keyName":"sky_1.016_17","spriteName":"sky_1_016","width":"376rem","height":"143rem","opacity":"1.0","transform":"translate(-188.0rem, -71.5rem) translate3d(4802.728rem, -2098.925rem, -8993.951rem) rotateX(41.438deg) rotateZ(0.0deg) rotateY(0.0deg) scale(5.0, 5.0)","transformOrigin":"188.0rem 71.5rem","mixBlendMode":"normal"},{"keyName":"sky_1.017_18","spriteName":"sky_1_017","width":"355rem","height":"215rem","opacity":"1.0","transform":"translate(-177.5rem, -107.5rem) translate3d(1608.286rem, -2248.578rem, -9126.062rem) rotateX(41.438deg) rotateZ(0.0deg) rotateY(0.0deg) scale(5.0, 5.0)","transformOrigin":"177.5rem 107.5rem","mixBlendMode":"normal"},{"keyName":"sky_1.035_19","spriteName":"sky_1_035","width":"365rem","height":"169rem","opacity":"1.0","transform":"translate(-182.5rem, -84.5rem) translate3d(3219.856rem, -2197.61rem, -9081.069rem) rotateX(41.438deg) rotateZ(-0.0deg) rotateY(0.0deg) scale(5.0, 5.0)","transformOrigin":"182.5rem 84.5rem","mixBlendMode":"normal"},{"keyName":"bg_3_20","spriteName":"bg_3","width":"421rem","height":"399rem","opacity":"1.0","transform":"translate(-210.5rem, -199.5rem) translate3d(488.618rem, -444.863rem, -6237.285rem) rotateX(0.0deg) rotateZ(0.0deg) rotateY(0.0deg) scale(2.5, 2.5)","transformOrigin":"210.5rem 199.5rem","mixBlendMode":"normal"},{"keyName":"sky_1.001_21","spriteName":"sky_1_001","width":"299rem","height":"236rem","opacity":"1.0","transform":"translate(-149.5rem, -118.0rem) translate3d(1617.958rem, -1352.521rem, -5162.394rem) rotateX(-74.171deg) rotateZ(0.0deg) rotateY(0.0deg) scale(2.857, 2.857)","transformOrigin":"149.5rem 118.0rem","mixBlendMode":"normal"},{"keyName":"sky_1.029_22","spriteName":"sky_1_029","width":"114rem","height":"43rem","opacity":"1.0","transform":"translate(-57.0rem, -21.5rem) translate3d(4457.557rem, -1239.544rem, -5560.883rem) rotateX(-74.171deg) rotateZ(66.0deg) rotateY(-0.0deg) scale(6.667, 6.667)","transformOrigin":"57.0rem 21.5rem","mixBlendMode":"normal"},{"keyName":"sky_1.030_23","spriteName":"sky_1_030","width":"239rem","height":"94rem","opacity":"1.0","transform":"translate(-119.5rem, -47.0rem) translate3d(1251.459rem, -1525.228rem, -4553.228rem) rotateX(-74.171deg) rotateZ(-0.0deg) rotateY(0.0deg) scale(6.667, 6.667)","transformOrigin":"119.5rem 47.0rem","mixBlendMode":"normal"},{"keyName":"sky_1.031_24","spriteName":"sky_1_031","width":"279rem","height":"96rem","opacity":"1.0","transform":"translate(-139.5rem, -48.0rem) translate3d(2938.73rem, -1527.574rem, -4544.952rem) rotateX(-74.171deg) rotateZ(0.0deg) rotateY(0.0deg) scale(6.667, 6.667)","transformOrigin":"139.5rem 48.0rem","mixBlendMode":"normal"},{"keyName":"sky_1.032_25","spriteName":"sky_1_032","width":"89rem","height":"152rem","opacity":"1.0","transform":"translate(-44.5rem, -76.0rem) translate3d(4141.763rem, -1306.528rem, -5324.619rem) rotateX(-74.171deg) rotateZ(0.0deg) rotateY(0.0deg) scale(6.667, 6.667)","transformOrigin":"44.5rem 76.0rem","mixBlendMode":"normal"},{"keyName":"sky_1.033_26","spriteName":"sky_1_033","width":"115rem","height":"52rem","opacity":"1.0","transform":"translate(-57.5rem, -26.0rem) translate3d(3909.263rem, -1502.217rem, -4634.393rem) rotateX(-74.171deg) rotateZ(57.0deg) rotateY(0.0deg) scale(6.667, 6.667)","transformOrigin":"57.5rem 26.0rem","mixBlendMode":"normal"},{"keyName":"sky_1.034_27","spriteName":"sky_1_034","width":"651rem","height":"447rem","opacity":"1.0","transform":"translate(-325.5rem, -223.5rem) translate3d(2941.216rem, -1271.801rem, -5447.108rem) rotateX(-74.171deg) rotateZ(-0.0deg) rotateY(0.0deg) scale(2.857, 2.857)","transformOrigin":"325.5rem 223.5rem","mixBlendMode":"normal"},{"keyName":"bg_3.001_28","spriteName":"bg_3_001","width":"411rem","height":"431rem","opacity":"1.0","transform":"translate(-205.5rem, -215.5rem) translate3d(-3378.159rem, -1177.749rem, -6423.885rem) rotateX(0.0deg) rotateZ(0.0deg) rotateY(0.0deg) scale(4.0, 4.0)","transformOrigin":"205.5rem 215.5rem","mixBlendMode":"normal"},{"keyName":"bg_3.002_29","spriteName":"bg_3_002","width":"209rem","height":"250rem","opacity":"1.0","transform":"translate(-104.5rem, -125.0rem) translate3d(-451.491rem, -445.786rem, -6237.285rem) rotateX(0.0deg) rotateZ(0.0deg) rotateY(0.0deg) scale(4.0, 4.0)","transformOrigin":"104.5rem 125.0rem","mixBlendMode":"normal"},{"keyName":"bg_3.003_30","spriteName":"bg_3_003","width":"470rem","height":"571rem","opacity":"1.0","transform":"translate(-235.0rem, -285.5rem) translate3d(-1453.641rem, -1238.489rem, -6237.285rem) rotateX(0.0deg) rotateZ(0.0deg) rotateY(0.0deg) scale(2.5, 2.5)","transformOrigin":"235.0rem 285.5rem","mixBlendMode":"normal"},{"keyName":"bg_3.004_31","spriteName":"bg_3_004","width":"335rem","height":"572rem","opacity":"1.0","transform":"translate(-167.5rem, -286.0rem) translate3d(-451.492rem, -1237.571rem, -6237.285rem) rotateX(0.0deg) rotateZ(-0.0deg) rotateY(0.0deg) scale(2.5, 2.5)","transformOrigin":"167.5rem 286.0rem","mixBlendMode":"normal"},{"keyName":"bg_3.005_32","spriteName":"bg_3_005","width":"551rem","height":"533rem","opacity":"1.0","transform":"translate(-275.5rem, -266.5rem) translate3d(-2378.366rem, -1073.359rem, -6303.983rem) rotateX(0.0deg) rotateZ(0.0deg) rotateY(0.0deg) scale(2.857, 2.857)","transformOrigin":"275.5rem 266.5rem","mixBlendMode":"normal"},{"keyName":"bg_3.006_33","spriteName":"bg_3_006","width":"359rem","height":"224rem","opacity":"1.0","transform":"translate(-179.5rem, -112.0rem) translate3d(-1332.69rem, -237.266rem, -6237.285rem) rotateX(0.0deg) rotateZ(0.0deg) rotateY(0.0deg) scale(2.599, 2.599)","transformOrigin":"179.5rem 112.0rem","mixBlendMode":"normal"},{"keyName":"clouds_34","spriteName":"clouds","width":"980rem","height":"406rem","opacity":"1.0","transform":"translate(-490.0rem, -203.0rem) translate3d(-872.123rem, -1210.941rem, -3832.137rem) rotateX(0.0deg) rotateZ(-0.0deg) rotateY(0.0deg) scale(2.203, 2.203)","transformOrigin":"490.0rem 203.0rem","mixBlendMode":"normal"},{"keyName":"bg_2_35","spriteName":"bg_2","width":"226rem","height":"256rem","opacity":"1.0","transform":"translate(-113.0rem, -128.0rem) translate3d(-2981.887rem, 38.574rem, -4251.456rem) rotateX(0.0deg) rotateZ(0.0deg) rotateY(0.0deg) scale(3.333, 3.333)","transformOrigin":"113.0rem 128.0rem","mixBlendMode":"normal"},{"keyName":"bg_2.001_36","spriteName":"bg_2_001","width":"317rem","height":"342rem","opacity":"1.0","transform":"translate(-158.5rem, -171.0rem) translate3d(-662.372rem, 38.574rem, -4251.456rem) rotateX(0.0deg) rotateZ(-0.0deg) rotateY(0.0deg) scale(2.5, 2.5)","transformOrigin":"158.5rem 171.0rem","mixBlendMode":"normal"},{"keyName":"bg_2.002_37","spriteName":"bg_2_002","width":"282rem","height":"396rem","opacity":"1.0","transform":"translate(-141.0rem, -198.0rem) translate3d(-2958.131rem, -879.165rem, -4251.456rem) rotateX(0.0deg) rotateZ(0.0deg) rotateY(0.0deg) scale(2.5, 2.5)","transformOrigin":"141.0rem 198.0rem","mixBlendMode":"normal"},{"keyName":"bg_2.003_38","spriteName":"bg_2_003","width":"105rem","height":"123rem","opacity":"1.0","transform":"translate(-52.5rem, -61.5rem) translate3d(-946.688rem, -513.677rem, -4251.456rem) rotateX(0.0deg) rotateZ(0.0deg) rotateY(0.0deg) scale(2.09, 2.09)","transformOrigin":"52.5rem 61.5rem","mixBlendMode":"normal"},{"keyName":"bg_2.004_39","spriteName":"bg_2_004","width":"623rem","height":"342rem","opacity":"1.0","transform":"translate(-311.5rem, -171.0rem) translate3d(-1831.809rem, 38.574rem, -4251.456rem) rotateX(0.0deg) rotateZ(0.0deg) rotateY(0.0deg) scale(2.5, 2.5)","transformOrigin":"311.5rem 171.0rem","mixBlendMode":"normal"},{"keyName":"bg_2.005_40","spriteName":"bg_2_005","width":"623rem","height":"181rem","opacity":"1.0","transform":"translate(-311.5rem, -90.5rem) translate3d(-1831.809rem, -610.411rem, -4251.456rem) rotateX(0.0deg) rotateZ(0.0deg) rotateY(0.0deg) scale(2.5, 2.5)","transformOrigin":"311.5rem 90.5rem","mixBlendMode":"normal"},{"keyName":"bg_4_41","spriteName":"bg_4","width":"109rem","height":"58rem","opacity":"1.0","transform":"translate(-54.5rem, -29.0rem) translate3d(2148.35rem, 483.747rem, -3859.456rem) rotateX(47.34deg) rotateZ(0.0deg) rotateY(0.0deg) scale(10.0, 10.0)","transformOrigin":"54.5rem 29.0rem","mixBlendMode":"normal"},{"keyName":"bg_4.005_42","spriteName":"bg_4_005","width":"119rem","height":"58rem","opacity":"1.0","transform":"translate(-59.5rem, -29.0rem) translate3d(3263.351rem, 483.746rem, -3859.457rem) rotateX(47.34deg) rotateZ(0.0deg) rotateY(0.0deg) scale(10.0, 10.0)","transformOrigin":"59.5rem 29.0rem","mixBlendMode":"normal"},{"keyName":"bg_4.006_43","spriteName":"bg_4_006","width":"409rem","height":"264rem","opacity":"1.0","transform":"translate(-204.5rem, -132.0rem) translate3d(3486.683rem, 99.576rem, -4550.327rem) rotateX(68.289deg) rotateZ(0.0deg) rotateY(0.0deg) scale(4.0, 4.0)","transformOrigin":"204.5rem 132.0rem","mixBlendMode":"normal"},{"keyName":"bg_4.007_44","spriteName":"bg_4_007","width":"404rem","height":"264rem","opacity":"1.0","transform":"translate(-202.0rem, -132.0rem) translate3d(1882.537rem, 99.576rem, -4550.326rem) rotateX(68.289deg) rotateZ(0.0deg) rotateY(0.0deg) scale(4.0, 4.0)","transformOrigin":"202.0rem 132.0rem","mixBlendMode":"normal"},{"keyName":"bg_4.001_45","spriteName":"bg_4_001","width":"236rem","height":"130rem","opacity":"1.0","transform":"translate(-118.0rem, -65.0rem) translate3d(1271.55rem, -351.206rem, -5032.745rem) rotateX(0.0deg) rotateZ(-0.0deg) rotateY(0.0deg) scale(4.0, 4.0)","transformOrigin":"118.0rem 65.0rem","mixBlendMode":"normal"},{"keyName":"bg_4.003_46","spriteName":"bg_4_003","width":"236rem","height":"152rem","opacity":"1.0","transform":"translate(-118.0rem, -76.0rem) translate3d(2210.022rem, -393.588rem, -5032.745rem) rotateX(0.0deg) rotateZ(-0.0deg) rotateY(0.0deg) scale(4.0, 4.0)","transformOrigin":"118.0rem 76.0rem","mixBlendMode":"normal"},{"keyName":"bg_4.004_47","spriteName":"bg_4_004","width":"412rem","height":"193rem","opacity":"1.0","transform":"translate(-206.0rem, -96.5rem) translate3d(3501.011rem, -476.681rem, -5032.745rem) rotateX(0.0deg) rotateZ(0.0deg) rotateY(0.0deg) scale(4.0, 4.0)","transformOrigin":"206.0rem 96.5rem","mixBlendMode":"normal"},{"keyName":"bg_1_48","spriteName":"bg_1","width":"280rem","height":"480rem","opacity":"1.0","transform":"translate(-140.0rem, -240.0rem) translate3d(-2362.876rem, -53.706rem, -2406.399rem) rotateX(0.0deg) rotateZ(1.0deg) rotateY(0.0deg) scale(1.667, 1.667)","transformOrigin":"140.0rem 240.0rem","mixBlendMode":"normal"},{"keyName":"bg_1.002_49","spriteName":"bg_1_002","width":"974rem","height":"397rem","opacity":"1.0","transform":"translate(-487.0rem, -198.5rem) translate3d(-1178.066rem, -55.023rem, -2406.399rem) rotateX(0.0deg) rotateZ(-0.0deg) rotateY(0.0deg) scale(2.0, 2.0)","transformOrigin":"487.0rem 198.5rem","mixBlendMode":"normal"},{"keyName":"bg_1.001_50","spriteName":"bg_1_001","width":"185rem","height":"118rem","opacity":"1.0","transform":"translate(-92.5rem, -59.0rem) translate3d(-1671.528rem, 747.041rem, -986.845rem) rotateX(66.627deg) rotateZ(71.93deg) rotateY(-1.09deg) scale(6.667, 6.667)","transformOrigin":"92.5rem 59.0rem","mixBlendMode":"normal"},{"keyName":"bg_1.003_51","spriteName":"bg_1_003","width":"471rem","height":"418rem","opacity":"1.0","transform":"translate(-235.5rem, -209.0rem) translate3d(-2003.887rem, 459.872rem, -1899.796rem) rotateX(76.646deg) rotateZ(-0.005deg) rotateY(-0.041deg) scale(2.5, 2.5)","transformOrigin":"235.5rem 209.0rem","mixBlendMode":"normal"},{"keyName":"bg_1.004_52","spriteName":"bg_1_004","width":"172rem","height":"151rem","opacity":"1.0","transform":"translate(-86.0rem, -75.5rem) translate3d(-962.763rem, 459.881rem, -1897.374rem) rotateX(76.401deg) rotateZ(85.997deg) rotateY(-0.308deg) scale(6.667, 6.667)","transformOrigin":"86.0rem 75.5rem","mixBlendMode":"normal"},{"keyName":"clouds.001_53","spriteName":"clouds_001","width":"1238rem","height":"320rem","opacity":"1.0","transform":"translate(-619.0rem, -160.0rem) translate3d(-1311.328rem, -326.191rem, -1584.27rem) rotateX(0.0deg) rotateZ(0.0deg) rotateY(0.0deg) scale(1.667, 1.667)","transformOrigin":"619.0rem 160.0rem","mixBlendMode":"normal"},{"keyName":"chaiky.002_54","spriteName":"chaiky_002","width":"74rem","height":"120rem","opacity":"1.0","transform":"translate(-37.0rem, -60.0rem) translate3d(207.95rem, -914.832rem, -3066.57rem) rotateX(0.0deg) rotateZ(38.0deg) rotateY(0.0deg) scale(0.667, 0.667)","transformOrigin":"37.0rem 60.0rem","mixBlendMode":"normal"},{"keyName":"chaiky.004_55","spriteName":"chaiky_004","width":"151rem","height":"83rem","opacity":"1.0","transform":"translate(-75.5rem, -41.5rem) translate3d(206.375rem, -868.801rem, -3478.658rem) rotateX(0.0deg) rotateZ(88.0deg) rotateY(0.0deg) scale(0.667, 0.667)","transformOrigin":"75.5rem 41.5rem","mixBlendMode":"normal"},{"keyName":"chaiky.005_56","spriteName":"chaiky_005","width":"92rem","height":"110rem","opacity":"1.0","transform":"translate(-46.0rem, -55.0rem) translate3d(18.499rem, -897.921rem, -3063.767rem) rotateX(0.0deg) rotateZ(28.0deg) rotateY(0.0deg) scale(0.667, 0.667)","transformOrigin":"46.0rem 55.0rem","mixBlendMode":"normal"},{"keyName":"chaiky.006_57","spriteName":"chaiky_006","width":"84rem","height":"150rem","opacity":"1.0","transform":"translate(-42.0rem, -75.0rem) translate3d(64.372rem, -803.331rem, -2763.438rem) rotateX(0.001deg) rotateZ(65.001deg) rotateY(0.002deg) scale(0.667, 0.667)","transformOrigin":"42.0rem 75.0rem","mixBlendMode":"normal"},{"keyName":"chaiky.007_58","spriteName":"chaiky_007","width":"87rem","height":"102rem","opacity":"1.0","transform":"translate(-43.5rem, -51.0rem) translate3d(130.831rem, -745.129rem, -2932.687rem) rotateX(0.0deg) rotateZ(9.0deg) rotateY(0.0deg) scale(0.667, 0.667)","transformOrigin":"43.5rem 51.0rem","mixBlendMode":"normal"},{"keyName":"chaiky.008_59","spriteName":"chaiky_008","width":"110rem","height":"76rem","opacity":"1.0","transform":"translate(-55.0rem, -38.0rem) translate3d(247.687rem, -809.526rem, -3182.026rem) rotateX(0.004deg) rotateZ(85.0deg) rotateY(0.004deg) scale(0.667, 0.667)","transformOrigin":"55.0rem 38.0rem","mixBlendMode":"normal"},{"keyName":"chaiky.009_60","spriteName":"chaiky_009","width":"112rem","height":"94rem","opacity":"1.0","transform":"translate(-56.0rem, -47.0rem) translate3d(214.138rem, -888.579rem, -3037.516rem) rotateX(0.0deg) rotateZ(2.0deg) rotateY(0.0deg) scale(0.667, 0.667)","transformOrigin":"56.0rem 47.0rem","mixBlendMode":"normal"},{"keyName":"fog.001_61","spriteName":"fog_001","width":"1304rem","height":"716rem","opacity":"1.0","transform":"translate(-652.0rem, -358.0rem) translate3d(668.358rem, -279.569rem, -484.547rem) rotateX(0.0deg) rotateZ(18.0deg) rotateY(0.0deg) scale(1.25, 1.25)","transformOrigin":"652.0rem 358.0rem","mixBlendMode":"normal"},{"keyName":"fog.002_62","spriteName":"fog_002","width":"617rem","height":"464rem","opacity":"1.0","transform":"translate(-308.5rem, -232.0rem) translate3d(1142.648rem, -57.58rem, 294.935rem) rotateX(0.0deg) rotateZ(0.0deg) rotateY(0.0deg) scale(1.667, 1.667)","transformOrigin":"308.5rem 232.0rem","mixBlendMode":"normal"},{"keyName":"fog.003_63","spriteName":"fog_003","width":"920rem","height":"807rem","opacity":"1.0","transform":"translate(-460.0rem, -403.5rem) translate3d(-369.591rem, -228.545rem, -889.233rem) rotateX(0.0deg) rotateZ(0.0deg) rotateY(0.0deg) scale(1.25, 1.25)","transformOrigin":"460.0rem 403.5rem","mixBlendMode":"normal"},{"keyName":"fog_64","spriteName":"fog","width":"455rem","height":"845rem","opacity":"1.0","transform":"translate(-227.5rem, -422.5rem) translate3d(-888.128rem, 23.167rem, 214.922rem) rotateX(0.0deg) rotateZ(72.0deg) rotateY(0.0deg) scale(1.667, 1.667)","transformOrigin":"227.5rem 422.5rem","mixBlendMode":"normal"},{"keyName":"tank_mini_gun_65","spriteName":"tank_mini_gun","width":"187rem","height":"88rem","opacity":"1.0","transform":"translate(-93.5rem, -44.0rem) translate3d(36.027rem, -349.833rem, -33.553rem) rotateX(1.924deg) rotateZ(0.981deg) rotateY(-3.124deg) scale(1.0, 1.0)","transformOrigin":"93.5rem 44.0rem","mixBlendMode":"normal"},{"keyName":"tank_hull_proj_66","spriteName":"tank_hull_proj","width":"128rem","height":"98rem","opacity":"1.0","transform":"translate(-64.0rem, -49.0rem) translate3d(239.937rem, -314.135rem, 75.504rem) rotateX(17.024deg) rotateZ(-4.886deg) rotateY(-69.098deg) scale(1.0, 1.0)","transformOrigin":"64.0rem 49.0rem","mixBlendMode":"normal"},{"keyName":"tank_hull_proj.001_67","spriteName":"tank_hull_proj_001","width":"65rem","height":"102rem","opacity":"1.0","transform":"translate(-32.5rem, -51.0rem) translate3d(287.47rem, -328.324rem, 123.051rem) rotateX(1.503deg) rotateZ(1.075deg) rotateY(-10.205deg) scale(1.0, 1.0)","transformOrigin":"32.5rem 51.0rem","mixBlendMode":"normal"},{"keyName":"tank_hull_proj_li1_68","spriteName":"tank_hull_proj_li1","width":"147rem","height":"93rem","opacity":"1.0","transform":"translate(-73.5rem, -46.5rem) translate3d(277.805rem, -323.055rem, 152.11rem) rotateX(1.595deg) rotateZ(-0.049deg) rotateY(-10.331deg) scale(1.0, 1.0)","transformOrigin":"73.5rem 46.5rem","mixBlendMode":"screen"},{"keyName":"tank_hull_proj_li1.001_69","spriteName":"tank_hull_proj_li1_001","width":"63rem","height":"88rem","opacity":"1.0","transform":"translate(-31.5rem, -44.0rem) translate3d(277.66rem, -318.851rem, 179.061rem) rotateX(1.396deg) rotateZ(0.931deg) rotateY(-10.333deg) scale(1.0, 1.0)","transformOrigin":"31.5rem 44.0rem","mixBlendMode":"normal"},{"keyName":"tank_hull_ant_70","spriteName":"tank_hull_ant","width":"14rem","height":"86rem","opacity":"1.0","transform":"translate(-7.0rem, -43.0rem) translate3d(153.361rem, -344.05rem, 93.033rem) rotateX(1.644deg) rotateZ(0.206deg) rotateY(-10.081deg) scale(1.0, 1.0)","transformOrigin":"7.0rem 43.0rem","mixBlendMode":"normal"},{"keyName":"tank_cutted.005_71","spriteName":"tank_cutted_005","width":"429rem","height":"108rem","opacity":"1.0","transform":"translate(-214.5rem, -54.0rem) translate3d(-7.982rem, -276.44rem, 1.675rem) rotateX(18.856deg) rotateZ(22.472deg) rotateY(-55.011deg) scale(1.0, 1.0)","transformOrigin":"214.5rem 54.0rem","mixBlendMode":"normal"},{"keyName":"tank_cutted.008_72","spriteName":"tank_cutted_008","width":"715rem","height":"103rem","opacity":"1.0","transform":"translate(-357.5rem, -51.5rem) translate3d(321.117rem, 99.341rem, 36.87rem) rotateX(9.723deg) rotateZ(4.282deg) rotateY(-67.561deg) scale(1.25, 1.25)","transformOrigin":"357.5rem 51.5rem","mixBlendMode":"normal"},{"keyName":"tank_cutted.004_73","spriteName":"tank_cutted_004","width":"802rem","height":"141rem","opacity":"1.0","transform":"translate(-401.0rem, -70.5rem) translate3d(-34.916rem, -172.566rem, 60.563rem) rotateX(16.861deg) rotateZ(19.992deg) rotateY(-55.731deg) scale(1.0, 1.0)","transformOrigin":"401.0rem 70.5rem","mixBlendMode":"normal"},{"keyName":"tank_cutted.009_74","spriteName":"tank_cutted_009","width":"150rem","height":"444rem","opacity":"1.0","transform":"translate(-75.0rem, -222.0rem) translate3d(191.62rem, 26.714rem, 80.08rem) rotateX(-81.99deg) rotateZ(22.73deg) rotateY(-2.055deg) scale(2.0, 2.0)","transformOrigin":"75.0rem 222.0rem","mixBlendMode":"normal"},{"keyName":"tank_cutted.002_75","spriteName":"tank_cutted_002","width":"60rem","height":"75rem","opacity":"1.0","transform":"translate(-30.0rem, -37.5rem) translate3d(411.182rem, -250.901rem, 155.566rem) rotateX(93.977deg) rotateZ(85.856deg) rotateY(53.897deg) scale(1.25, 1.25)","transformOrigin":"30.0rem 37.5rem","mixBlendMode":"normal"},{"keyName":"tank_cutted.006_76","spriteName":"tank_cutted_006","width":"155rem","height":"115rem","opacity":"1.0","transform":"translate(-77.5rem, -57.5rem) translate3d(147.202rem, -267.725rem, 167.509rem) rotateX(41.861deg) rotateZ(20.015deg) rotateY(4.768deg) scale(1.0, 1.0)","transformOrigin":"77.5rem 57.5rem","mixBlendMode":"normal"},{"keyName":"tank_cutted.014_77","spriteName":"tank_cutted_014","width":"227rem","height":"77rem","opacity":"1.0","transform":"translate(-113.5rem, -38.5rem) translate3d(459.368rem, -181.925rem, 268.262rem) rotateX(73.877deg) rotateZ(74.313deg) rotateY(8.069deg) scale(1.0, 1.0)","transformOrigin":"113.5rem 38.5rem","mixBlendMode":"normal"},{"keyName":"tank_cutted.003_78","spriteName":"tank_cutted_003","width":"224rem","height":"243rem","opacity":"1.0","transform":"translate(-112.0rem, -121.5rem) translate3d(322.127rem, -187.072rem, 277.809rem) rotateX(99.862deg) rotateZ(82.629deg) rotateY(33.421deg) scale(1.0, 1.0)","transformOrigin":"112.0rem 121.5rem","mixBlendMode":"normal"},{"keyName":"tank_cutted.007_79","spriteName":"tank_cutted_007","width":"252rem","height":"128rem","opacity":"1.0","transform":"translate(-126.0rem, -64.0rem) translate3d(177.796rem, -195.547rem, 285.336rem) rotateX(83.269deg) rotateZ(73.297deg) rotateY(17.292deg) scale(1.0, 1.0)","transformOrigin":"126.0rem 64.0rem","mixBlendMode":"normal"},{"keyName":"tank_cutted_80","spriteName":"tank_cutted","width":"205rem","height":"44rem","opacity":"1.0","transform":"translate(-102.5rem, -22.0rem) translate3d(469.234rem, 56.953rem, 387.652rem) rotateX(39.149deg) rotateZ(-21.559deg) rotateY(-66.92deg) scale(1.0, 1.0)","transformOrigin":"102.5rem 22.0rem","mixBlendMode":"normal"},{"keyName":"tank_cutted.001_81","spriteName":"tank_cutted_001","width":"208rem","height":"84rem","opacity":"1.0","transform":"translate(-104.0rem, -42.0rem) translate3d(533.695rem, -107.492rem, 418.166rem) rotateX(65.12deg) rotateZ(47.549deg) rotateY(3.664deg) scale(1.0, 1.0)","transformOrigin":"104.0rem 42.0rem","mixBlendMode":"normal"},{"keyName":"tank_cutted.012_82","spriteName":"tank_cutted_012","width":"100rem","height":"209rem","opacity":"1.0","transform":"translate(-50.0rem, -104.5rem) translate3d(534.192rem, 58.179rem, 407.938rem) rotateX(-42.622deg) rotateZ(22.212deg) rotateY(2.426deg) scale(1.0, 1.0)","transformOrigin":"50.0rem 104.5rem","mixBlendMode":"normal"},{"keyName":"tank_cutted.011_83","spriteName":"tank_cutted_011","width":"106rem","height":"294rem","opacity":"1.0","transform":"translate(-53.0rem, -147.0rem) translate3d(362.714rem, -119.575rem, 420.027rem) rotateX(104.838deg) rotateZ(83.379deg) rotateY(41.486deg) scale(1.0, 1.0)","transformOrigin":"53.0rem 147.0rem","mixBlendMode":"normal"},{"keyName":"tank_cutted.017_84","spriteName":"tank_cutted_017","width":"126rem","height":"29rem","opacity":"1.0","transform":"translate(-63.0rem, -14.5rem) translate3d(570.089rem, -81.675rem, 465.267rem) rotateX(64.87deg) rotateZ(4.598deg) rotateY(2.69deg) scale(1.0, 1.0)","transformOrigin":"63.0rem 14.5rem","mixBlendMode":"normal"},{"keyName":"tank_cutted.010_85","spriteName":"tank_cutted_010","width":"45rem","height":"92rem","opacity":"1.0","transform":"translate(-22.5rem, -46.0rem) translate3d(509.645rem, -46.053rem, 452.074rem) rotateX(-9.447deg) rotateZ(9.368deg) rotateY(-58.129deg) scale(1.0, 1.0)","transformOrigin":"22.5rem 46.0rem","mixBlendMode":"normal"},{"keyName":"tank_cutted.013_86","spriteName":"tank_cutted_013","width":"85rem","height":"121rem","opacity":"1.0","transform":"translate(-42.5rem, -60.5rem) translate3d(572.404rem, -39.218rem, 466.645rem) rotateX(75.756deg) rotateZ(87.616deg) rotateY(84.943deg) scale(1.0, 1.0)","transformOrigin":"42.5rem 60.5rem","mixBlendMode":"normal"},{"keyName":"tank_cutted.016_87","spriteName":"tank_cutted_016","width":"84rem","height":"322rem","opacity":"1.0","transform":"translate(-42.0rem, -161.0rem) translate3d(351.747rem, -60.382rem, 455.188rem) rotateX(110.273deg) rotateZ(83.653deg) rotateY(126.979deg) scale(1.0, 1.0)","transformOrigin":"42.0rem 161.0rem","mixBlendMode":"normal"},{"keyName":"tank_hull_1.001_88","spriteName":"tank_hull_1_001","width":"54rem","height":"272rem","opacity":"1.0","transform":"translate(-27.0rem, -136.0rem) translate3d(175.595rem, -371.601rem, 181.84rem) rotateX(1.832deg) rotateZ(0.144deg) rotateY(-10.177deg) scale(1.0, 1.0)","transformOrigin":"27.0rem 136.0rem","mixBlendMode":"normal"},{"keyName":"tank_hull_1.002_89","spriteName":"tank_hull_1_002","width":"54rem","height":"93rem","opacity":"1.0","transform":"translate(-27.0rem, -46.5rem) translate3d(429.371rem, -255.683rem, 172.194rem) rotateX(1.877deg) rotateZ(-0.031deg) rotateY(-12.428deg) scale(1.0, 1.0)","transformOrigin":"27.0rem 46.5rem","mixBlendMode":"normal"},{"keyName":"tank_hull_at_front_1.001_90","spriteName":"tank_hull_at_front_1_001","width":"27rem","height":"59rem","opacity":"1.0","transform":"translate(-13.5rem, -29.5rem) translate3d(354.191rem, -53.507rem, 458.43rem) rotateX(1.222deg) rotateZ(29.027deg) rotateY(-44.952deg) scale(1.0, 1.0)","transformOrigin":"13.5rem 29.5rem","mixBlendMode":"normal"},{"keyName":"tank_hull_at_front_1_91","spriteName":"tank_hull_at_front_1","width":"52rem","height":"67rem","opacity":"1.0","transform":"translate(-26.0rem, -33.5rem) translate3d(385.044rem, -40.809rem, 465.306rem) rotateX(1.635deg) rotateZ(28.993deg) rotateY(4.608deg) scale(1.0, 1.0)","transformOrigin":"26.0rem 33.5rem","mixBlendMode":"normal"},{"keyName":"tank_tr_far_92","spriteName":"tank_tr_far","width":"67rem","height":"111rem","opacity":"1.0","transform":"translate(-33.5rem, -55.5rem) translate3d(502.923rem, -109.29rem, 438.968rem) rotateX(26.619deg) rotateZ(-5.691deg) rotateY(-36.981deg) scale(1.0, 1.0)","transformOrigin":"33.5rem 55.5rem","mixBlendMode":"normal"},{"keyName":"tank_tr_far.001_93","spriteName":"tank_tr_far_001","width":"132rem","height":"69rem","opacity":"1.0","transform":"translate(-66.0rem, -34.5rem) translate3d(570.267rem, -114.512rem, 456.42rem) rotateX(27.407deg) rotateZ(22.107deg) rotateY(1.958deg) scale(1.0, 1.0)","transformOrigin":"66.0rem 34.5rem","mixBlendMode":"normal"},{"keyName":"tank_f_r_94","spriteName":"tank_f_r","width":"70rem","height":"53rem","opacity":"1.0","transform":"translate(-35.0rem, -26.5rem) translate3d(441.371rem, -131.585rem, 432.539rem) rotateX(79.793deg) rotateZ(87.261deg) rotateY(53.991deg) scale(1.0, 1.0)","transformOrigin":"35.0rem 26.5rem","mixBlendMode":"normal"},{"keyName":"tank_f_r.001_95","spriteName":"tank_f_r_001","width":"57rem","height":"87rem","opacity":"1.0","transform":"translate(-28.5rem, -43.5rem) translate3d(404.165rem, -133.542rem, 406.4rem) rotateX(28.116deg) rotateZ(-2.97deg) rotateY(-64.273deg) scale(1.0, 1.0)","transformOrigin":"28.5rem 43.5rem","mixBlendMode":"normal"},{"keyName":"tank_hull_1.013_96","spriteName":"tank_hull_1_013","width":"76rem","height":"267rem","opacity":"1.0","transform":"translate(-38.0rem, -133.5rem) translate3d(221.255rem, -239.166rem, 256.989rem) rotateX(46.122deg) rotateZ(-3.669deg) rotateY(-62.19deg) scale(1.0, 1.0)","transformOrigin":"38.0rem 133.5rem","mixBlendMode":"normal"},{"keyName":"tank_hull_1.005_97","spriteName":"tank_hull_1_005","width":"189rem","height":"179rem","opacity":"1.0","transform":"translate(-94.5rem, -89.5rem) translate3d(321.959rem, -223.611rem, 288.581rem) rotateX(130.679deg) rotateZ(83.229deg) rotateY(92.37deg) scale(1.0, 1.0)","transformOrigin":"94.5rem 89.5rem","mixBlendMode":"normal"},{"keyName":"tank_gun.002_98","spriteName":"tank_gun_002","width":"158rem","height":"132rem","opacity":"1.0","transform":"translate(-79.0rem, -66.0rem) translate3d(319.704rem, -226.025rem, 358.102rem) rotateX(136.162deg) rotateZ(84.912deg) rotateY(-74.898deg) scale(1.0, 1.0)","transformOrigin":"79.0rem 66.0rem","mixBlendMode":"normal"},{"keyName":"tank_f_l.001_99","spriteName":"tank_f_l_001","width":"86rem","height":"25rem","opacity":"1.0","transform":"translate(-43.0rem, -12.5rem) translate3d(235.843rem, -170.367rem, 392.668rem) rotateX(1.455deg) rotateZ(12.058deg) rotateY(-66.737deg) scale(1.0, 1.0)","transformOrigin":"43.0rem 12.5rem","mixBlendMode":"normal"},{"keyName":"tank_f_l_100","spriteName":"tank_f_l","width":"85rem","height":"64rem","opacity":"1.0","transform":"translate(-42.5rem, -32.0rem) translate3d(280.261rem, -139.758rem, 437.772rem) rotateX(97.901deg) rotateZ(87.791deg) rotateY(71.371deg) scale(1.0, 1.0)","transformOrigin":"42.5rem 32.0rem","mixBlendMode":"normal"},{"keyName":"tank_tower_near_101","spriteName":"tank_tower_near","width":"82rem","height":"47rem","opacity":"1.0","transform":"translate(-41.0rem, -23.5rem) translate3d(45.128rem, -281.897rem, 114.724rem) rotateX(113.577deg) rotateZ(88.468deg) rotateY(90.406deg) scale(1.0, 1.0)","transformOrigin":"41.0rem 23.5rem","mixBlendMode":"normal"},{"keyName":"tank_tower_near.001_102","spriteName":"tank_tower_near_001","width":"47rem","height":"92rem","opacity":"1.0","transform":"translate(-23.5rem, -46.0rem) translate3d(11.438rem, -278.922rem, 96.515rem) rotateX(23.366deg) rotateZ(0.604deg) rotateY(-57.337deg) scale(1.0, 1.0)","transformOrigin":"23.5rem 46.0rem","mixBlendMode":"normal"},{"keyName":"tank_tower_n_1_103","spriteName":"tank_tower_n_1","width":"38rem","height":"16rem","opacity":"1.0","transform":"translate(-19.0rem, -8.0rem) translate3d(1.038rem, -205.268rem, 97.211rem) rotateX(20.634deg) rotateZ(82.807deg) rotateY(18.398deg) scale(1.0, 1.0)","transformOrigin":"19.0rem 8.0rem","mixBlendMode":"normal"},{"keyName":"tank_tower_n_1.001_104","spriteName":"tank_tower_n_1_001","width":"155rem","height":"38rem","opacity":"1.0","transform":"translate(-77.5rem, -19.0rem) translate3d(-45.892rem, -199.026rem, 32.806rem) rotateX(1.605deg) rotateZ(-6.579deg) rotateY(-58.141deg) scale(1.0, 1.0)","transformOrigin":"77.5rem 19.0rem","mixBlendMode":"normal"},{"keyName":"tank_hull_1.010_105","spriteName":"tank_hull_1_010","width":"63rem","height":"42rem","opacity":"1.0","transform":"translate(-31.5rem, -21.0rem) translate3d(-59.005rem, -263.517rem, -28.95rem) rotateX(117.479deg) rotateZ(87.744deg) rotateY(115.262deg) scale(1.0, 1.0)","transformOrigin":"31.5rem 21.0rem","mixBlendMode":"normal"},{"keyName":"tank_hull_1.006_106","spriteName":"tank_hull_1_006","width":"70rem","height":"84rem","opacity":"1.0","transform":"translate(-35.0rem, -42.0rem) translate3d(-97.878rem, -252.96rem, -54.99rem) rotateX(1.833deg) rotateZ(1.657deg) rotateY(-54.493deg) scale(1.0, 1.0)","transformOrigin":"35.0rem 42.0rem","mixBlendMode":"normal"},{"keyName":"tank_tr_up_107","spriteName":"tank_tr_up","width":"478rem","height":"58rem","opacity":"1.0","transform":"translate(-239.0rem, -29.0rem) translate3d(-123.991rem, -130.571rem, 32.864rem) rotateX(9.737deg) rotateZ(3.33deg) rotateY(-57.789deg) scale(1.0, 1.0)","transformOrigin":"239.0rem 29.0rem","mixBlendMode":"normal"},{"keyName":"tank_tr_up.001_108","spriteName":"tank_tr_up_001","width":"74rem","height":"64rem","opacity":"1.0","transform":"translate(-37.0rem, -32.0rem) translate3d(32.776rem, -158.741rem, 227.355rem) rotateX(18.11deg) rotateZ(1.12deg) rotateY(-2.594deg) scale(1.0, 1.0)","transformOrigin":"37.0rem 32.0rem","mixBlendMode":"normal"},{"keyName":"tank_hull_at_front_109","spriteName":"tank_hull_at_front","width":"52rem","height":"34rem","opacity":"1.0","transform":"translate(-26.0rem, -17.0rem) translate3d(463.113rem, -102.233rem, 444.444rem) rotateX(78.248deg) rotateZ(66.84deg) rotateY(20.192deg) scale(1.0, 1.0)","transformOrigin":"26.0rem 17.0rem","mixBlendMode":"normal"},{"keyName":"tank_hull_at_front.001_110","spriteName":"tank_hull_at_front_001","width":"17rem","height":"67rem","opacity":"1.0","transform":"translate(-8.5rem, -33.5rem) translate3d(273.608rem, -53.32rem, 468.585rem) rotateX(-2.635deg) rotateZ(-2.907deg) rotateY(-36.713deg) scale(1.0, 1.0)","transformOrigin":"8.5rem 33.5rem","mixBlendMode":"normal"},{"keyName":"tank_hull_at_front.002_111","spriteName":"tank_hull_at_front_002","width":"102rem","height":"41rem","opacity":"1.0","transform":"translate(-51.0rem, -20.5rem) translate3d(468.795rem, -45.585rem, 456.028rem) rotateX(72.745deg) rotateZ(85.263deg) rotateY(75.604deg) scale(1.0, 1.0)","transformOrigin":"51.0rem 20.5rem","mixBlendMode":"normal"},{"keyName":"tank_hull_at_front.003_112","spriteName":"tank_hull_at_front_003","width":"41rem","height":"133rem","opacity":"1.0","transform":"translate(-20.5rem, -66.5rem) translate3d(386.127rem, -19.909rem, 462.78rem) rotateX(97.798deg) rotateZ(84.098deg) rotateY(101.135deg) scale(1.0, 1.0)","transformOrigin":"20.5rem 66.5rem","mixBlendMode":"normal"},{"keyName":"tank_hull_at_front.004_113","spriteName":"tank_hull_at_front_004","width":"84rem","height":"47rem","opacity":"1.0","transform":"translate(-42.0rem, -23.5rem) translate3d(302.308rem, -42.805rem, 471.259rem) rotateX(41.453deg) rotateZ(85.85deg) rotateY(44.064deg) scale(1.0, 1.0)","transformOrigin":"42.0rem 23.5rem","mixBlendMode":"normal"},{"keyName":"tank_tr_near_114","spriteName":"tank_tr_near","width":"115rem","height":"220rem","opacity":"1.0","transform":"translate(-57.5rem, -110.0rem) translate3d(136.897rem, 31.772rem, 480.338rem) rotateX(-40.323deg) rotateZ(25.908deg) rotateY(-0.047deg) scale(1.0, 1.0)","transformOrigin":"57.5rem 110.0rem","mixBlendMode":"normal"},{"keyName":"tank_tr_near.001_115","spriteName":"tank_tr_near_001","width":"152rem","height":"76rem","opacity":"1.0","transform":"translate(-76.0rem, -38.0rem) translate3d(186.529rem, -60.191rem, 532.42rem) rotateX(-6.808deg) rotateZ(1.942deg) rotateY(0.836deg) scale(1.0, 1.0)","transformOrigin":"76.0rem 38.0rem","mixBlendMode":"normal"},{"keyName":"tank_tr_near.002_116","spriteName":"tank_tr_near_002","width":"141rem","height":"80rem","opacity":"1.0","transform":"translate(-70.5rem, -40.0rem) translate3d(192.681rem, -167.471rem, 509.033rem) rotateX(40.388deg) rotateZ(7.717deg) rotateY(1.564deg) scale(1.0, 1.0)","transformOrigin":"70.5rem 40.0rem","mixBlendMode":"normal"},{"keyName":"tank_tr_near.003_117","spriteName":"tank_tr_near_003","width":"18rem","height":"97rem","opacity":"1.0","transform":"translate(-9.0rem, -48.5rem) translate3d(137.361rem, -173.094rem, 506.353rem) rotateX(30.345deg) rotateZ(-7.439deg) rotateY(-53.898deg) scale(1.0, 1.0)","transformOrigin":"9.0rem 48.5rem","mixBlendMode":"normal"},{"keyName":"tank_tr_near.004_118","spriteName":"tank_tr_near_004","width":"957rem","height":"43rem","opacity":"1.0","transform":"translate(-478.5rem, -21.5rem) translate3d(-106.95rem, -65.948rem, 136.044rem) rotateX(6.91deg) rotateZ(-0.49deg) rotateY(-57.98deg) scale(1.0, 1.0)","transformOrigin":"478.5rem 21.5rem","mixBlendMode":"normal"},{"keyName":"tank_tr_near.005_119","spriteName":"tank_tr_near_005","width":"962rem","height":"80rem","opacity":"1.0","transform":"translate(-481.0rem, -40.0rem) translate3d(-115.4rem, -16.543rem, 144.842rem) rotateX(14.966deg) rotateZ(13.245deg) rotateY(-57.148deg) scale(1.0, 1.0)","transformOrigin":"481.0rem 40.0rem","mixBlendMode":"normal"},{"keyName":"tank_tr_near.006_120","spriteName":"tank_tr_near_006","width":"133rem","height":"35rem","opacity":"1.0","transform":"translate(-66.5rem, -17.5rem) translate3d(197.878rem, -100.8rem, 533.42rem) rotateX(23.383deg) rotateZ(12.931deg) rotateY(3.003deg) scale(1.0, 1.0)","transformOrigin":"66.5rem 17.5rem","mixBlendMode":"normal"},{"keyName":"tank_tr_near.007_121","spriteName":"tank_tr_near_007","width":"859rem","height":"118rem","opacity":"1.0","transform":"translate(-429.5rem, -59.0rem) translate3d(-103.6rem, 67.307rem, 174.056rem) rotateX(0.57deg) rotateZ(-8.764deg) rotateY(-57.575deg) scale(1.0, 1.0)","transformOrigin":"429.5rem 59.0rem","mixBlendMode":"normal"},{"keyName":"tank_tr_near.008_122","spriteName":"tank_tr_near_008","width":"128rem","height":"31rem","opacity":"1.0","transform":"translate(-64.0rem, -15.5rem) translate3d(202.398rem, -128.427rem, 531.515rem) rotateX(-19.045deg) rotateZ(11.232deg) rotateY(-6.475deg) scale(1.0, 1.0)","transformOrigin":"64.0rem 15.5rem","mixBlendMode":"normal"},{"keyName":"tank_tr_near.009_123","spriteName":"tank_tr_near_009","width":"944rem","height":"82rem","opacity":"1.0","transform":"translate(-472.0rem, -41.0rem) translate3d(-105.574rem, -118.367rem, 124.457rem) rotateX(10.134deg) rotateZ(5.377deg) rotateY(-57.836deg) scale(1.0, 1.0)","transformOrigin":"472.0rem 41.0rem","mixBlendMode":"normal"},{"keyName":"tank_hull_1.011_124","spriteName":"tank_hull_1_011","width":"116rem","height":"37rem","opacity":"1.0","transform":"translate(-58.0rem, -18.5rem) translate3d(-206.642rem, -44.256rem, 10.586rem) rotateX(97.549deg) rotateZ(87.683deg) rotateY(96.172deg) scale(1.0, 1.0)","transformOrigin":"58.0rem 18.5rem","mixBlendMode":"normal"},{"keyName":"tank_hull_1.007_125","spriteName":"tank_hull_1_007","width":"204rem","height":"115rem","opacity":"1.0","transform":"translate(-102.0rem, -57.5rem) translate3d(-270.931rem, -39.138rem, -74.73rem) rotateX(3.334deg) rotateZ(-0.176deg) rotateY(-60.968deg) scale(1.0, 1.0)","transformOrigin":"102.0rem 57.5rem","mixBlendMode":"normal"},{"keyName":"tank_gun_126","spriteName":"tank_gun","width":"604rem","height":"44rem","opacity":"1.0","transform":"translate(-302.0rem, -22.0rem) translate3d(444.88rem, -231.955rem, 605.275rem) rotateX(174.088deg) rotateZ(20.124deg) rotateY(61.211deg) scale(1.0, 1.0)","transformOrigin":"302.0rem 22.0rem","mixBlendMode":"normal"},{"keyName":"tank_gun.001_127","spriteName":"tank_gun_001","width":"591rem","height":"63rem","opacity":"1.0","transform":"translate(-295.5rem, -31.5rem) translate3d(442.602rem, -263.895rem, 589.613rem) rotateX(-160.395deg) rotateZ(-30.106deg) rotateY(59.82deg) scale(1.0, 1.0)","transformOrigin":"295.5rem 31.5rem","mixBlendMode":"normal"},{"keyName":"tank_gun.003_128","spriteName":"tank_gun_003","width":"45rem","height":"51rem","opacity":"1.0","transform":"translate(-22.5rem, -25.5rem) translate3d(583.62rem, -271.779rem, 855.367rem) rotateX(-160.187deg) rotateZ(41.676deg) rotateY(-0.632deg) scale(1.0, 1.0)","transformOrigin":"22.5rem 25.5rem","mixBlendMode":"normal"},{"keyName":"land_main.017_129","spriteName":"land_main_017","width":"421rem","height":"319rem","opacity":"1.0","transform":"translate(-210.5rem, -159.5rem) translate3d(925.192rem, 231.55rem, 1415.612rem) rotateX(71.55deg) rotateZ(18.374deg) rotateY(-17.045deg) scale(1.333, 1.333)","transformOrigin":"210.5rem 159.5rem","mixBlendMode":"normal"},{"keyName":"land_main.001_130","spriteName":"land_main_001","width":"30rem","height":"11rem","opacity":"1.0","transform":"translate(-15.0rem, -5.5rem) translate3d(-367.581rem, 84.304rem, 533.103rem) rotateX(-6.732deg) rotateZ(30.094deg) rotateY(-47.545deg) scale(1.667, 1.667)","transformOrigin":"15.0rem 5.5rem","mixBlendMode":"normal"},{"keyName":"land_main.002_131","spriteName":"land_main_002","width":"159rem","height":"201rem","opacity":"1.0","transform":"translate(-79.5rem, -100.5rem) translate3d(854.683rem, 28.645rem, 704.121rem) rotateX(43.718deg) rotateZ(62.2deg) rotateY(15.163deg) scale(1.0, 1.0)","transformOrigin":"79.5rem 100.5rem","mixBlendMode":"normal"},{"keyName":"land_main.003_132","spriteName":"land_main_003","width":"451rem","height":"742rem","opacity":"1.0","transform":"translate(-225.5rem, -371.0rem) translate3d(-513.225rem, 106.646rem, 834.275rem) rotateX(84.229deg) rotateZ(19.146deg) rotateY(23.637deg) scale(1.0, 1.0)","transformOrigin":"225.5rem 371.0rem","mixBlendMode":"normal"},{"keyName":"land_main.004_133","spriteName":"land_main_004","width":"412rem","height":"658rem","opacity":"1.0","transform":"translate(-206.0rem, -329.0rem) translate3d(929.865rem, 129.315rem, 965.608rem) rotateX(78.12deg) rotateZ(-1.677deg) rotateY(-16.011deg) scale(1.0, 1.0)","transformOrigin":"206.0rem 329.0rem","mixBlendMode":"normal"},{"keyName":"land_main.005_134","spriteName":"land_main_005","width":"560rem","height":"461rem","opacity":"1.0","transform":"translate(-280.0rem, -230.5rem) translate3d(-603.998rem, 215.787rem, 1345.857rem) rotateX(74.333deg) rotateZ(8.028deg) rotateY(21.878deg) scale(1.0, 1.0)","transformOrigin":"280.0rem 230.5rem","mixBlendMode":"normal"},{"keyName":"land_main.016_135","spriteName":"land_main_016","width":"418rem","height":"521rem","opacity":"1.0","transform":"translate(-209.0rem, -260.5rem) translate3d(-682.813rem, 309.214rem, 1715.818rem) rotateX(101.338deg) rotateZ(51.731deg) rotateY(36.566deg) scale(1.333, 1.333)","transformOrigin":"209.0rem 260.5rem","mixBlendMode":"normal"},{"keyName":"land_main.006_136","spriteName":"land_main_006","width":"345rem","height":"703rem","opacity":"1.0","transform":"translate(-172.5rem, -351.5rem) translate3d(302.344rem, 383.284rem, 1387.158rem) rotateX(70.848deg) rotateZ(15.377deg) rotateY(2.318deg) scale(1.0, 1.0)","transformOrigin":"172.5rem 351.5rem","mixBlendMode":"normal"},{"keyName":"land_main.007_137","spriteName":"land_main_007","width":"284rem","height":"735rem","opacity":"1.0","transform":"translate(-142.0rem, -367.5rem) translate3d(596.895rem, 347.838rem, 1433.884rem) rotateX(70.839deg) rotateZ(16.175deg) rotateY(-23.503deg) scale(1.0, 1.0)","transformOrigin":"142.0rem 367.5rem","mixBlendMode":"normal"},{"keyName":"land_main.008_138","spriteName":"land_main_008","width":"605rem","height":"653rem","opacity":"1.0","transform":"translate(-302.5rem, -326.5rem) translate3d(-85.276rem, 189.727rem, 831.694rem) rotateX(162.941deg) rotateZ(84.682deg) rotateY(85.531deg) scale(1.0, 1.0)","transformOrigin":"302.5rem 326.5rem","mixBlendMode":"normal"},{"keyName":"land_main.009_139","spriteName":"land_main_009","width":"250rem","height":"559rem","opacity":"1.0","transform":"translate(-125.0rem, -279.5rem) translate3d(683.7rem, 191.639rem, 857.682rem) rotateX(77.521deg) rotateZ(3.49deg) rotateY(-22.736deg) scale(1.0, 1.0)","transformOrigin":"125.0rem 279.5rem","mixBlendMode":"normal"},{"keyName":"land_main.010_140","spriteName":"land_main_010","width":"347rem","height":"197rem","opacity":"1.0","transform":"translate(-173.5rem, -98.5rem) translate3d(91.006rem, 81.983rem, 548.005rem) rotateX(28.796deg) rotateZ(2.099deg) rotateY(0.168deg) scale(1.0, 1.0)","transformOrigin":"173.5rem 98.5rem","mixBlendMode":"normal"},{"keyName":"land_main.011_141","spriteName":"land_main_011","width":"196rem","height":"392rem","opacity":"1.0","transform":"translate(-98.0rem, -196.0rem) translate3d(426.535rem, 92.293rem, 537.663rem) rotateX(114.044deg) rotateZ(85.595deg) rotateY(83.453deg) scale(1.0, 1.0)","transformOrigin":"98.0rem 196.0rem","mixBlendMode":"normal"},{"keyName":"land_main.012_142","spriteName":"land_main_012","width":"310rem","height":"194rem","opacity":"1.0","transform":"translate(-155.0rem, -97.0rem) translate3d(710.343rem, 69.693rem, 621.071rem) rotateX(28.553deg) rotateZ(12.173deg) rotateY(-41.662deg) scale(1.0, 1.0)","transformOrigin":"155.0rem 97.0rem","mixBlendMode":"normal"},{"keyName":"land_main.013_143","spriteName":"land_main_013","width":"358rem","height":"571rem","opacity":"1.0","transform":"translate(-179.0rem, -285.5rem) translate3d(397.42rem, 228.287rem, 840.997rem) rotateX(77.699deg) rotateZ(3.249deg) rotateY(2.311deg) scale(1.0, 1.0)","transformOrigin":"179.0rem 285.5rem","mixBlendMode":"normal"},{"keyName":"land_main.014_144","spriteName":"land_main_014","width":"524rem","height":"466rem","opacity":"1.0","transform":"translate(-262.0rem, -233.0rem) translate3d(-80.44rem, 367.514rem, 1432.737rem) rotateX(130.835deg) rotateZ(83.765deg) rotateY(60.854deg) scale(1.333, 1.333)","transformOrigin":"262.0rem 233.0rem","mixBlendMode":"normal"},{"keyName":"land_main.015_145","spriteName":"land_main_015","width":"191rem","height":"98rem","opacity":"1.0","transform":"translate(-95.5rem, -49.0rem) translate3d(-205.591rem, 46.661rem, 525.907rem) rotateX(25.74deg) rotateZ(7.945deg) rotateY(-1.699deg) scale(1.667, 1.667)","transformOrigin":"95.5rem 49.0rem","mixBlendMode":"normal"},{"keyName":"land_rock_146","spriteName":"land_rock","width":"360rem","height":"249rem","opacity":"1.0","transform":"translate(-180.0rem, -124.5rem) translate3d(138.78rem, 267.474rem, 1295.152rem) rotateX(32.357deg) rotateZ(72.449deg) rotateY(-3.37deg) scale(1.0, 1.0)","transformOrigin":"180.0rem 124.5rem","mixBlendMode":"normal"},{"keyName":"land_rock.009_147","spriteName":"land_rock_009","width":"322rem","height":"193rem","opacity":"1.0","transform":"translate(-161.0rem, -96.5rem) translate3d(317.537rem, 262.204rem, 1213.2rem) rotateX(109.679deg) rotateZ(42.129deg) rotateY(65.928deg) scale(1.0, 1.0)","transformOrigin":"161.0rem 96.5rem","mixBlendMode":"normal"},{"keyName":"land_rock.006_148","spriteName":"land_rock_006","width":"454rem","height":"504rem","opacity":"1.0","transform":"translate(-227.0rem, -252.0rem) translate3d(925.422rem, 239.503rem, 1517.753rem) rotateX(40.541deg) rotateZ(19.015deg) rotateY(-25.732deg) scale(1.0, 1.0)","transformOrigin":"227.0rem 252.0rem","mixBlendMode":"normal"},{"keyName":"land_rock.001_149","spriteName":"land_rock_001","width":"618rem","height":"325rem","opacity":"1.0","transform":"translate(-309.0rem, -162.5rem) translate3d(732.628rem, 186.389rem, 1224.225rem) rotateX(-5.581deg) rotateZ(40.651deg) rotateY(-77.961deg) scale(1.0, 1.0)","transformOrigin":"309.0rem 162.5rem","mixBlendMode":"normal"},{"keyName":"land_rock.002_150","spriteName":"land_rock_002","width":"260rem","height":"462rem","opacity":"1.0","transform":"translate(-130.0rem, -231.0rem) translate3d(-422.989rem, 153.762rem, 1092.396rem) rotateX(66.763deg) rotateZ(58.698deg) rotateY(23.963deg) scale(1.0, 1.0)","transformOrigin":"130.0rem 231.0rem","mixBlendMode":"normal"},{"keyName":"land_rock.005_151","spriteName":"land_rock_005","width":"234rem","height":"796rem","opacity":"1.0","transform":"translate(-117.0rem, -398.0rem) translate3d(-97.371rem, 89.5rem, 773.481rem) rotateX(82.632deg) rotateZ(37.416deg) rotateY(-130.124deg) scale(1.0, 1.0)","transformOrigin":"117.0rem 398.0rem","mixBlendMode":"normal"},{"keyName":"land_rock.003_152","spriteName":"land_rock_003","width":"360rem","height":"569rem","opacity":"1.0","transform":"translate(-180.0rem, -284.5rem) translate3d(602.647rem, 344.019rem, 1683.02rem) rotateX(51.526deg) rotateZ(21.066deg) rotateY(-57.376deg) scale(1.0, 1.0)","transformOrigin":"180.0rem 284.5rem","mixBlendMode":"normal"},{"keyName":"land_rock.008_153","spriteName":"land_rock_008","width":"343rem","height":"540rem","opacity":"1.0","transform":"translate(-171.5rem, -270.0rem) translate3d(800.597rem, 257.146rem, 1945.649rem) rotateX(51.147deg) rotateZ(21.164deg) rotateY(-30.288deg) scale(1.0, 1.0)","transformOrigin":"171.5rem 270.0rem","mixBlendMode":"normal"},{"keyName":"land_rock.004_154","spriteName":"land_rock_004","width":"359rem","height":"514rem","opacity":"1.0","transform":"translate(-179.5rem, -257.0rem) translate3d(-532.752rem, 267.183rem, 1950.527rem) rotateX(96.954deg) rotateZ(76.136deg) rotateY(56.207deg) scale(1.0, 1.0)","transformOrigin":"179.5rem 257.0rem","mixBlendMode":"normal"},{"keyName":"land_rock.007_155","spriteName":"land_rock_007","width":"381rem","height":"689rem","opacity":"1.0","transform":"translate(-190.5rem, -344.5rem) translate3d(-39.341rem, 315.028rem, 1729.587rem) rotateX(105.174deg) rotateZ(58.547deg) rotateY(61.702deg) scale(1.0, 1.0)","transformOrigin":"190.5rem 344.5rem","mixBlendMode":"normal"},{"keyName":"explo_3_156","spriteName":"explo_3","width":"370rem","height":"244rem","opacity":"1.0","transform":"translate(-185.0rem, -122.0rem) translate3d(536.204rem, -261.398rem, 870.183rem) rotateX(5.003deg) rotateZ(-12.545deg) rotateY(-15.798deg) scale(1.25, 1.25)","transformOrigin":"185.0rem 122.0rem","mixBlendMode":"screen"},{"keyName":"explo_2_157","spriteName":"explo_2","width":"316rem","height":"210rem","opacity":"1.0","transform":"translate(-158.0rem, -105.0rem) translate3d(563.737rem, -264.111rem, 846.586rem) rotateX(4.249deg) rotateZ(-2.543deg) rotateY(-48.929deg) scale(1.25, 1.25)","transformOrigin":"158.0rem 105.0rem","mixBlendMode":"additive"},{"keyName":"explo_1.002_158","spriteName":"explo_1_002","width":"808rem","height":"128rem","opacity":"1.0","transform":"translate(-404.0rem, -64.0rem) translate3d(709.779rem, -243.254rem, 1110.518rem) rotateX(10.778deg) rotateZ(3.366deg) rotateY(-65.626deg) scale(1.667, 1.667)","transformOrigin":"404.0rem 64.0rem","mixBlendMode":"screen"},{"keyName":"explo_1V.001_159","spriteName":"explo_1V_001","width":"468rem","height":"116rem","opacity":"1.0","transform":"translate(-234.0rem, -58.0rem) translate3d(1098.507rem, -308.464rem, 1990.915rem) rotateX(-0.13deg) rotateZ(8.632deg) rotateY(-66.697deg) scale(1.667, 1.667)","transformOrigin":"234.0rem 58.0rem","mixBlendMode":"screen"},{"keyName":"explo_1.003_160","spriteName":"explo_1_003","width":"822rem","height":"116rem","opacity":"1.0","transform":"translate(-411.0rem, -58.0rem) translate3d(675.699rem, -365.085rem, 1148.438rem) rotateX(-15.535deg) rotateZ(-36.27deg) rotateY(-59.121deg) scale(1.667, 1.667)","transformOrigin":"411.0rem 58.0rem","mixBlendMode":"screen"},{"keyName":"explo_1V.004_161","spriteName":"explo_1V_004","width":"494rem","height":"75rem","opacity":"1.0","transform":"translate(-247.0rem, -37.5rem) translate3d(1087.597rem, -394.236rem, 2015.073rem) rotateX(-12.113deg) rotateZ(-35.602deg) rotateY(-61.472deg) scale(1.667, 1.667)","transformOrigin":"247.0rem 37.5rem","mixBlendMode":"screen"},{"keyName":"explo_5_162","spriteName":"explo_5","width":"710rem","height":"177rem","opacity":"1.0","transform":"translate(-355.0rem, -88.5rem) translate3d(703.75rem, -309.749rem, 1363.905rem) rotateX(3.238deg) rotateZ(-9.035deg) rotateY(-67.187deg) scale(1.667, 1.667)","transformOrigin":"355.0rem 88.5rem","mixBlendMode":"screen"},{"keyName":"explo_5.001_163","spriteName":"explo_5_001","width":"753rem","height":"180rem","opacity":"1.0","transform":"translate(-376.5rem, -90.0rem) translate3d(927.43rem, -359.379rem, 1894.475rem) rotateX(3.219deg) rotateZ(-9.07deg) rotateY(-67.185deg) scale(1.667, 1.667)","transformOrigin":"376.5rem 90.0rem","mixBlendMode":"screen"},{"keyName":"explo_1.001_164","spriteName":"explo_1_001","width":"186rem","height":"798rem","opacity":"1.0","transform":"translate(-93.0rem, -399.0rem) translate3d(597.494rem, -253.439rem, 1098.473rem) rotateX(85.159deg) rotateZ(-2.846deg) rotateY(-90.006deg) scale(1.25, 1.25)","transformOrigin":"93.0rem 399.0rem","mixBlendMode":"screen"},{"keyName":"particles.001_165","spriteName":"particles_001","width":"198rem","height":"294rem","opacity":"1.0","transform":"translate(-99.0rem, -147.0rem) translate3d(-184.146rem, 165.882rem, 2011.213rem) rotateX(0.0deg) rotateZ(86.0deg) rotateY(0.0deg) scale(1.25, 1.25)","transformOrigin":"99.0rem 147.0rem","mixBlendMode":"normal"},{"keyName":"particles.002_166","spriteName":"particles_002","width":"165rem","height":"277rem","opacity":"1.0","transform":"translate(-82.5rem, -138.5rem) translate3d(-273.765rem, 309.437rem, 2235.602rem) rotateX(0.0deg) rotateZ(88.0deg) rotateY(0.0deg) scale(1.25, 1.25)","transformOrigin":"82.5rem 138.5rem","mixBlendMode":"normal"},{"keyName":"particles.003_167","spriteName":"particles_003","width":"161rem","height":"244rem","opacity":"1.0","transform":"translate(-80.5rem, -122.0rem) translate3d(36.636rem, 197.08rem, 2594.336rem) rotateX(0.0deg) rotateZ(63.0deg) rotateY(0.0deg) scale(1.25, 1.25)","transformOrigin":"80.5rem 122.0rem","mixBlendMode":"normal"},{"keyName":"particles.004_168","spriteName":"particles_004","width":"113rem","height":"198rem","opacity":"1.0","transform":"translate(-56.5rem, -99.0rem) translate3d(-345.477rem, 114.172rem, 2343.365rem) rotateX(0.0deg) rotateZ(51.0deg) rotateY(0.0deg) scale(1.25, 1.25)","transformOrigin":"56.5rem 99.0rem","mixBlendMode":"normal"},{"keyName":"particles.005_169","spriteName":"particles_005","width":"358rem","height":"240rem","opacity":"1.0","transform":"translate(-179.0rem, -120.0rem) translate3d(-333.419rem, -66.317rem, 1730.881rem) rotateX(0.0deg) rotateZ(35.0deg) rotateY(0.0deg) scale(1.25, 1.25)","transformOrigin":"179.0rem 120.0rem","mixBlendMode":"normal"},{"keyName":"particles.006_170","spriteName":"particles_006","width":"124rem","height":"174rem","opacity":"1.0","transform":"translate(-62.0rem, -87.0rem) translate3d(-676.496rem, -40.905rem, 1699.326rem) rotateX(0.0deg) rotateZ(48.0deg) rotateY(0.0deg) scale(1.25, 1.25)","transformOrigin":"62.0rem 87.0rem","mixBlendMode":"normal"},{"keyName":"particles.007_171","spriteName":"particles_007","width":"116rem","height":"125rem","opacity":"1.0","transform":"translate(-58.0rem, -62.5rem) translate3d(289.738rem, 220.042rem, 2649.659rem) rotateX(-0.0deg) rotateZ(31.0deg) rotateY(0.0deg) scale(1.25, 1.25)","transformOrigin":"58.0rem 62.5rem","mixBlendMode":"normal"},{"keyName":"particles.008_172","spriteName":"particles_008","width":"237rem","height":"342rem","opacity":"1.0","transform":"translate(-118.5rem, -171.0rem) translate3d(586.903rem, 169.924rem, 2041.584rem) rotateX(0.0deg) rotateZ(12.0deg) rotateY(0.0deg) scale(1.25, 1.25)","transformOrigin":"118.5rem 171.0rem","mixBlendMode":"normal"},{"keyName":"particles.009_173","spriteName":"particles_009","width":"149rem","height":"111rem","opacity":"1.0","transform":"translate(-74.5rem, -55.5rem) translate3d(463.898rem, -106.325rem, 2351.803rem) rotateX(-0.0deg) rotateZ(7.0deg) rotateY(-0.0deg) scale(1.25, 1.25)","transformOrigin":"74.5rem 55.5rem","mixBlendMode":"normal"},{"keyName":"particles.010_174","spriteName":"particles_010","width":"224rem","height":"156rem","opacity":"1.0","transform":"translate(-112.0rem, -78.0rem) translate3d(933.842rem, 166.04rem, 1816.718rem) rotateX(0.0deg) rotateZ(89.0deg) rotateY(0.0deg) scale(1.25, 1.25)","transformOrigin":"112.0rem 78.0rem","mixBlendMode":"normal"},{"keyName":"particles.011_175","spriteName":"particles_011","width":"129rem","height":"251rem","opacity":"1.0","transform":"translate(-64.5rem, -125.5rem) translate3d(715.34rem, 349.89rem, 2216.801rem) rotateX(0.0deg) rotateZ(47.0deg) rotateY(0.0deg) scale(1.25, 1.25)","transformOrigin":"64.5rem 125.5rem","mixBlendMode":"normal"},{"keyName":"palki_176","spriteName":"palki","width":"125rem","height":"312rem","opacity":"1.0","transform":"translate(-62.5rem, -156.0rem) translate3d(855.731rem, -74.779rem, 815.499rem) rotateX(0.0deg) rotateZ(60.0deg) rotateY(0.0deg) scale(1.0, 1.0)","transformOrigin":"62.5rem 156.0rem","mixBlendMode":"normal"},{"keyName":"palki.001_177","spriteName":"palki_001","width":"80rem","height":"164rem","opacity":"1.0","transform":"translate(-40.0rem, -82.0rem) translate3d(607.717rem, 38.769rem, 794.47rem) rotateX(0.0deg) rotateZ(44.0deg) rotateY(0.0deg) scale(1.0, 1.0)","transformOrigin":"40.0rem 82.0rem","mixBlendMode":"normal"},{"keyName":"palki.002_178","spriteName":"palki_002","width":"80rem","height":"177rem","opacity":"1.0","transform":"translate(-40.0rem, -88.5rem) translate3d(-280.617rem, -136.365rem, 390.186rem) rotateX(0.0deg) rotateZ(87.0deg) rotateY(0.0deg) scale(1.0, 1.0)","transformOrigin":"40.0rem 88.5rem","mixBlendMode":"normal"},{"keyName":"palki.003_179","spriteName":"palki_003","width":"138rem","height":"62rem","opacity":"1.0","transform":"translate(-69.0rem, -31.0rem) translate3d(-265.721rem, 52.224rem, 1278.881rem) rotateX(0.0deg) rotateZ(48.0deg) rotateY(0.0deg) scale(1.0, 1.0)","transformOrigin":"69.0rem 31.0rem","mixBlendMode":"normal"},{"keyName":"debris_180","spriteName":"debris","width":"863rem","height":"280rem","opacity":"1.0","transform":"translate(-431.5rem, -140.0rem) translate3d(389.48rem, -142.702rem, 1107.122rem) rotateX(-17.015deg) rotateZ(0.188deg) rotateY(-30.026deg) scale(2.0, 2.0)","transformOrigin":"431.5rem 140.0rem","mixBlendMode":"normal"},{"keyName":"debris.001_181","spriteName":"debris_001","width":"541rem","height":"195rem","opacity":"1.0","transform":"translate(-270.5rem, -97.5rem) translate3d(-300.218rem, 88.019rem, 1499.784rem) rotateX(-0.475deg) rotateZ(17.829deg) rotateY(-3.333deg) scale(2.0, 2.0)","transformOrigin":"270.5rem 97.5rem","mixBlendMode":"normal"},{"keyName":"dirt_1_182","spriteName":"dirt_1","width":"330rem","height":"132rem","opacity":"1.0","transform":"translate(-165.0rem, -66.0rem) translate3d(991.716rem, 104.419rem, 1003.84rem) rotateX(0.134deg) rotateZ(-0.204deg) rotateY(-33.245deg) scale(2.0, 2.0)","transformOrigin":"165.0rem 66.0rem","mixBlendMode":"normal"},{"keyName":"dirt_1.001_183","spriteName":"dirt_1_001","width":"191rem","height":"340rem","opacity":"1.0","transform":"translate(-95.5rem, -170.0rem) translate3d(8.753rem, 54.859rem, 652.276rem) rotateX(89.911deg) rotateZ(60.041deg) rotateY(89.923deg) scale(2.0, 2.0)","transformOrigin":"95.5rem 170.0rem","mixBlendMode":"normal"},{"keyName":"dirt_1.002_184","spriteName":"dirt_1_002","width":"379rem","height":"175rem","opacity":"1.0","transform":"translate(-189.5rem, -87.5rem) translate3d(701.812rem, -33.504rem, 539.604rem) rotateX(0.147deg) rotateZ(-0.442deg) rotateY(-18.466deg) scale(2.0, 2.0)","transformOrigin":"189.5rem 87.5rem","mixBlendMode":"normal"},{"keyName":"dirt_1.003_185","spriteName":"dirt_1_003","width":"337rem","height":"129rem","opacity":"1.0","transform":"translate(-168.5rem, -64.5rem) translate3d(-25.505rem, 42.995rem, 841.806rem) rotateX(0.0deg) rotateZ(0.0deg) rotateY(0.0deg) scale(2.5, 2.5)","transformOrigin":"168.5rem 64.5rem","mixBlendMode":"normal"},{"keyName":"dirt_1.004_186","spriteName":"dirt_1_004","width":"279rem","height":"119rem","opacity":"1.0","transform":"translate(-139.5rem, -59.5rem) translate3d(-67.217rem, 36.83rem, 411.409rem) rotateX(0.046deg) rotateZ(-0.281deg) rotateY(-9.284deg) scale(2.5, 2.5)","transformOrigin":"139.5rem 59.5rem","mixBlendMode":"normal"},{"keyName":"dirt_1.005_187","spriteName":"dirt_1_005","width":"143rem","height":"466rem","opacity":"1.0","transform":"translate(-71.5rem, -233.0rem) translate3d(200.812rem, 21.29rem, 859.554rem) rotateX(91.059deg) rotateZ(68.611deg) rotateY(90.986deg) scale(2.5, 2.5)","transformOrigin":"71.5rem 233.0rem","mixBlendMode":"normal"},{"keyName":"dirt_1.006_188","spriteName":"dirt_1_006","width":"148rem","height":"280rem","opacity":"1.0","transform":"translate(-74.0rem, -140.0rem) translate3d(230.43rem, 16.541rem, 548.152rem) rotateX(93.919deg) rotateZ(86.772deg) rotateY(93.913deg) scale(2.0, 2.0)","transformOrigin":"74.0rem 140.0rem","mixBlendMode":"normal"},{"keyName":"dirt_1.007_189","spriteName":"dirt_1_007","width":"138rem","height":"356rem","opacity":"1.0","transform":"translate(-69.0rem, -178.0rem) translate3d(803.087rem, 37.064rem, 27.141rem) rotateX(90.018deg) rotateZ(69.003deg) rotateY(90.017deg) scale(2.0, 2.0)","transformOrigin":"69.0rem 178.0rem","mixBlendMode":"normal"},{"keyName":"chaiky.001_190","spriteName":"chaiky_001","width":"450rem","height":"757rem","opacity":"1.0","transform":"translate(-225.0rem, -378.5rem) translate3d(-140.532rem, -163.78rem, 2147.116rem) rotateX(0.0deg) rotateZ(35.0deg) rotateY(0.0deg) scale(0.333, 0.333)","transformOrigin":"225.0rem 378.5rem","mixBlendMode":"normal"},{"keyName":"chaiky.003_191","spriteName":"chaiky_003","width":"487rem","height":"367rem","opacity":"1.0","transform":"translate(-243.5rem, -183.5rem) translate3d(7.855rem, 29.402rem, 2838.444rem) rotateX(0.0deg) rotateZ(3.0deg) rotateY(0.0deg) scale(0.333, 0.333)","transformOrigin":"243.5rem 183.5rem","mixBlendMode":"normal"},{"keyName":"glow_192","spriteName":"glow","width":"363rem","height":"303rem","opacity":"1.0","transform":"translate(-181.5rem, -151.5rem) translate3d(561.269rem, -217.795rem, 1193.41rem) rotateX(0.0deg) rotateZ(0.0deg) rotateY(0.0deg) scale(2.857, 2.857)","transformOrigin":"181.5rem 151.5rem","mixBlendMode":"additive"}]
+[
+  {
+    "keyName":"sky.002_0",
+    "spriteName":"sky_002",
+    "width":"263rem",
+    "height":"85rem",
+    "opacity":"1.0",
+    "transform":"translate(-131.5rem, -42.5rem) translate3d(-1073.2rem, -1134.4rem, -3083.0rem) rotateX(-47.3deg) rotateZ(-0.0deg) rotateY(-0.0deg) scale(2.857, 2.857)",
+    "transformOrigin":"131.5rem 42.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"sky.003_1",
+    "spriteName":"sky_003",
+    "width":"454rem",
+    "height":"85rem",
+    "opacity":"1.0",
+    "transform":"translate(-227.0rem, -42.5rem) translate3d(2341.3rem, -1134.4rem, -3083.0rem) rotateX(-47.3deg) rotateZ(0.0deg) rotateY(0.0deg) scale(2.857, 2.857)",
+    "transformOrigin":"227.0rem 42.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"sky.004_2",
+    "spriteName":"sky_004",
+    "width":"454rem",
+    "height":"97rem",
+    "opacity":"1.0",
+    "transform":"translate(-227.0rem, -48.5rem) translate3d(1111.6rem, -275.6rem, -4015.0rem) rotateX(-47.3deg) rotateZ(-0.0deg) rotateY(-0.0deg) scale(2.857, 2.857)",
+    "transformOrigin":"227.0rem 48.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"sky.005_3",
+    "spriteName":"sky_005",
+    "width":"454rem",
+    "height":"85rem",
+    "opacity":"1.0",
+    "transform":"translate(-227.0rem, -42.5rem) translate3d(-107.7rem, -1134.4rem, -3083.0rem) rotateX(-47.3deg) rotateZ(-0.0deg) rotateY(-0.0deg) scale(2.857, 2.857)",
+    "transformOrigin":"227.0rem 42.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"sky.006_4",
+    "spriteName":"sky_006",
+    "width":"133rem",
+    "height":"192rem",
+    "opacity":"1.0",
+    "transform":"translate(-66.5rem, -96.0rem) translate3d(-898.9rem, -536.7rem, -3731.6rem) rotateX(-47.3deg) rotateZ(-0.0deg) rotateY(-0.0deg) scale(2.857, 2.857)",
+    "transformOrigin":"66.5rem 96.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"sky.007_5",
+    "spriteName":"sky_007",
+    "width":"455rem",
+    "height":"192rem",
+    "opacity":"1.0",
+    "transform":"translate(-227.5rem, -96.0rem) translate3d(2339.5rem, -884.5rem, -3354.1rem) rotateX(-47.3deg) rotateZ(0.0deg) rotateY(0.0deg) scale(2.857, 2.857)",
+    "transformOrigin":"227.5rem 96.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"sky.008_6",
+    "spriteName":"sky_008",
+    "width":"454rem",
+    "height":"192rem",
+    "opacity":"1.0",
+    "transform":"translate(-227.0rem, -96.0rem) translate3d(-108.7rem, -884.5rem, -3354.1rem) rotateX(-47.3deg) rotateZ(0.0deg) rotateY(0.0deg) scale(2.857, 2.857)",
+    "transformOrigin":"227.0rem 96.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"sky.009_7",
+    "spriteName":"sky_009",
+    "width":"454rem",
+    "height":"97rem",
+    "opacity":"1.0",
+    "transform":"translate(-227.0rem, -48.5rem) translate3d(-111.4rem, -275.6rem, -4015.0rem) rotateX(-47.3deg) rotateZ(-0.0deg) rotateY(-0.0deg) scale(2.857, 2.857)",
+    "transformOrigin":"227.0rem 48.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"sky.010_8",
+    "spriteName":"sky_010",
+    "width":"454rem",
+    "height":"85rem",
+    "opacity":"1.0",
+    "transform":"translate(-227.0rem, -42.5rem) translate3d(1116.8rem, -1134.4rem, -3083.0rem) rotateX(-47.3deg) rotateZ(0.0deg) rotateY(0.0deg) scale(2.857, 2.857)",
+    "transformOrigin":"227.0rem 42.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"sky.011_9",
+    "spriteName":"sky_011",
+    "width":"455rem",
+    "height":"192rem",
+    "opacity":"1.0",
+    "transform":"translate(-227.5rem, -96.0rem) translate3d(1115.4rem, -884.5rem, -3354.1rem) rotateX(-47.3deg) rotateZ(0.0deg) rotateY(0.0deg) scale(2.857, 2.857)",
+    "transformOrigin":"227.5rem 96.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"sky.012_10",
+    "spriteName":"sky_012",
+    "width":"263rem",
+    "height":"192rem",
+    "opacity":"1.0",
+    "transform":"translate(-131.5rem, -96.0rem) translate3d(-1073.9rem, -884.5rem, -3354.1rem) rotateX(-47.3deg) rotateZ(0.0deg) rotateY(0.0deg) scale(2.857, 2.857)",
+    "transformOrigin":"131.5rem 96.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"sky.013_11",
+    "spriteName":"sky_013",
+    "width":"209rem",
+    "height":"192rem",
+    "opacity":"1.0",
+    "transform":"translate(-104.5rem, -96.0rem) translate3d(2003.9rem, -536.7rem, -3731.6rem) rotateX(-47.3deg) rotateZ(-0.0deg) rotateY(-0.0deg) scale(2.857, 2.857)",
+    "transformOrigin":"104.5rem 96.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"sky.014_12",
+    "spriteName":"sky_014",
+    "width":"454rem",
+    "height":"192rem",
+    "opacity":"1.0",
+    "transform":"translate(-227.0rem, -96.0rem) translate3d(1113.3rem, -536.7rem, -3731.6rem) rotateX(-47.3deg) rotateZ(-0.0deg) rotateY(-0.0deg) scale(2.857, 2.857)",
+    "transformOrigin":"227.0rem 96.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"sky.015_13",
+    "spriteName":"sky_015",
+    "width":"454rem",
+    "height":"192rem",
+    "opacity":"1.0",
+    "transform":"translate(-227.0rem, -96.0rem) translate3d(-110.2rem, -536.7rem, -3731.6rem) rotateX(-47.3deg) rotateZ(-0.0deg) rotateY(-0.0deg) scale(2.857, 2.857)",
+    "transformOrigin":"227.0rem 96.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"trees.002_14",
+    "spriteName":"trees_002",
+    "width":"251rem",
+    "height":"415rem",
+    "opacity":"1.0",
+    "transform":"translate(-125.5rem, -207.5rem) translate3d(-510.5rem, -686.3rem, -1614.5rem) rotateX(-0.0deg) rotateZ(-0.0deg) rotateY(0.0deg) scale(1.667, 1.667)",
+    "transformOrigin":"125.5rem 207.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.002_15",
+    "spriteName":"land_002",
+    "width":"98rem",
+    "height":"118rem",
+    "opacity":"1.0",
+    "transform":"translate(-49.0rem, -59.0rem) translate3d(-1885.8rem, -803.0rem, -1059.2rem) rotateX(81.7deg) rotateZ(73.3deg) rotateY(55.8deg) scale(3.333, 3.333)",
+    "transformOrigin":"49.0rem 59.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.005_16",
+    "spriteName":"land_005",
+    "width":"172rem",
+    "height":"222rem",
+    "opacity":"1.0",
+    "transform":"translate(-86.0rem, -111.0rem) translate3d(-88.0rem, -224.3rem, -1257.2rem) rotateX(86.2deg) rotateZ(74.1deg) rotateY(60.2deg) scale(2.857, 2.857)",
+    "transformOrigin":"86.0rem 111.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.007_17",
+    "spriteName":"land_007",
+    "width":"179rem",
+    "height":"222rem",
+    "opacity":"1.0",
+    "transform":"translate(-89.5rem, -111.0rem) translate3d(1115.5rem, -238.7rem, -1594.9rem) rotateX(87.8deg) rotateZ(74.4deg) rotateY(61.7deg) scale(2.857, 2.857)",
+    "transformOrigin":"89.5rem 111.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.009_18",
+    "spriteName":"land_009",
+    "width":"159rem",
+    "height":"190rem",
+    "opacity":"1.0",
+    "transform":"translate(-79.5rem, -95.0rem) translate3d(2319.6rem, -252.8rem, -1932.6rem) rotateX(89.5deg) rotateZ(74.6deg) rotateY(63.3deg) scale(3.333, 3.333)",
+    "transformOrigin":"79.5rem 95.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.010_19",
+    "spriteName":"land_010",
+    "width":"135rem",
+    "height":"228rem",
+    "opacity":"1.0",
+    "transform":"translate(-67.5rem, -114.0rem) translate3d(2228.9rem, -958.3rem, -2268.0rem) rotateX(83.2deg) rotateZ(73.6deg) rotateY(57.2deg) scale(2.857, 2.857)",
+    "transformOrigin":"67.5rem 114.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.011_20",
+    "spriteName":"land_011",
+    "width":"120rem",
+    "height":"223rem",
+    "opacity":"1.0",
+    "transform":"translate(-60.0rem, -111.5rem) translate3d(-1301.3rem, -270.1rem, -947.5rem) rotateX(86.2deg) rotateZ(74.1deg) rotateY(60.2deg) scale(2.857, 2.857)",
+    "transformOrigin":"60.0rem 111.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.012_21",
+    "spriteName":"land_012",
+    "width":"101rem",
+    "height":"192rem",
+    "opacity":"1.0",
+    "transform":"translate(-50.5rem, -96.0rem) translate3d(-1399.0rem, -823.0rem, -1203.0rem) rotateX(83.2deg) rotateZ(73.6deg) rotateY(57.2deg) scale(3.333, 3.333)",
+    "transformOrigin":"50.5rem 96.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.013_22",
+    "spriteName":"land_013",
+    "width":"146rem",
+    "height":"118rem",
+    "opacity":"1.0",
+    "transform":"translate(-73.0rem, -59.0rem) translate3d(-1820.0rem, -450.8rem, -897.4rem) rotateX(80.3deg) rotateZ(73.0deg) rotateY(54.4deg) scale(3.333, 3.333)",
+    "transformOrigin":"73.0rem 59.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.014_23",
+    "spriteName":"land_014",
+    "width":"111rem",
+    "height":"223rem",
+    "opacity":"1.0",
+    "transform":"translate(-55.5rem, -111.5rem) translate3d(-143.1rem, -577.1rem, -1422.2rem) rotateX(84.7deg) rotateZ(73.9deg) rotateY(58.7deg) scale(2.857, 2.857)",
+    "transformOrigin":"55.5rem 111.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.015_24",
+    "spriteName":"land_015",
+    "width":"117rem",
+    "height":"223rem",
+    "opacity":"1.0",
+    "transform":"translate(-58.5rem, -111.5rem) translate3d(1063.5rem, -608.9rem, -1769.7rem) rotateX(86.2deg) rotateZ(74.1deg) rotateY(60.2deg) scale(2.857, 2.857)",
+    "transformOrigin":"58.5rem 111.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.016_25",
+    "spriteName":"land_016",
+    "width":"124rem",
+    "height":"225rem",
+    "opacity":"1.0",
+    "transform":"translate(-62.0rem, -112.5rem) translate3d(2269.9rem, -638.1rem, -2115.7rem) rotateX(86.2deg) rotateZ(74.1deg) rotateY(60.2deg) scale(2.857, 2.857)",
+    "transformOrigin":"62.0rem 112.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.017_26",
+    "spriteName":"land_017",
+    "width":"89rem",
+    "height":"192rem",
+    "opacity":"1.0",
+    "transform":"translate(-44.5rem, -96.0rem) translate3d(-1350.2rem, -547.9rem, -1075.9rem) rotateX(84.7deg) rotateZ(73.9deg) rotateY(58.7deg) scale(3.333, 3.333)",
+    "transformOrigin":"44.5rem 96.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.019_27",
+    "spriteName":"land_019",
+    "width":"176rem",
+    "height":"222rem",
+    "opacity":"1.0",
+    "transform":"translate(-88.0rem, -111.0rem) translate3d(514.8rem, -230.5rem, -1425.8rem) rotateX(86.2deg) rotateZ(74.1deg) rotateY(60.2deg) scale(2.857, 2.857)",
+    "transformOrigin":"88.0rem 111.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.020_28",
+    "spriteName":"land_020",
+    "width":"156rem",
+    "height":"190rem",
+    "opacity":"1.0",
+    "transform":"translate(-78.0rem, -95.0rem) translate3d(1718.5rem, -244.9rem, -1763.6rem) rotateX(87.8deg) rotateZ(74.4deg) rotateY(61.7deg) scale(3.333, 3.333)",
+    "transformOrigin":"78.0rem 95.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.021_29",
+    "spriteName":"land_021",
+    "width":"169rem",
+    "height":"223rem",
+    "opacity":"1.0",
+    "transform":"translate(-84.5rem, -111.5rem) translate3d(-689.8rem, -218.2rem, -1088.8rem) rotateX(86.2deg) rotateZ(74.1deg) rotateY(60.2deg) scale(2.857, 2.857)",
+    "transformOrigin":"84.5rem 111.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.024_30",
+    "spriteName":"land_024",
+    "width":"132rem",
+    "height":"227rem",
+    "opacity":"1.0",
+    "transform":"translate(-66.0rem, -113.5rem) translate3d(1624.4rem, -935.8rem, -2090.6rem) rotateX(83.2deg) rotateZ(73.6deg) rotateY(57.2deg) scale(2.857, 2.857)",
+    "transformOrigin":"66.0rem 113.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.025_31",
+    "spriteName":"land_025",
+    "width":"120rem",
+    "height":"224rem",
+    "opacity":"1.0",
+    "transform":"translate(-60.0rem, -112.0rem) translate3d(1666.7rem, -623.5rem, -1942.7rem) rotateX(86.2deg) rotateZ(74.1deg) rotateY(60.2deg) scale(2.857, 2.857)",
+    "transformOrigin":"60.0rem 112.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.026_32",
+    "spriteName":"land_026",
+    "width":"121rem",
+    "height":"224rem",
+    "opacity":"1.0",
+    "transform":"translate(-60.5rem, -112.0rem) translate3d(-793.4rem, -845.6rem, -1380.8rem) rotateX(83.2deg) rotateZ(73.6deg) rotateY(57.2deg) scale(2.857, 2.857)",
+    "transformOrigin":"60.5rem 112.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.027_33",
+    "spriteName":"land_027",
+    "width":"107rem",
+    "height":"223rem",
+    "opacity":"1.0",
+    "transform":"translate(-53.5rem, -111.5rem) translate3d(-747.0rem, -562.5rem, -1249.0rem) rotateX(84.7deg) rotateZ(73.9deg) rotateY(58.7deg) scale(2.857, 2.857)",
+    "transformOrigin":"53.5rem 111.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.068_34",
+    "spriteName":"land_068",
+    "width":"34rem",
+    "height":"243rem",
+    "opacity":"1.0",
+    "transform":"translate(-17.0rem, -121.5rem) translate3d(-400.2rem, -434.6rem, -1263.8rem) rotateX(84.7deg) rotateZ(73.9deg) rotateY(58.7deg) scale(2.857, 2.857)",
+    "transformOrigin":"17.0rem 121.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.064_35",
+    "spriteName":"land_064",
+    "width":"162rem",
+    "height":"365rem",
+    "opacity":"1.0",
+    "transform":"translate(-81.0rem, -182.5rem) translate3d(-434.7rem, -214.1rem, -859.8rem) rotateX(139.1deg) rotateZ(72.4deg) rotateY(83.0deg) scale(2.0, 2.0)",
+    "transformOrigin":"81.0rem 182.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.059_36",
+    "spriteName":"land_059",
+    "width":"208rem",
+    "height":"164rem",
+    "opacity":"1.0",
+    "transform":"translate(-104.0rem, -82.0rem) translate3d(51.7rem, 5.2rem, -591.4rem) rotateX(69.7deg) rotateZ(3.2deg) rotateY(0.9deg) scale(2.5, 2.5)",
+    "transformOrigin":"104.0rem 82.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.058_37",
+    "spriteName":"land_058",
+    "width":"233rem",
+    "height":"204rem",
+    "opacity":"1.0",
+    "transform":"translate(-116.5rem, -102.0rem) translate3d(585.1rem, 111.6rem, -144.7rem) rotateX(78.8deg) rotateZ(-0.4deg) rotateY(-4.1deg) scale(2.5, 2.5)",
+    "transformOrigin":"116.5rem 102.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.057_38",
+    "spriteName":"land_057",
+    "width":"256rem",
+    "height":"316rem",
+    "opacity":"1.0",
+    "transform":"translate(-128.0rem, -158.0rem) translate3d(-496.6rem, 55.9rem, -130.1rem) rotateX(147.0deg) rotateZ(75.8deg) rotateY(68.9deg) scale(2.0, 2.0)",
+    "transformOrigin":"128.0rem 158.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.055_39",
+    "spriteName":"land_055",
+    "width":"280rem",
+    "height":"267rem",
+    "opacity":"1.0",
+    "transform":"translate(-140.0rem, -133.5rem) translate3d(28.4rem, 233.7rem, 333.8rem) rotateX(75.8deg) rotateZ(0.2deg) rotateY(1.4deg) scale(2.0, 2.0)",
+    "transformOrigin":"140.0rem 133.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.056_40",
+    "spriteName":"land_056",
+    "width":"150rem",
+    "height":"280rem",
+    "opacity":"1.0",
+    "transform":"translate(-75.0rem, -140.0rem) translate3d(31.6rem, 374.0rem, 700.9rem) rotateX(94.4deg) rotateZ(87.9deg) rotateY(38.5deg) scale(2.0, 2.0)",
+    "transformOrigin":"75.0rem 140.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.043_41",
+    "spriteName":"land_043",
+    "width":"255rem",
+    "height":"187rem",
+    "opacity":"1.0",
+    "transform":"translate(-127.5rem, -93.5rem) translate3d(1809.3rem, 36.3rem, -581.8rem) rotateX(69.6deg) rotateZ(5.2deg) rotateY(3.7deg) scale(2.5, 2.5)",
+    "transformOrigin":"127.5rem 93.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.054_42",
+    "spriteName":"land_054",
+    "width":"216rem",
+    "height":"281rem",
+    "opacity":"1.0",
+    "transform":"translate(-108.0rem, -140.5rem) translate3d(-1042.7rem, 59.2rem, 381.6rem) rotateX(154.9deg) rotateZ(80.2deg) rotateY(80.0deg) scale(2.0, 2.0)",
+    "transformOrigin":"108.0rem 140.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.037_43",
+    "spriteName":"land_037",
+    "width":"188rem",
+    "height":"313rem",
+    "opacity":"1.0",
+    "transform":"translate(-94.0rem, -156.5rem) translate3d(-1066.8rem, -328.3rem, -711.4rem) rotateX(122.5deg) rotateZ(75.3deg) rotateY(66.9deg) scale(2.0, 2.0)",
+    "transformOrigin":"94.0rem 156.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.042_44",
+    "spriteName":"land_042",
+    "width":"267rem",
+    "height":"206rem",
+    "opacity":"1.0",
+    "transform":"translate(-133.5rem, -103.0rem) translate3d(1139.9rem, 116.0rem, -141.8rem) rotateX(77.8deg) rotateZ(1.4deg) rotateY(4.0deg) scale(2.5, 2.5)",
+    "transformOrigin":"133.5rem 103.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.047_45",
+    "spriteName":"land_047",
+    "width":"243rem",
+    "height":"134rem",
+    "opacity":"1.0",
+    "transform":"translate(-121.5rem, -67.0rem) translate3d(523.7rem, 353.9rem, 683.2rem) rotateX(56.3deg) rotateZ(-1.0deg) rotateY(-3.2deg) scale(2.0, 2.0)",
+    "transformOrigin":"121.5rem 67.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.053_46",
+    "spriteName":"land_053",
+    "width":"207rem",
+    "height":"221rem",
+    "opacity":"1.0",
+    "transform":"translate(-103.5rem, -110.5rem) translate3d(22.0rem, 493.0rem, 1042.5rem) rotateX(44.4deg) rotateZ(88.7deg) rotateY(-34.4deg) scale(2.5, 2.5)",
+    "transformOrigin":"103.5rem 110.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.039_47",
+    "spriteName":"land_039",
+    "width":"182rem",
+    "height":"286rem",
+    "opacity":"1.0",
+    "transform":"translate(-91.0rem, -143.0rem) translate3d(1370.5rem, 498.3rem, 1062.7rem) rotateX(79.1deg) rotateZ(12.6deg) rotateY(6.5deg) scale(2.0, 2.0)",
+    "transformOrigin":"91.0rem 143.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.052_48",
+    "spriteName":"land_052",
+    "width":"220rem",
+    "height":"216rem",
+    "opacity":"1.0",
+    "transform":"translate(-110.0rem, -108.0rem) translate3d(-493.8rem, 463.5rem, 1113.3rem) rotateX(160.6deg) rotateZ(79.5deg) rotateY(82.1deg) scale(2.5, 2.5)",
+    "transformOrigin":"110.0rem 108.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.060_49",
+    "spriteName":"land_060",
+    "width":"385rem",
+    "height":"439rem",
+    "opacity":"1.0",
+    "transform":"translate(-192.5rem, -219.5rem) translate3d(522.9rem, 478.5rem, 1056.4rem) rotateX(78.8deg) rotateZ(0.2deg) rotateY(-3.4deg) scale(1.25, 1.25)",
+    "transformOrigin":"192.5rem 219.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.063_50",
+    "spriteName":"land_063",
+    "width":"182rem",
+    "height":"487rem",
+    "opacity":"1.0",
+    "transform":"translate(-91.0rem, -243.5rem) translate3d(584.8rem, -126.4rem, -865.2rem) rotateX(-6.2deg) rotateZ(86.0deg) rotateY(-69.7deg) scale(1.25, 1.25)",
+    "transformOrigin":"91.0rem 243.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.065_51",
+    "spriteName":"land_065",
+    "width":"514rem",
+    "height":"333rem",
+    "opacity":"1.0",
+    "transform":"translate(-257.0rem, -166.5rem) translate3d(1193.9rem, -5.3rem, -576.9rem) rotateX(69.3deg) rotateZ(2.2deg) rotateY(3.8deg) scale(1.25, 1.25)",
+    "transformOrigin":"257.0rem 166.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.066_52",
+    "spriteName":"land_066",
+    "width":"475rem",
+    "height":"414rem",
+    "opacity":"1.0",
+    "transform":"translate(-237.5rem, -207.0rem) translate3d(1684.8rem, 160.7rem, -126.1rem) rotateX(78.0deg) rotateZ(5.0deg) rotateY(4.5deg) scale(1.25, 1.25)",
+    "transformOrigin":"237.5rem 207.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.045_53",
+    "spriteName":"land_045",
+    "width":"166rem",
+    "height":"561rem",
+    "opacity":"1.0",
+    "transform":"translate(-83.0rem, -280.5rem) translate3d(1863.7rem, -74.3rem, -857.0rem) rotateX(151.5deg) rotateZ(86.3deg) rotateY(87.9deg) scale(1.25, 1.25)",
+    "transformOrigin":"83.0rem 280.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.040_54",
+    "spriteName":"land_040",
+    "width":"382rem",
+    "height":"190rem",
+    "opacity":"1.0",
+    "transform":"translate(-191.0rem, -95.0rem) translate3d(60.2rem, -115.9rem, -881.3rem) rotateX(63.3deg) rotateZ(3.6deg) rotateY(0.5deg) scale(1.25, 1.25)",
+    "transformOrigin":"191.0rem 95.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.031_55",
+    "spriteName":"land_031",
+    "width":"430rem",
+    "height":"411rem",
+    "opacity":"1.0",
+    "transform":"translate(-215.0rem, -205.5rem) translate3d(41.0rem, 120.7rem, -169.5rem) rotateX(78.9deg) rotateZ(0.1deg) rotateY(1.4deg) scale(1.25, 1.25)",
+    "transformOrigin":"215.0rem 205.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.032_56",
+    "spriteName":"land_032",
+    "width":"407rem",
+    "height":"427rem",
+    "opacity":"1.0",
+    "transform":"translate(-203.5rem, -213.5rem) translate3d(545.8rem, 225.6rem, 345.5rem) rotateX(75.7deg) rotateZ(2.0deg) rotateY(-4.2deg) scale(1.25, 1.25)",
+    "transformOrigin":"203.5rem 213.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.033_57",
+    "spriteName":"land_033",
+    "width":"398rem",
+    "height":"536rem",
+    "opacity":"1.0",
+    "transform":"translate(-199.0rem, -268.0rem) translate3d(-468.3rem, -46.8rem, -497.4rem) rotateX(135.3deg) rotateZ(72.3deg) rotateY(68.0deg) scale(1.25, 1.25)",
+    "transformOrigin":"199.0rem 268.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.041_58",
+    "spriteName":"land_041",
+    "width":"331rem",
+    "height":"487rem",
+    "opacity":"1.0",
+    "transform":"translate(-165.5rem, -243.5rem) translate3d(591.6rem, -8.4rem, -580.2rem) rotateX(-3.3deg) rotateZ(85.9deg) rotateY(-72.8deg) scale(1.25, 1.25)",
+    "transformOrigin":"165.5rem 243.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.046_59",
+    "spriteName":"land_046",
+    "width":"378rem",
+    "height":"487rem",
+    "opacity":"1.0",
+    "transform":"translate(-189.0rem, -243.5rem) translate3d(1553.0rem, 275.0rem, 384.5rem) rotateX(75.8deg) rotateZ(10.0deg) rotateY(4.3deg) scale(1.25, 1.25)",
+    "transformOrigin":"189.0rem 243.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.051_60",
+    "spriteName":"land_051",
+    "width":"388rem",
+    "height":"297rem",
+    "opacity":"1.0",
+    "transform":"translate(-194.0rem, -148.5rem) translate3d(-1530.3rem, -38.2rem, 399.1rem) rotateX(76.1deg) rotateZ(3.7deg) rotateY(13.6deg) scale(1.25, 1.25)",
+    "transformOrigin":"194.0rem 148.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.018_61",
+    "spriteName":"land_018",
+    "width":"446rem",
+    "height":"280rem",
+    "opacity":"1.0",
+    "transform":"translate(-223.0rem, -140.0rem) translate3d(-1574.7rem, -129.0rem, 55.3rem) rotateX(79.5deg) rotateZ(2.8deg) rotateY(13.8deg) scale(1.25, 1.25)",
+    "transformOrigin":"223.0rem 140.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.023_62",
+    "spriteName":"land_023",
+    "width":"299rem",
+    "height":"489rem",
+    "opacity":"1.0",
+    "transform":"translate(-149.5rem, -244.5rem) translate3d(-1036.4rem, -26.1rem, 9.9rem) rotateX(140.2deg) rotateZ(79.3deg) rotateY(61.8deg) scale(1.25, 1.25)",
+    "transformOrigin":"149.5rem 244.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.001_63",
+    "spriteName":"land_001",
+    "width":"608rem",
+    "height":"173rem",
+    "opacity":"1.0",
+    "transform":"translate(-304.0rem, -86.5rem) translate3d(-1321.2rem, 314.1rem, 1173.1rem) rotateX(107.9deg) rotateZ(66.6deg) rotateY(31.0deg) scale(1.25, 1.25)",
+    "transformOrigin":"304.0rem 86.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.067_64",
+    "spriteName":"land_067",
+    "width":"470rem",
+    "height":"241rem",
+    "opacity":"1.0",
+    "transform":"translate(-235.0rem, -120.5rem) translate3d(1014.2rem, 348.7rem, 688.6rem) rotateX(56.3deg) rotateZ(1.4deg) rotateY(1.3deg) scale(1.111, 1.111)",
+    "transformOrigin":"235.0rem 120.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.050_65",
+    "spriteName":"land_050",
+    "width":"539rem",
+    "height":"343rem",
+    "opacity":"1.0",
+    "transform":"translate(-269.5rem, -171.5rem) translate3d(-1034.8rem, 214.6rem, 725.9rem) rotateX(56.9deg) rotateZ(4.6deg) rotateY(8.7deg) scale(1.111, 1.111)",
+    "transformOrigin":"269.5rem 171.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.036_66",
+    "spriteName":"land_036",
+    "width":"336rem",
+    "height":"627rem",
+    "opacity":"1.0",
+    "transform":"translate(-168.0rem, -313.5rem) translate3d(-1682.6rem, -422.4rem, -618.2rem) rotateX(152.5deg) rotateZ(79.5deg) rotateY(96.5deg) scale(1.111, 1.111)",
+    "transformOrigin":"168.0rem 313.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.003_67",
+    "spriteName":"land_003",
+    "width":"291rem",
+    "height":"379rem",
+    "opacity":"1.0",
+    "transform":"translate(-145.5rem, -189.5rem) translate3d(-918.9rem, 496.7rem, 1588.5rem) rotateX(120.4deg) rotateZ(73.9deg) rotateY(49.7deg) scale(1.111, 1.111)",
+    "transformOrigin":"145.5rem 189.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.008_68",
+    "spriteName":"land_008",
+    "width":"247rem",
+    "height":"495rem",
+    "opacity":"1.0",
+    "transform":"translate(-123.5rem, -247.5rem) translate3d(-486.6rem, 551.6rem, 1465.2rem) rotateX(123.1deg) rotateZ(75.3deg) rotateY(52.2deg) scale(1.111, 1.111)",
+    "transformOrigin":"123.5rem 247.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.022_69",
+    "spriteName":"land_022",
+    "width":"497rem",
+    "height":"183rem",
+    "opacity":"1.0",
+    "transform":"translate(-248.5rem, -91.5rem) translate3d(26.1rem, 571.2rem, 1378.6rem) rotateX(71.9deg) rotateZ(0.4deg) rotateY(-0.8deg) scale(1.111, 1.111)",
+    "transformOrigin":"248.5rem 91.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.061_70",
+    "spriteName":"land_061",
+    "width":"432rem",
+    "height":"194rem",
+    "opacity":"1.0",
+    "transform":"translate(-216.0rem, -97.0rem) translate3d(527.3rem, 559.6rem, 1404.0rem) rotateX(71.7deg) rotateZ(3.9deg) rotateY(-3.8deg) scale(1.111, 1.111)",
+    "transformOrigin":"216.0rem 97.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.049_71",
+    "spriteName":"land_049",
+    "width":"363rem",
+    "height":"214rem",
+    "opacity":"1.0",
+    "transform":"translate(-181.5rem, -107.0rem) translate3d(1457.8rem, 392.0rem, 721.4rem) rotateX(56.4deg) rotateZ(6.6deg) rotateY(3.5deg) scale(1.111, 1.111)",
+    "transformOrigin":"181.5rem 107.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.044_72",
+    "spriteName":"land_044",
+    "width":"603rem",
+    "height":"186rem",
+    "opacity":"1.0",
+    "transform":"translate(-301.5rem, -93.0rem) translate3d(1207.4rem, -119.2rem, -853.0rem) rotateX(63.8deg) rotateZ(2.8deg) rotateY(3.6deg) scale(1.111, 1.111)",
+    "transformOrigin":"301.5rem 93.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.035_73",
+    "spriteName":"land_035",
+    "width":"661rem",
+    "height":"405rem",
+    "opacity":"1.0",
+    "transform":"translate(-330.5rem, -202.5rem) translate3d(-1632.3rem, -256.5rem, -305.5rem) rotateX(70.0deg) rotateZ(8.2deg) rotateY(12.5deg) scale(1.111, 1.111)",
+    "transformOrigin":"330.5rem 202.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.030_74",
+    "spriteName":"land_030",
+    "width":"517rem",
+    "height":"482rem",
+    "opacity":"1.0",
+    "transform":"translate(-258.5rem, -241.0rem) translate3d(-509.8rem, 161.0rem, 340.7rem) rotateX(75.8deg) rotateZ(2.2deg) rotateY(13.5deg) scale(1.111, 1.111)",
+    "transformOrigin":"258.5rem 241.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.006_75",
+    "spriteName":"land_006",
+    "width":"594rem",
+    "height":"528rem",
+    "opacity":"1.0",
+    "transform":"translate(-297.0rem, -264.0rem) translate3d(-1036.2rem, 369.9rem, 1165.3rem) rotateX(161.2deg) rotateZ(79.1deg) rotateY(82.6deg) scale(1.111, 1.111)",
+    "transformOrigin":"297.0rem 264.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.029_76",
+    "spriteName":"land_029",
+    "width":"345rem",
+    "height":"494rem",
+    "opacity":"1.0",
+    "transform":"translate(-172.5rem, -247.0rem) translate3d(-500.8rem, 306.4rem, 698.8rem) rotateX(153.0deg) rotateZ(79.2deg) rotateY(96.7deg) scale(1.111, 1.111)",
+    "transformOrigin":"172.5rem 247.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.062_77",
+    "spriteName":"land_062",
+    "width":"399rem",
+    "height":"441rem",
+    "opacity":"1.0",
+    "transform":"translate(-199.5rem, -220.5rem) translate3d(1002.6rem, 472.1rem, 1060.3rem) rotateX(78.8deg) rotateZ(0.7deg) rotateY(1.6deg) scale(1.25, 1.25)",
+    "transformOrigin":"199.5rem 220.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.048_78",
+    "spriteName":"land_048",
+    "width":"459rem",
+    "height":"453rem",
+    "opacity":"1.0",
+    "transform":"translate(-229.5rem, -226.5rem) translate3d(1055.9rem, 226.3rem, 340.0rem) rotateX(75.6deg) rotateZ(7.5deg) rotateY(4.0deg) scale(1.25, 1.25)",
+    "transformOrigin":"229.5rem 226.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.034_79",
+    "spriteName":"land_034",
+    "width":"173rem",
+    "height":"322rem",
+    "opacity":"1.0",
+    "transform":"translate(-86.5rem, -161.0rem) translate3d(946.2rem, 552.8rem, 1410.9rem) rotateX(103.8deg) rotateZ(86.2deg) rotateY(32.0deg) scale(1.25, 1.25)",
+    "transformOrigin":"86.5rem 161.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.028_80",
+    "spriteName":"land_028",
+    "width":"397rem",
+    "height":"513rem",
+    "opacity":"1.0",
+    "transform":"translate(-198.5rem, -256.5rem) translate3d(-1043.2rem, -148.8rem, -368.4rem) rotateX(119.6deg) rotateZ(75.7deg) rotateY(52.4deg) scale(1.25, 1.25)",
+    "transformOrigin":"198.5rem 256.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.038_81",
+    "spriteName":"land_038",
+    "width":"272rem",
+    "height":"176rem",
+    "opacity":"1.0",
+    "transform":"translate(-136.0rem, -88.0rem) translate3d(1267.6rem, 572.0rem, 1397.5rem) rotateX(71.4deg) rotateZ(1.5deg) rotateY(6.3deg) scale(1.25, 1.25)",
+    "transformOrigin":"136.0rem 88.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land.004_82",
+    "spriteName":"land_004",
+    "width":"288rem",
+    "height":"314rem",
+    "opacity":"1.0",
+    "transform":"translate(-144.0rem, -157.0rem) translate3d(-1489.8rem, 113.8rem, 713.0rem) rotateX(56.7deg) rotateZ(3.3deg) rotateY(11.0deg) scale(1.25, 1.25)",
+    "transformOrigin":"144.0rem 157.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"land_83",
+    "spriteName":"land",
+    "width":"273rem",
+    "height":"139rem",
+    "opacity":"1.0",
+    "transform":"translate(-136.5rem, -69.5rem) translate3d(-1186.6rem, 454.8rem, 1648.0rem) rotateX(117.7deg) rotateZ(72.7deg) rotateY(47.1deg) scale(1.25, 1.25)",
+    "transformOrigin":"136.5rem 69.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"tank3_rif_84",
+    "spriteName":"tank3_rif",
+    "width":"476rem",
+    "height":"933rem",
+    "opacity":"1.0",
+    "transform":"translate(-238.0rem, -466.5rem) translate3d(-86.1rem, -209.7rem, -879.2rem) rotateX(84.6deg) rotateZ(77.0deg) rotateY(40.2deg) scale(1.0, 1.0)",
+    "transformOrigin":"238.0rem 466.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t3_fx2_85",
+    "spriteName":"t3_fx2",
+    "width":"268rem",
+    "height":"296rem",
+    "opacity":"1.0",
+    "transform":"translate(-134.0rem, -148.0rem) translate3d(-184.7rem, -548.2rem, -1054.1rem) rotateX(-0.0deg) rotateZ(0.0deg) rotateY(-0.0deg) scale(2.5, 2.5)",
+    "transformOrigin":"134.0rem 148.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t3_fx1_86",
+    "spriteName":"t3_fx1",
+    "width":"194rem",
+    "height":"104rem",
+    "opacity":"1.0",
+    "transform":"translate(-97.0rem, -52.0rem) translate3d(203.7rem, -337.3rem, -984.2rem) rotateX(-0.0deg) rotateZ(0.0deg) rotateY(-0.0deg) scale(2.5, 2.5)",
+    "transformOrigin":"97.0rem 52.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"tank3_87",
+    "spriteName":"tank3",
+    "width":"260rem",
+    "height":"587rem",
+    "opacity":"1.0",
+    "transform":"translate(-130.0rem, -293.5rem) translate3d(-93.8rem, -300.7rem, -887.9rem) rotateX(90.6deg) rotateZ(83.9deg) rotateY(90.6deg) scale(1.0, 1.0)",
+    "transformOrigin":"130.0rem 293.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"trees_88",
+    "spriteName":"trees",
+    "width":"437rem",
+    "height":"331rem",
+    "opacity":"1.0",
+    "transform":"translate(-218.5rem, -165.5rem) translate3d(-1736.3rem, -611.2rem, -339.9rem) rotateX(89.1deg) rotateZ(30.7deg) rotateY(89.5deg) scale(1.538, 1.538)",
+    "transformOrigin":"218.5rem 165.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"trees.003_89",
+    "spriteName":"trees_003",
+    "width":"457rem",
+    "height":"669rem",
+    "opacity":"1.0",
+    "transform":"translate(-228.5rem, -334.5rem) translate3d(-1356.9rem, -642.6rem, -702.3rem) rotateX(87.6deg) rotateZ(44.2deg) rotateY(88.3deg) scale(1.538, 1.538)",
+    "transformOrigin":"228.5rem 334.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t2_hull_90",
+    "spriteName":"t2_hull",
+    "width":"198rem",
+    "height":"145rem",
+    "opacity":"1.0",
+    "transform":"translate(-99.0rem, -72.5rem) translate3d(-710.5rem, -143.9rem, -423.8rem) rotateX(-1.0deg) rotateZ(0.8deg) rotateY(-58.2deg) scale(1.0, 1.0)",
+    "transformOrigin":"99.0rem 72.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t2_hull.001_91",
+    "spriteName":"t2_hull_001",
+    "width":"618rem",
+    "height":"144rem",
+    "opacity":"1.0",
+    "transform":"translate(-309.0rem, -72.0rem) translate3d(-385.9rem, -63.1rem, -341.7rem) rotateX(-0.0deg) rotateZ(15.9deg) rotateY(-0.1deg) scale(1.0, 1.0)",
+    "transformOrigin":"309.0rem 72.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t2_hull.002_92",
+    "spriteName":"t2_hull_002",
+    "width":"101rem",
+    "height":"304rem",
+    "opacity":"1.0",
+    "transform":"translate(-50.5rem, -152.0rem) translate3d(-733.9rem, -248.2rem, -476.1rem) rotateX(56.5deg) rotateZ(-20.4deg) rotateY(-61.7deg) scale(1.0, 1.0)",
+    "transformOrigin":"50.5rem 152.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t2_hull.003_93",
+    "spriteName":"t2_hull_003",
+    "width":"730rem",
+    "height":"277rem",
+    "opacity":"1.0",
+    "transform":"translate(-365.0rem, -138.5rem) translate3d(-434.6rem, -208.6rem, -459.8rem) rotateX(64.2deg) rotateZ(6.8deg) rotateY(14.5deg) scale(1.0, 1.0)",
+    "transformOrigin":"365.0rem 138.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t2_tower_94",
+    "spriteName":"t2_tower",
+    "width":"911rem",
+    "height":"103rem",
+    "opacity":"1.0",
+    "transform":"translate(-455.5rem, -51.5rem) translate3d(-668.0rem, -303.4rem, -400.2rem) rotateX(0.0deg) rotateZ(15.3deg) rotateY(-0.2deg) scale(1.0, 1.0)",
+    "transformOrigin":"455.5rem 51.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t2_tower.001_95",
+    "spriteName":"t2_tower_001",
+    "width":"892rem",
+    "height":"134rem",
+    "opacity":"1.0",
+    "transform":"translate(-446.0rem, -67.0rem) translate3d(-666.1rem, -373.0rem, -451.2rem) rotateX(66.1deg) rotateZ(5.4deg) rotateY(13.7deg) scale(1.0, 1.0)",
+    "transformOrigin":"446.0rem 67.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t2_att1_96",
+    "spriteName":"t2_att1",
+    "width":"111rem",
+    "height":"111rem",
+    "opacity":"1.0",
+    "transform":"translate(-55.5rem, -55.5rem) translate3d(-407.3rem, -345.9rem, -420.5rem) rotateX(-0.0deg) rotateZ(0.0deg) rotateY(-0.0deg) scale(1.0, 1.0)",
+    "transformOrigin":"55.5rem 55.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t2_att2_97",
+    "spriteName":"t2_att2",
+    "width":"112rem",
+    "height":"112rem",
+    "opacity":"1.0",
+    "transform":"translate(-56.0rem, -56.0rem) translate3d(-511.6rem, -358.1rem, -416.5rem) rotateX(-0.0deg) rotateZ(-0.0deg) rotateY(0.0deg) scale(1.0, 1.0)",
+    "transformOrigin":"56.0rem 56.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t2_fx_98",
+    "spriteName":"t2_fx",
+    "width":"689rem",
+    "height":"251rem",
+    "opacity":"1.0",
+    "transform":"translate(-344.5rem, -125.5rem) translate3d(-384.7rem, -66.2rem, -234.7rem) rotateX(-0.0deg) rotateZ(0.0deg) rotateY(-23.0deg) scale(1.0, 1.0)",
+    "transformOrigin":"344.5rem 125.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"trees.001_99",
+    "spriteName":"trees_001",
+    "width":"184rem",
+    "height":"648rem",
+    "opacity":"1.0",
+    "transform":"translate(-92.0rem, -324.0rem) translate3d(1814.6rem, -338.1rem, -211.2rem) rotateX(-0.0deg) rotateZ(-0.0deg) rotateY(0.0deg) scale(1.538, 1.538)",
+    "transformOrigin":"92.0rem 324.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"trees.005_100",
+    "spriteName":"trees_005",
+    "width":"217rem",
+    "height":"648rem",
+    "opacity":"1.0",
+    "transform":"translate(-108.5rem, -324.0rem) translate3d(1188.8rem, -338.1rem, -211.2rem) rotateX(-0.0deg) rotateZ(0.0deg) rotateY(-0.0deg) scale(1.538, 1.538)",
+    "transformOrigin":"108.5rem 324.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"trees.006_101",
+    "spriteName":"trees_006",
+    "width":"217rem",
+    "height":"648rem",
+    "opacity":"1.0",
+    "transform":"translate(-108.5rem, -324.0rem) translate3d(1514.2rem, -338.1rem, -211.2rem) rotateX(-0.0deg) rotateZ(0.0deg) rotateY(-0.0deg) scale(1.538, 1.538)",
+    "transformOrigin":"108.5rem 324.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"snow_all_102",
+    "spriteName":"snow_all",
+    "width":"728rem",
+    "height":"965rem",
+    "opacity":"1.0",
+    "transform":"translate(-364.0rem, -482.5rem) translate3d(-899.5rem, -368.0rem, 479.4rem) rotateX(0.0deg) rotateZ(33.5deg) rotateY(0.0deg) scale(1.25, 1.25)",
+    "transformOrigin":"364.0rem 482.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"snow_all.006_103",
+    "spriteName":"snow_all",
+    "width":"718rem",
+    "height":"951rem",
+    "opacity":"1.0",
+    "transform":"translate(-359.0rem, -475.5rem) translate3d(278.2rem, -794.8rem, 71.8rem) rotateX(0.0deg) rotateZ(33.5deg) rotateY(0.0deg) scale(1.25, 1.25)",
+    "transformOrigin":"359.0rem 475.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"snow_all.005_104",
+    "spriteName":"snow_all",
+    "width":"515rem",
+    "height":"682rem",
+    "opacity":"1.0",
+    "transform":"translate(-257.5rem, -341.0rem) translate3d(-842.7rem, -762.0rem, 160.7rem) rotateX(0.0deg) rotateZ(33.5deg) rotateY(0.0deg) scale(1.25, 1.25)",
+    "transformOrigin":"257.5rem 341.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"snow_all.004_105",
+    "spriteName":"snow_all",
+    "width":"677rem",
+    "height":"896rem",
+    "opacity":"1.0",
+    "transform":"translate(-338.5rem, -448.0rem) translate3d(1207.1rem, -615.1rem, 230.1rem) rotateX(0.0deg) rotateZ(33.5deg) rotateY(0.0deg) scale(1.25, 1.25)",
+    "transformOrigin":"338.5rem 448.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"snow_all.003_106",
+    "spriteName":"snow_all",
+    "width":"735rem",
+    "height":"973rem",
+    "opacity":"1.0",
+    "transform":"translate(-367.5rem, -486.5rem) translate3d(-380.7rem, -384.0rem, 1123.8rem) rotateX(0.0deg) rotateZ(33.5deg) rotateY(0.0deg) scale(1.25, 1.25)",
+    "transformOrigin":"367.5rem 486.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"snow_all.002_107",
+    "spriteName":"snow_all",
+    "width":"784rem",
+    "height":"1038rem",
+    "opacity":"1.0",
+    "transform":"translate(-392.0rem, -519.0rem) translate3d(1441.1rem, -622.8rem, -712.3rem) rotateX(0.0deg) rotateZ(33.5deg) rotateY(0.0deg) scale(1.25, 1.25)",
+    "transformOrigin":"392.0rem 519.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"snow_all.001_108",
+    "spriteName":"snow_all",
+    "width":"518rem",
+    "height":"685rem",
+    "opacity":"1.0",
+    "transform":"translate(-259.0rem, -342.5rem) translate3d(888.6rem, -834.0rem, -396.0rem) rotateX(0.0deg) rotateZ(33.5deg) rotateY(0.0deg) scale(1.25, 1.25)",
+    "transformOrigin":"259.0rem 342.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_part_4.001_109",
+    "spriteName":"t1_part_4_001",
+    "width":"182rem",
+    "height":"216rem",
+    "opacity":"1.0",
+    "transform":"translate(-91.0rem, -108.0rem) translate3d(628.5rem, -353.8rem, 73.4rem) rotateX(89.6deg) rotateZ(62.2deg) rotateY(89.5deg) scale(1.0, 1.0)",
+    "transformOrigin":"91.0rem 108.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_part_4_110",
+    "spriteName":"t1_part_4",
+    "width":"171rem",
+    "height":"171rem",
+    "opacity":"1.0",
+    "transform":"translate(-85.5rem, -85.5rem) translate3d(454.6rem, -357.1rem, 152.5rem) rotateX(85.1deg) rotateZ(59.8deg) rotateY(84.6deg) scale(1.0, 1.0)",
+    "transformOrigin":"85.5rem 85.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_part_3_111",
+    "spriteName":"t1_part_3",
+    "width":"282rem",
+    "height":"248rem",
+    "opacity":"1.0",
+    "transform":"translate(-141.0rem, -124.0rem) translate3d(344.1rem, -201.3rem, 78.7rem) rotateX(11.9deg) rotateZ(5.1deg) rotateY(-65.6deg) scale(1.0, 1.0)",
+    "transformOrigin":"141.0rem 124.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_part_3.001_112",
+    "spriteName":"t1_part_3_001",
+    "width":"269rem",
+    "height":"252rem",
+    "opacity":"1.0",
+    "transform":"translate(-134.5rem, -126.0rem) translate3d(507.1rem, -241.0rem, 248.4rem) rotateX(20.7deg) rotateZ(0.9deg) rotateY(-30.2deg) scale(1.0, 1.0)",
+    "transformOrigin":"134.5rem 126.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_part_3.002_113",
+    "spriteName":"t1_part_3_002",
+    "width":"38rem",
+    "height":"106rem",
+    "opacity":"1.0",
+    "transform":"translate(-19.0rem, -53.0rem) translate3d(500.0rem, -398.8rem, 184.4rem) rotateX(18.0deg) rotateZ(2.4deg) rotateY(-30.4deg) scale(1.0, 1.0)",
+    "transformOrigin":"19.0rem 53.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_part_3.003_114",
+    "spriteName":"t1_part_3_003",
+    "width":"258rem",
+    "height":"189rem",
+    "opacity":"1.0",
+    "transform":"translate(-129.0rem, -94.5rem) translate3d(677.7rem, -261.2rem, 264.6rem) rotateX(88.9deg) rotateZ(62.3deg) rotateY(63.1deg) scale(1.0, 1.0)",
+    "transformOrigin":"129.0rem 94.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_part_3.004_115",
+    "spriteName":"t1_part_3_004",
+    "width":"56rem",
+    "height":"105rem",
+    "opacity":"1.0",
+    "transform":"translate(-28.0rem, -52.5rem) translate3d(570.3rem, -408.2rem, 224.2rem) rotateX(19.1deg) rotateZ(1.3deg) rotateY(-30.3deg) scale(1.0, 1.0)",
+    "transformOrigin":"28.0rem 52.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_part_3.005_116",
+    "spriteName":"t1_part_3_005",
+    "width":"282rem",
+    "height":"273rem",
+    "opacity":"1.0",
+    "transform":"translate(-141.0rem, -136.5rem) translate3d(840.4rem, -268.0rem, 128.4rem) rotateX(93.5deg) rotateZ(43.3deg) rotateY(67.7deg) scale(1.0, 1.0)",
+    "transformOrigin":"141.0rem 136.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_snow_d_1.001_117",
+    "spriteName":"t1_snow_d_1_001",
+    "width":"214rem",
+    "height":"248rem",
+    "opacity":"1.0",
+    "transform":"translate(-107.0rem, -124.0rem) translate3d(815.2rem, -348.8rem, 180.9rem) rotateX(-50.8deg) rotateZ(30.2deg) rotateY(-29.3deg) scale(1.0, 1.0)",
+    "transformOrigin":"107.0rem 124.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_part_2_118",
+    "spriteName":"t1_part_2",
+    "width":"741rem",
+    "height":"51rem",
+    "opacity":"1.0",
+    "transform":"translate(-370.5rem, -25.5rem) translate3d(263.0rem, -326.4rem, 491.8rem) rotateX(-61.3deg) rotateZ(51.5deg) rotateY(8.1deg) scale(1.0, 1.0)",
+    "transformOrigin":"370.5rem 25.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_part_2.001_119",
+    "spriteName":"t1_part_2_001",
+    "width":"49rem",
+    "height":"756rem",
+    "opacity":"1.0",
+    "transform":"translate(-24.5rem, -378.0rem) translate3d(289.8rem, -341.1rem, 499.3rem) rotateX(107.4deg) rotateZ(39.1deg) rotateY(132.4deg) scale(1.0, 1.0)",
+    "transformOrigin":"24.5rem 378.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_part_2.002_120",
+    "spriteName":"t1_part_2_002",
+    "width":"70rem",
+    "height":"57rem",
+    "opacity":"1.0",
+    "transform":"translate(-35.0rem, -28.5rem) translate3d(35.0rem, -443.1rem, 754.4rem) rotateX(-28.7deg) rotateZ(44.0deg) rotateY(-59.2deg) scale(1.0, 1.0)",
+    "transformOrigin":"35.0rem 28.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_part_2.003_121",
+    "spriteName":"t1_part_2_003",
+    "width":"94rem",
+    "height":"755rem",
+    "opacity":"1.0",
+    "transform":"translate(-47.0rem, -377.5rem) translate3d(283.0rem, -388.0rem, 478.7rem) rotateX(106.9deg) rotateZ(39.4deg) rotateY(59.7deg) scale(1.0, 1.0)",
+    "transformOrigin":"47.0rem 377.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_snow_d_1_122",
+    "spriteName":"t1_snow_d_1",
+    "width":"589rem",
+    "height":"144rem",
+    "opacity":"1.0",
+    "transform":"translate(-294.5rem, -72.0rem) translate3d(293.8rem, -373.3rem, 564.4rem) rotateX(-67.0deg) rotateZ(51.0deg) rotateY(3.9deg) scale(1.0, 1.0)",
+    "transformOrigin":"294.5rem 72.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_part_1_body_123",
+    "spriteName":"t1_part_1_body",
+    "width":"1035rem",
+    "height":"428rem",
+    "opacity":"1.0",
+    "transform":"translate(-517.5rem, -214.0rem) translate3d(495.9rem, 87.9rem, 367.4rem) rotateX(-31.4deg) rotateZ(-3.1deg) rotateY(-8.2deg) scale(1.0, 1.0)",
+    "transformOrigin":"517.5rem 214.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_part_1_body.001_124",
+    "spriteName":"t1_part_1_body_001",
+    "width":"257rem",
+    "height":"1062rem",
+    "opacity":"1.0",
+    "transform":"translate(-128.5rem, -531.0rem) translate3d(1018.3rem, 164.5rem, 300.8rem) rotateX(120.3deg) rotateZ(59.8deg) rotateY(103.8deg) scale(1.0, 1.0)",
+    "transformOrigin":"128.5rem 531.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_part_1_body.002_125",
+    "spriteName":"t1_part_1_body_002",
+    "width":"657rem",
+    "height":"184rem",
+    "opacity":"1.0",
+    "transform":"translate(-328.5rem, -92.0rem) translate3d(268.9rem, -172.3rem, 339.5rem) rotateX(40.9deg) rotateZ(-1.8deg) rotateY(-20.1deg) scale(1.0, 1.0)",
+    "transformOrigin":"328.5rem 92.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_part_1_body.003_126",
+    "spriteName":"t1_part_1_body_003",
+    "width":"183rem",
+    "height":"1058rem",
+    "opacity":"1.0",
+    "transform":"translate(-91.5rem, -529.0rem) translate3d(1026.8rem, -121.8rem, 198.9rem) rotateX(120.9deg) rotateZ(60.7deg) rotateY(80.1deg) scale(1.0, 1.0)",
+    "transformOrigin":"91.5rem 529.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_part_1_body.004_127",
+    "spriteName":"t1_part_1_body_004",
+    "width":"659rem",
+    "height":"121rem",
+    "opacity":"1.0",
+    "transform":"translate(-329.5rem, -60.5rem) translate3d(279.0rem, -71.7rem, 390.6rem) rotateX(10.8deg) rotateZ(-8.2deg) rotateY(-18.7deg) scale(1.0, 1.0)",
+    "transformOrigin":"329.5rem 60.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_part_1_body.005_128",
+    "spriteName":"t1_part_1_body_005",
+    "width":"139rem",
+    "height":"1081rem",
+    "opacity":"1.0",
+    "transform":"translate(-69.5rem, -540.5rem) translate3d(1034.1rem, -15.2rem, 251.0rem) rotateX(119.4deg) rotateZ(59.9deg) rotateY(107.4deg) scale(1.0, 1.0)",
+    "transformOrigin":"69.5rem 540.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_part_4.002_129",
+    "spriteName":"t1_part_4_002",
+    "width":"93rem",
+    "height":"194rem",
+    "opacity":"1.0",
+    "transform":"translate(-46.5rem, -97.0rem) translate3d(1023.6rem, -82.1rem, 281.8rem) rotateX(-0.3deg) rotateZ(-1.8deg) rotateY(-26.0deg) scale(1.0, 1.0)",
+    "transformOrigin":"46.5rem 97.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_part_4.003_130",
+    "spriteName":"t1_part_4_003",
+    "width":"204rem",
+    "height":"136rem",
+    "opacity":"1.0",
+    "transform":"translate(-102.0rem, -68.0rem) translate3d(1122.6rem, -66.2rem, 273.2rem) rotateX(87.9deg) rotateZ(64.4deg) rotateY(87.4deg) scale(1.0, 1.0)",
+    "transformOrigin":"102.0rem 68.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_part_1_rif2_131",
+    "spriteName":"t1_part_1_rif2",
+    "width":"1017rem",
+    "height":"384rem",
+    "opacity":"1.0",
+    "transform":"translate(-508.5rem, -192.0rem) translate3d(292.9rem, 64.0rem, 403.7rem) rotateX(23.1deg) rotateZ(3.6deg) rotateY(-8.3deg) scale(1.0, 1.0)",
+    "transformOrigin":"508.5rem 192.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_part_1_rif1_132",
+    "spriteName":"t1_part_1_rif1",
+    "width":"501rem",
+    "height":"681rem",
+    "opacity":"1.0",
+    "transform":"translate(-250.5rem, -340.5rem) translate3d(235.1rem, 12.3rem, 530.7rem) rotateX(103.9deg) rotateZ(86.8deg) rotateY(92.0deg) scale(1.0, 1.0)",
+    "transformOrigin":"250.5rem 340.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_part_1_rif1.001_133",
+    "spriteName":"t1_part_1_rif1_001",
+    "width":"528rem",
+    "height":"953rem",
+    "opacity":"1.0",
+    "transform":"translate(-264.0rem, -476.5rem) translate3d(1020.9rem, 19.1rem, 389.3rem) rotateX(97.0deg) rotateZ(74.9deg) rotateY(85.2deg) scale(1.0, 1.0)",
+    "transformOrigin":"264.0rem 476.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_fx2_134",
+    "spriteName":"t1_fx2",
+    "width":"144rem",
+    "height":"135rem",
+    "opacity":"1.0",
+    "transform":"translate(-72.0rem, -67.5rem) translate3d(1101.0rem, -84.9rem, 303.5rem) rotateX(-0.0deg) rotateZ(0.0deg) rotateY(-20.4deg) scale(1.0, 1.0)",
+    "transformOrigin":"72.0rem 67.5rem",
+    "mixBlendMode":"screen"
+  },
+  {
+    "keyName":"t1_snow_d_5_135",
+    "spriteName":"t1_snow_d_5",
+    "width":"233rem",
+    "height":"412rem",
+    "opacity":"1.0",
+    "transform":"translate(-116.5rem, -206.0rem) translate3d(1274.1rem, 7.3rem, 397.8rem) rotateX(90.6deg) rotateZ(72.8deg) rotateY(90.5deg) scale(1.0, 1.0)",
+    "transformOrigin":"116.5rem 206.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_sn1_136",
+    "spriteName":"t1_sn1",
+    "width":"57rem",
+    "height":"48rem",
+    "opacity":"1.0",
+    "transform":"translate(-28.5rem, -24.0rem) translate3d(-119.8rem, 154.3rem, 368.1rem) rotateX(66.7deg) rotateZ(57.6deg) rotateY(70.1deg) scale(1.0, 1.0)",
+    "transformOrigin":"28.5rem 24.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_snow_d_3_137",
+    "spriteName":"t1_snow_d_3",
+    "width":"400rem",
+    "height":"251rem",
+    "opacity":"1.0",
+    "transform":"translate(-200.0rem, -125.5rem) translate3d(1165.4rem, 31.5rem, 422.1rem) rotateX(-0.1deg) rotateZ(0.2deg) rotateY(-17.3deg) scale(1.0, 1.0)",
+    "transformOrigin":"200.0rem 125.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_sn1.001_138",
+    "spriteName":"t1_sn1_001",
+    "width":"161rem",
+    "height":"95rem",
+    "opacity":"1.0",
+    "transform":"translate(-80.5rem, -47.5rem) translate3d(-60.4rem, 130.5rem, 430.0rem) rotateX(96.5deg) rotateZ(59.6deg) rotateY(95.6deg) scale(1.0, 1.0)",
+    "transformOrigin":"80.5rem 47.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_snow_d_2_139",
+    "spriteName":"t1_snow_d_2",
+    "width":"356rem",
+    "height":"293rem",
+    "opacity":"1.0",
+    "transform":"translate(-178.0rem, -146.5rem) translate3d(948.4rem, -8.0rem, 476.8rem) rotateX(0.1deg) rotateZ(-0.2deg) rotateY(-17.7deg) scale(1.0, 1.0)",
+    "transformOrigin":"178.0rem 146.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_sn1.002_140",
+    "spriteName":"t1_sn1_002",
+    "width":"181rem",
+    "height":"86rem",
+    "opacity":"1.0",
+    "transform":"translate(-90.5rem, -43.0rem) translate3d(14.1rem, 115.9rem, 452.3rem) rotateX(97.5deg) rotateZ(59.5deg) rotateY(96.4deg) scale(1.0, 1.0)",
+    "transformOrigin":"90.5rem 43.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_sn1.003_141",
+    "spriteName":"t1_sn1_003",
+    "width":"118rem",
+    "height":"65rem",
+    "opacity":"1.0",
+    "transform":"translate(-59.0rem, -32.5rem) translate3d(68.1rem, 177.2rem, 467.7rem) rotateX(90.5deg) rotateZ(59.7deg) rotateY(90.5deg) scale(1.0, 1.0)",
+    "transformOrigin":"59.0rem 32.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_sn2_142",
+    "spriteName":"t1_sn2",
+    "width":"479rem",
+    "height":"503rem",
+    "opacity":"1.0",
+    "transform":"translate(-239.5rem, -251.5rem) translate3d(560.3rem, 8.4rem, 554.0rem) rotateX(23.9deg) rotateZ(0.0deg) rotateY(0.0deg) scale(1.0, 1.0)",
+    "transformOrigin":"239.5rem 251.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_fx3_143",
+    "spriteName":"t1_fx3",
+    "width":"536rem",
+    "height":"425rem",
+    "opacity":"1.0",
+    "transform":"translate(-268.0rem, -212.5rem) translate3d(1219.1rem, 7.2rem, 494.5rem) rotateX(-0.0deg) rotateZ(0.0deg) rotateY(-0.0deg) scale(1.0, 1.0)",
+    "transformOrigin":"268.0rem 212.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_snow_d_4_144",
+    "spriteName":"t1_snow_d_4",
+    "width":"364rem",
+    "height":"417rem",
+    "opacity":"1.0",
+    "transform":"translate(-182.0rem, -208.5rem) translate3d(513.4rem, -32.8rem, 599.8rem) rotateX(29.5deg) rotateZ(0.0deg) rotateY(0.0deg) scale(1.0, 1.0)",
+    "transformOrigin":"182.0rem 208.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_fx6_145",
+    "spriteName":"t1_fx6",
+    "width":"921rem",
+    "height":"361rem",
+    "opacity":"1.0",
+    "transform":"translate(-460.5rem, -180.5rem) translate3d(1132.1rem, -40.7rem, 632.8rem) rotateX(-0.0deg) rotateZ(0.1deg) rotateY(-13.4deg) scale(1.0, 1.0)",
+    "transformOrigin":"460.5rem 180.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_snow_d_1.004_146",
+    "spriteName":"t1_snow_d_1_004",
+    "width":"190rem",
+    "height":"326rem",
+    "opacity":"1.0",
+    "transform":"translate(-95.0rem, -163.0rem) translate3d(1062.8rem, 59.8rem, 552.7rem) rotateX(-0.0deg) rotateZ(69.5deg) rotateY(0.0deg) scale(1.0, 1.0)",
+    "transformOrigin":"95.0rem 163.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_fx4_147",
+    "spriteName":"t1_fx4",
+    "width":"409rem",
+    "height":"409rem",
+    "opacity":"1.0",
+    "transform":"translate(-204.5rem, -204.5rem) translate3d(780.3rem, -59.1rem, 681.8rem) rotateX(-0.1deg) rotateZ(0.2deg) rotateY(-34.3deg) scale(1.0, 1.0)",
+    "transformOrigin":"204.5rem 204.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_fx3a_148",
+    "spriteName":"t1_fx3a",
+    "width":"495rem",
+    "height":"495rem",
+    "opacity":"1.0",
+    "transform":"translate(-247.5rem, -247.5rem) translate3d(830.7rem, 48.5rem, 657.1rem) rotateX(0.0deg) rotateZ(-0.1deg) rotateY(-14.6deg) scale(1.0, 1.0)",
+    "transformOrigin":"247.5rem 247.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_fx1_149",
+    "spriteName":"t1_fx1",
+    "width":"117rem",
+    "height":"117rem",
+    "opacity":"1.0",
+    "transform":"translate(-58.5rem, -58.5rem) translate3d(931.9rem, 106.5rem, 605.6rem) rotateX(-0.0deg) rotateZ(0.0deg) rotateY(-0.0deg) scale(1.0, 1.0)",
+    "transformOrigin":"58.5rem 58.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_fx5_150",
+    "spriteName":"t1_fx5",
+    "width":"359rem",
+    "height":"757rem",
+    "opacity":"1.0",
+    "transform":"translate(-179.5rem, -378.5rem) translate3d(190.8rem, 145.1rem, 727.6rem) rotateX(91.3deg) rotateZ(79.8deg) rotateY(91.3deg) scale(1.0, 1.0)",
+    "transformOrigin":"179.5rem 378.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_snow_d_1.002_151",
+    "spriteName":"t1_snow_d_1_002",
+    "width":"153rem",
+    "height":"148rem",
+    "opacity":"1.0",
+    "transform":"translate(-76.5rem, -74.0rem) translate3d(320.5rem, 34.5rem, 746.7rem) rotateX(-0.0deg) rotateZ(29.0deg) rotateY(0.0deg) scale(1.0, 1.0)",
+    "transformOrigin":"76.5rem 74.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"t1_snow_d_1.003_152",
+    "spriteName":"t1_snow_d_1_003",
+    "width":"156rem",
+    "height":"181rem",
+    "opacity":"1.0",
+    "transform":"translate(-78.0rem, -90.5rem) translate3d(623.7rem, 138.6rem, 863.4rem) rotateX(-0.0deg) rotateZ(36.5deg) rotateY(0.0deg) scale(1.0, 1.0)",
+    "transformOrigin":"78.0rem 90.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"tree_left_153",
+    "spriteName":"tree_left",
+    "width":"297rem",
+    "height":"798rem",
+    "opacity":"1.0",
+    "transform":"translate(-148.5rem, -399.0rem) translate3d(-1136.7rem, 6.5rem, 1497.7rem) rotateX(-0.0deg) rotateZ(0.0deg) rotateY(-0.0deg) scale(1.176, 1.176)",
+    "transformOrigin":"148.5rem 399.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"tree_big_154",
+    "spriteName":"tree_big",
+    "width":"707rem",
+    "height":"252rem",
+    "opacity":"1.0",
+    "transform":"translate(-353.5rem, -126.0rem) translate3d(960.1rem, 452.2rem, 1482.7rem) rotateX(-0.0deg) rotateZ(-0.0deg) rotateY(-0.0deg) scale(1.176, 1.176)",
+    "transformOrigin":"353.5rem 126.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"tree_big.001_155",
+    "spriteName":"tree_big_001",
+    "width":"213rem",
+    "height":"498rem",
+    "opacity":"1.0",
+    "transform":"translate(-106.5rem, -249.0rem) translate3d(1250.4rem, -269.6rem, 1482.7rem) rotateX(-0.0deg) rotateZ(-0.0deg) rotateY(0.0deg) scale(1.176, 1.176)",
+    "transformOrigin":"106.5rem 249.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"tree_big.002_156",
+    "spriteName":"tree_big_002",
+    "width":"348rem",
+    "height":"252rem",
+    "opacity":"1.0",
+    "transform":"translate(-174.0rem, -126.0rem) translate3d(1171.0rem, 163.5rem, 1482.7rem) rotateX(-0.0deg) rotateZ(-0.0deg) rotateY(0.0deg) scale(1.176, 1.176)",
+    "transformOrigin":"174.0rem 126.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"snow_all_b_157",
+    "spriteName":"snow_all_b",
+    "width":"843rem",
+    "height":"1105rem",
+    "opacity":"1.0",
+    "transform":"translate(-421.5rem, -552.5rem) translate3d(1074.9rem, 149.1rem, 89.9rem) rotateX(0.0deg) rotateZ(56.0deg) rotateY(0.0deg) scale(1.333, 1.333)",
+    "transformOrigin":"421.5rem 552.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"snow_all_b.006_158",
+    "spriteName":"snow_all_b",
+    "width":"488rem",
+    "height":"639rem",
+    "opacity":"1.0",
+    "transform":"translate(-244.0rem, -319.5rem) translate3d(-928.5rem, -155.5rem, 2303.4rem) rotateX(0.0deg) rotateZ(56.0deg) rotateY(0.0deg) scale(1.333, 1.333)",
+    "transformOrigin":"244.0rem 319.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"snow_all_b.005_159",
+    "spriteName":"snow_all_b",
+    "width":"680rem",
+    "height":"891rem",
+    "opacity":"1.0",
+    "transform":"translate(-340.0rem, -445.5rem) translate3d(1456.1rem, -230.3rem, 1247.1rem) rotateX(0.0deg) rotateZ(56.0deg) rotateY(0.0deg) scale(1.333, 1.333)",
+    "transformOrigin":"340.0rem 445.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"snow_all_b.004_160",
+    "spriteName":"snow_all_b",
+    "width":"1382rem",
+    "height":"1812rem",
+    "opacity":"1.0",
+    "transform":"translate(-691.0rem, -906.0rem) translate3d(-951.4rem, 137.4rem, 2494.5rem) rotateX(0.0deg) rotateZ(56.0deg) rotateY(0.0deg) scale(1.053, 1.053)",
+    "transformOrigin":"691.0rem 906.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"snow_all_b.003_161",
+    "spriteName":"snow_all_b",
+    "width":"680rem",
+    "height":"891rem",
+    "opacity":"1.0",
+    "transform":"translate(-340.0rem, -445.5rem) translate3d(-487.9rem, 195.5rem, 1508.4rem) rotateX(0.0deg) rotateZ(56.0deg) rotateY(0.0deg) scale(1.333, 1.333)",
+    "transformOrigin":"340.0rem 445.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"snow_all_b.002_162",
+    "spriteName":"snow_all_b",
+    "width":"588rem",
+    "height":"771rem",
+    "opacity":"1.0",
+    "transform":"translate(-294.0rem, -385.5rem) translate3d(654.4rem, -40.0rem, 3066.4rem) rotateX(0.0deg) rotateZ(56.0deg) rotateY(0.0deg) scale(1.333, 1.333)",
+    "transformOrigin":"294.0rem 385.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"snow_all_b.001_163",
+    "spriteName":"snow_all_b",
+    "width":"463rem",
+    "height":"606rem",
+    "opacity":"1.0",
+    "transform":"translate(-231.5rem, -303.0rem) translate3d(630.7rem, 66.7rem, 2531.4rem) rotateX(0.0deg) rotateZ(56.0deg) rotateY(0.0deg) scale(1.333, 1.333)",
+    "transformOrigin":"231.5rem 303.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"snow_big_164",
+    "spriteName":"snow_big",
+    "width":"133rem",
+    "height":"133rem",
+    "opacity":"1.0",
+    "transform":"translate(-66.5rem, -66.5rem) translate3d(306.7rem, 201.1rem, 2734.3rem) rotateX(0.0deg) rotateZ(27.0deg) rotateY(0.0deg) scale(1.176, 1.176)",
+    "transformOrigin":"66.5rem 66.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"snow_big.004_165",
+    "spriteName":"snow_big",
+    "width":"133rem",
+    "height":"133rem",
+    "opacity":"1.0",
+    "transform":"translate(-66.5rem, -66.5rem) translate3d(-493.1rem, -129.9rem, 3345.3rem) rotateX(0.0deg) rotateZ(27.0deg) rotateY(0.0deg) scale(1.176, 1.176)",
+    "transformOrigin":"66.5rem 66.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"snow_big.003_166",
+    "spriteName":"snow_big",
+    "width":"133rem",
+    "height":"133rem",
+    "opacity":"1.0",
+    "transform":"translate(-66.5rem, -66.5rem) translate3d(-309.3rem, 63.6rem, 3593.8rem) rotateX(0.0deg) rotateZ(27.0deg) rotateY(0.0deg) scale(1.176, 1.176)",
+    "transformOrigin":"66.5rem 66.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"snow_big.002_167",
+    "spriteName":"snow_big",
+    "width":"133rem",
+    "height":"133rem",
+    "opacity":"1.0",
+    "transform":"translate(-66.5rem, -66.5rem) translate3d(-459.3rem, 61.8rem, 1956.0rem) rotateX(0.0deg) rotateZ(27.0deg) rotateY(0.0deg) scale(1.176, 1.176)",
+    "transformOrigin":"66.5rem 66.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"snow_big.001_168",
+    "spriteName":"snow_big",
+    "width":"133rem",
+    "height":"133rem",
+    "opacity":"1.0",
+    "transform":"translate(-66.5rem, -66.5rem) translate3d(359.3rem, -252.7rem, 3358.5rem) rotateX(0.0deg) rotateZ(27.0deg) rotateY(0.0deg) scale(1.176, 1.176)",
+    "transformOrigin":"66.5rem 66.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"snow_big_v3_169",
+    "spriteName":"snow_big_v3",
+    "width":"94rem",
+    "height":"164rem",
+    "opacity":"1.0",
+    "transform":"translate(-47.0rem, -82.0rem) translate3d(-389.5rem, -151.4rem, 3770.6rem) rotateX(-0.0deg) rotateZ(49.5deg) rotateY(0.0deg) scale(1.176, 1.176)",
+    "transformOrigin":"47.0rem 82.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"snow_big_v3.004_170",
+    "spriteName":"snow_big_v3",
+    "width":"54rem",
+    "height":"93rem",
+    "opacity":"1.0",
+    "transform":"translate(-27.0rem, -46.5rem) translate3d(674.6rem, -233.5rem, 3254.5rem) rotateX(-0.0deg) rotateZ(49.0deg) rotateY(0.0deg) scale(1.176, 1.176)",
+    "transformOrigin":"27.0rem 46.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"snow_big_v3.003_171",
+    "spriteName":"snow_big_v3",
+    "width":"54rem",
+    "height":"93rem",
+    "opacity":"1.0",
+    "transform":"translate(-27.0rem, -46.5rem) translate3d(-370.0rem, 149.4rem, 2913.0rem) rotateX(-0.0deg) rotateZ(49.0deg) rotateY(0.0deg) scale(1.176, 1.176)",
+    "transformOrigin":"27.0rem 46.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"snow_big_v3.002_172",
+    "spriteName":"snow_big_v3",
+    "width":"54rem",
+    "height":"93rem",
+    "opacity":"1.0",
+    "transform":"translate(-27.0rem, -46.5rem) translate3d(-396.5rem, -325.8rem, 2596.6rem) rotateX(-0.0deg) rotateZ(49.0deg) rotateY(0.0deg) scale(1.176, 1.176)",
+    "transformOrigin":"27.0rem 46.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"snow_big_v3.001_173",
+    "spriteName":"snow_big_v3",
+    "width":"44rem",
+    "height":"74rem",
+    "opacity":"1.0",
+    "transform":"translate(-22.0rem, -37.0rem) translate3d(-86.3rem, -242.5rem, 2474.0rem) rotateX(-0.0deg) rotateZ(49.0deg) rotateY(0.0deg) scale(1.176, 1.176)",
+    "transformOrigin":"22.0rem 37.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"snow_big_v3_b_174",
+    "spriteName":"snow_big_v3_b",
+    "width":"61rem",
+    "height":"141rem",
+    "opacity":"1.0",
+    "transform":"translate(-30.5rem, -70.5rem) translate3d(350.5rem, -159.7rem, 3770.6rem) rotateX(-0.0deg) rotateZ(45.0deg) rotateY(0.0deg) scale(1.176, 1.176)",
+    "transformOrigin":"30.5rem 70.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"snow_big_v3_b.004_175",
+    "spriteName":"snow_big_v3_b",
+    "width":"25rem",
+    "height":"54rem",
+    "opacity":"1.0",
+    "transform":"translate(-12.5rem, -27.0rem) translate3d(796.1rem, -207.4rem, 1868.4rem) rotateX(-0.0deg) rotateZ(44.0deg) rotateY(0.0deg) scale(1.176, 1.176)",
+    "transformOrigin":"12.5rem 27.0rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"snow_big_v3_b.003_176",
+    "spriteName":"snow_big_v3_b",
+    "width":"47rem",
+    "height":"107rem",
+    "opacity":"1.0",
+    "transform":"translate(-23.5rem, -53.5rem) translate3d(466.1rem, 176.5rem, 2846.8rem) rotateX(-0.0deg) rotateZ(45.0deg) rotateY(0.0deg) scale(1.176, 1.176)",
+    "transformOrigin":"23.5rem 53.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"snow_big_v3_b.002_177",
+    "spriteName":"snow_big_v3_b",
+    "width":"45rem",
+    "height":"103rem",
+    "opacity":"1.0",
+    "transform":"translate(-22.5rem, -51.5rem) translate3d(635.4rem, -110.4rem, 2342.1rem) rotateX(-0.0deg) rotateZ(45.0deg) rotateY(0.0deg) scale(1.176, 1.176)",
+    "transformOrigin":"22.5rem 51.5rem",
+    "mixBlendMode":"normal"
+  },
+  {
+    "keyName":"snow_big_v3_b.001_178",
+    "spriteName":"snow_big_v3_b",
+    "width":"33rem",
+    "height":"73rem",
+    "opacity":"1.0",
+    "transform":"translate(-16.5rem, -36.5rem) translate3d(354.9rem, -38.8rem, 3958.1rem) rotateX(-0.0deg) rotateZ(44.5deg) rotateY(0.0deg) scale(1.176, 1.176)",
+    "transformOrigin":"16.5rem 36.5rem",
+    "mixBlendMode":"normal"
+  }
+]

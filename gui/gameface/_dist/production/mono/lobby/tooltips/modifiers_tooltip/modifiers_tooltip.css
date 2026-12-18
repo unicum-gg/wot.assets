@@ -1,0 +1,126 @@
+/* stylelint-disable selector-no-qualifying-type */
+/* stylelint-disable selector-no-qualifying-type */
+.Body_dc333e1e {
+  width: 100%;
+  margin-top: 9rem;
+  margin-bottom: 22rem;
+  padding-left: 20rem;
+}
+
+.Body_title_2f7d1f4c {
+  margin-bottom: 12rem;
+  color: #fefeec;
+  font-size: 14rem;
+  font-weight: 700;
+  line-height: 14rem;
+}
+
+.Body_list_4a922de3 {
+  width: 100%;
+}
+
+.Body_row_387f0e87 {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 8rem;
+}
+
+.Body_values_997c5c03 {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  flex-shrink: 0;
+  min-width: 100rem;
+  padding-right: 16rem;
+}
+.Body_values__single_85b517de {
+  display: block;
+  width: 100rem;
+}
+
+.Body_value_c336450a {
+  min-width: 44rem;
+  color: #e9e2bf;
+  font-size: 14rem;
+  font-weight: 400;
+  line-height: 18rem;
+  text-align: center;
+  white-space: nowrap;
+}
+.Body_value__single_8b900222 {
+  min-width: 0;
+  text-align: right;
+}
+.Body_value__positive_521e6543 {
+  color: #80d43a;
+}
+.Body_value__negative_e5ae158d {
+  color: #ff2717;
+}
+.Body_value__empty_158708cb {
+  color: #fcf7e5;
+}
+
+.Body_name_768e030d {
+  flex: 1;
+  width: 100%;
+  font-size: 14rem;
+  font-weight: 400;
+  line-height: 18rem;
+}
+
+.Body_note_11d8db4c {
+  margin-top: 4rem;
+  color: #595950;
+  font-size: 14rem;
+  font-weight: 400;
+  line-height: 18rem;
+}/* stylelint-disable selector-no-qualifying-type */
+/* stylelint-disable selector-no-qualifying-type */
+.App_3199eebb {
+  width: 420rem;
+  padding: 0 20rem 8rem 0;
+  color: #8c8c7e;
+  font-family: Warhelios;
+  font-size: 14rem;
+  letter-spacing: 0;
+}
+
+.App_header_be4c8fff {
+  display: flex;
+  flex-direction: row;
+}
+
+.App_icon_6daef3a5 {
+  width: 80rem;
+  height: 80rem;
+  background: no-repeat 50%/contain;
+}
+
+.App_headerText_ccda7665 {
+  flex: 1;
+  width: 100%;
+  margin-top: 19rem;
+}
+
+.App_separator_b5dadcd7 {
+  width: 100%;
+  height: 7rem;
+  margin-top: 15rem;
+  background: url("R.images.gui.maps.icons.components.tooltip.tool_tip_separator") 50%/contain no-repeat;
+}
+
+.App_title_f968f62a {
+  margin-bottom: 8rem;
+  color: #e9e2bf;
+  font-size: 18rem;
+  font-weight: 700;
+  line-height: 17rem;
+}
+
+.App_description_5272413b {
+  color: #8c8c7e;
+  font-size: 14rem;
+  font-weight: 400;
+  line-height: 18rem;
+}

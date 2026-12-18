@@ -21,27 +21,6 @@
   background: url("R.images.last_stand.gui.maps.icons.battle.eventLoading.loadingPicVignette") no-repeat 50%/100% 100%;
 }
 
-.BattleLoadingApp_shadow_1e8ca397 {
-  width: 900rem;
-  height: 600rem;
-  background: url("R.images.last_stand.gui.maps.icons.battle.eventLoading.txtShadow") no-repeat 50%/cover;
-  position: absolute;
-  bottom: -89rem;
-  left: -30rem;
-  pointer-events: none;
-}
-.mediaMedium .BattleLoadingApp_shadow_1e8ca397 {
-  bottom: -32rem;
-  left: -20rem;
-}
-.mediaLarge .BattleLoadingApp_shadow_1e8ca397 {
-  bottom: 16rem;
-  left: 0;
-}
-.mediaExtraLarge .BattleLoadingApp_shadow_1e8ca397 {
-  bottom: 28rem;
-}
-
 .BattleLoadingApp_bgImage_412d6da0 {
   background: no-repeat 50%/cover;
 }
@@ -75,42 +54,47 @@
   font-size: 100rem;
 }
 
-.BattleLoadingApp_description_15a2f0f9 {
+.BattleLoadingApp_description_3ca3c80d {
   font-size: 24rem;
   font-weight: 400;
   line-height: 1.3em;
-  margin-top: -6rem;
-  color: var(--color-general-secondary);
+  margin-top: -5rem;
+  color: rgba(var(--color-general-secondary-rgb), 0.8);
   font-size: 22rem;
   white-space: pre;
 }
-.mediaMedium .BattleLoadingApp_description_15a2f0f9 {
+.mediaMedium .BattleLoadingApp_description_3ca3c80d {
   font-size: 24rem;
 }
-.mediaLarge .BattleLoadingApp_description_15a2f0f9 {
-  margin-top: -12rem;
+.mediaLarge .BattleLoadingApp_description_3ca3c80d {
+  margin-top: -8rem;
   font-size: 28rem;
   line-height: 1.2em;
 }
-.mediaExtraLarge .BattleLoadingApp_description_15a2f0f9 {
+.mediaExtraLarge .BattleLoadingApp_description_3ca3c80d {
   margin-top: -8rem;
   font-size: 32rem;
 }
 
-.BattleLoadingApp_loadingLabel_1e32d06a {
+.BattleLoadingApp_difficulty_8226aa53 {
+  margin-left: 0.25em;
+  color: var(--color-general-secondary);
+}
+
+.BattleLoadingApp_loadingLabel_f2eddc7 {
   font-size: 20rem;
   font-weight: 400;
   line-height: 1.3em;
   margin: 17rem 0 9rem;
-  color: rgba(var(--color-general-secondary-rgb), 0.9);
+  color: rgba(var(--color-general-primary-rgb), 0.9);
   font-weight: 600;
 }
-.mediaMedium .BattleLoadingApp_loadingLabel_1e32d06a {
-  margin: 23rem 0 8rem;
+.mediaMedium .BattleLoadingApp_loadingLabel_f2eddc7 {
+  margin: 25rem 0 7rem;
   font-size: 24rem;
 }
-.mediaExtraLarge .BattleLoadingApp_loadingLabel_1e32d06a {
-  margin: 42rem 0 9rem;
+.mediaExtraLarge .BattleLoadingApp_loadingLabel_f2eddc7 {
+  margin: 42rem 0 6rem;
   font-size: 28rem;
 }
 

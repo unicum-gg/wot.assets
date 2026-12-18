@@ -164,7 +164,58 @@
   opacity: 0.9;
 }/* stylelint-disable selector-no-qualifying-type */
 /* stylelint-disable selector-no-qualifying-type */
-.App_bc617760 {
+@keyframes App_move-from-top_0 {
+  from {
+    transform: translateY(-20rem);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+@keyframes App_move-from-bottom_0 {
+  from {
+    transform: translateY(20rem);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+@keyframes App_fade-in_0 {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes App_fade-out_0 {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+@keyframes App_rotate_0 {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes App_glow_0 {
+  0% {
+    transform: translateX(-200%) rotate(30deg);
+  }
+  16.67% {
+    transform: translateX(0) rotate(30deg);
+  }
+  100% {
+    transform: translate(0) rotate(30deg);
+  }
+}
+.App_c724daa7 {
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -173,6 +224,11 @@
   height: 100%;
   background: no-repeat center/cover;
   position: relative;
+  animation: App_fade-in_0 0.4s ease-in forwards;
+}
+.App_base__closing_f4a53f1a {
+  pointer-events: none;
+  animation: App_fade-out_0 0.2s ease-in forwards;
 }
 
 .App_wallet_9639a029 {
